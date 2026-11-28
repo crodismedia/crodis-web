@@ -2210,6 +2210,21 @@
       "source": "/talleres/vikars-vila-real-5037c2f0",
       "destination": "/talleres/vikars-by-realnet-s-l-vila-real-d524d564",
       "permanent": true
+    },
+    {
+      "source": "/talleres/benavent-asuncion-enrique-llucena-lucena-del-cid-5fa74f94",
+      "destination": "/talleres/benavent-chapa-y-pintura-llucena-16bbc508",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/taller-multimarca-alcala-alcala-de-xivert-63d589f7",
+      "destination": "/talleres/taller-de-automoviles-antoniet-alcala-de-xivert-c899fdc9",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-mecanicos-villar-del-arzobispo-villar-del-arzobispo-75719399",
+      "destination": "/talleres/gruas-y-talleres-franco-villar-del-arzobispo-c550836f",
+      "permanent": true
     }
   ]
 }
