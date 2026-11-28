@@ -2230,6 +2230,11 @@
       "source": "/talleres/taller-esteban-cabanes-f70515f0",
       "destination": "/talleres/cabanes-automocion-cabanes-6235f346",
       "permanent": true
+    },
+    {
+      "source": "/talleres/taller-mecanico-maestrat-nord-benicarlo-f3bd2bf1",
+      "destination": "/talleres/norauto-castellon-vinaros-vinaros-8646ff72",
+      "permanent": true
     }
   ]
 }
