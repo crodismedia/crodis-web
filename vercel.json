@@ -2205,6 +2205,11 @@
       "source": "/talleres/talleres-labrador-albal-aacafd6f",
       "destination": "/talleres/garage-23-albal-276ac188",
       "permanent": true
+    },
+    {
+      "source": "/talleres/vikars-vila-real-5037c2f0",
+      "destination": "/talleres/vikars-by-realnet-s-l-vila-real-d524d564",
+      "permanent": true
     }
   ]
 }
