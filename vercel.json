@@ -2245,6 +2245,11 @@
       "source": "/talleres/neumaticos-almassora-almassora-a2705fda",
       "destination": "/talleres/auto-taller-almassora-almassora-ca6eec1a",
       "permanent": true
+    },
+    {
+      "source": "/talleres/automocion-cleber-castello-de-la-plana-64b35eed",
+      "destination": "/talleres/garcia-diaz-f-castello-de-la-plana-381b6884",
+      "permanent": true
     }
   ]
 }
