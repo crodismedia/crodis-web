@@ -2235,6 +2235,11 @@
       "source": "/talleres/taller-mecanico-maestrat-nord-benicarlo-f3bd2bf1",
       "destination": "/talleres/norauto-castellon-vinaros-vinaros-8646ff72",
       "permanent": true
+    },
+    {
+      "source": "/talleres/autocasion-almenara-almenara-0e562cb4",
+      "destination": "/talleres/j-poveda-almenara-1dd81d5b",
+      "permanent": true
     }
   ]
 }
