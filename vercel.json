@@ -2240,6 +2240,11 @@
       "source": "/talleres/autocasion-almenara-almenara-0e562cb4",
       "destination": "/talleres/j-poveda-almenara-1dd81d5b",
       "permanent": true
+    },
+    {
+      "source": "/talleres/neumaticos-almassora-almassora-a2705fda",
+      "destination": "/talleres/auto-taller-almassora-almassora-ca6eec1a",
+      "permanent": true
     }
   ]
 }
