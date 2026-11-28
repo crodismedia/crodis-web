@@ -2195,6 +2195,11 @@
       "source": "/talleres/serpis-motor-ontinyent-ce05e4da",
       "destination": "/talleres/citroen-ontinyent-motor-ontinyent-465f2cf9",
       "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-j-fernandez-valencia-f1d8e0cf",
+      "destination": "/talleres/taller-ferbuauto-valencia-6e35b165",
+      "permanent": true
     }
   ]
 }
