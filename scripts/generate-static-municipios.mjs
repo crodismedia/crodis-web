@@ -104,7 +104,7 @@ function renderWorkshop(workshop, index) {
   if (map) contacts.push(`<a class="accion-mapa" href="${escapeHTML(map)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${name} en Google Maps">Cómo llegar</a>`);
   contacts.push(`<a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}" aria-label="Ver ficha de ${name}">Ver ficha</a>`);
   if (web) contacts.push(`<a href="${escapeHTML(web)}" target="_blank" rel="noopener noreferrer">Web</a>`);
-  return `<article class="taller-card" data-taller-index="${index}" data-taller-slug="${escapeHTML(slug)}"><div class="taller-informacion"><h3><a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}">${name}</a></h3><p class="ubicacion">\u2316 ${address || "Ubicaci\u00f3n no indicada"}</p><div class="taller-pie"><span class="taller-contactos">${contacts.join("") || "Sin contacto publicado"}</span></div>${descriptionHTML}<div class="especialidades">${serviceHTML}</div>${renderSchedule(workshop.horarios)}</div></article>`;
+  return `<article class="taller-card" data-taller-index="${index}" data-taller-slug="${escapeHTML(slug)}"><div class="taller-informacion"><h3><a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}">${name}</a></h3><p class="ubicacion">${address || "Ubicaci\u00f3n no indicada"}</p><div class="taller-pie"><span class="taller-contactos">${contacts.join("") || "Sin contacto publicado"}</span></div>${descriptionHTML}<div class="especialidades">${serviceHTML}</div>${renderSchedule(workshop.horarios)}</div></article>`;
 }
 
 // Lee atributos HTML sin depender de su orden ni del tipo de comillas.

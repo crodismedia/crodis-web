@@ -62,7 +62,7 @@ function placeWorkshopActions(card) {
 }
 
 function alignWorkshopRoute(card) {
-  const address = card.match(/<p class="ubicacion">\s*⌖\s*([^<]+)<\/p>/);
+  const address = card.match(/<p class="ubicacion">\s*(?:⌖\s*)?([^<]+)<\/p>/);
   if (!address) return card;
 
   const entities = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", "#39": "'" };
@@ -114,6 +114,7 @@ function fixMunicipality(html, original, newName, fileName) {
       (_match, opening, address, closing) => opening + cleanAlicanteAddress(address) + closing);
   }
   out = out.replace(/<article\b[^>]*class="[^"]*\btaller-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/gi, alignWorkshopRoute);
+  out = out.replace(/(<p class="ubicacion">)\s*⌖\s*/g, "$1");
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   const newCards = (out.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   if (originalCanonical !== newCanonical || newCards !== originalCards) {
