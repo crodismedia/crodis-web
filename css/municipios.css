@@ -447,11 +447,46 @@ body.pagina-municipio > .pie > .copyright {
     }
 }
 
-/* Comunidad Valenciana: mismo diseño limpio aprobado en Requena. */
-#lista-talleres[data-codigo-municipal^="46"] .taller-pie,
-#lista-talleres[data-codigo-municipal^="03"] .taller-pie,
-#lista-talleres[data-codigo-municipal^="12"] .taller-pie {
-    display: none;
+/* Acciones visibles de las fichas en los listados municipales. */
+#lista-talleres .taller-pie {
+    display: block;
+    margin-top: 12px;
+}
+
+#lista-talleres .taller-contactos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#lista-talleres .taller-contactos > a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #eef3f9;
+    color: #15395c;
+    font-size: .85rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+#lista-talleres .taller-contactos > a[href^="tel:"] {
+    background: #146b36;
+    color: #fff;
+}
+
+#lista-talleres .taller-contactos > .accion-mapa {
+    background: #145fd1;
+    color: #fff;
+}
+
+#lista-talleres .taller-contactos > a:focus-visible {
+    outline: 2px solid #145fd1;
+    outline-offset: 2px;
 }
 
 #lista-talleres[data-codigo-municipal^="46"] .enlace-ficha-taller,

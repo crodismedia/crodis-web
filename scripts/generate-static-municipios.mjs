@@ -74,7 +74,7 @@ function renderSchedule(schedule) {
 function mapsURL(workshop, rawName) {
   const location = [rawName, workshop.direccion, workshop.codigo_postal, workshop.ciudad, workshop.provincia, "Espa\u00f1a"]
     .filter(Boolean).map(v => String(v).trim()).filter(Boolean).join(", ");
-  return location ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}` : "";
+  return location ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(location)}` : "";
 }
 
 function renderWorkshop(workshop, index) {
@@ -97,8 +97,8 @@ function renderWorkshop(workshop, index) {
   const serviceHTML = services.length ? services.map(s => `<span>${escapeHTML(serviceLabel(s))}</span>`).join("") : "<span>Taller mec\u00e1nico</span>";
   const contacts = [];
   if (phone) contacts.push(`<a href="tel:${escapeHTML(phone)}" aria-label="Llamar a ${name}">Llamar</a>`);
-  contacts.push(`<a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}" aria-label="Ver servicios de ${name}">Ver servicios</a>`);
-  if (map) contacts.push(`<a class="accion-mapa" href="${escapeHTML(map)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${name} en Google Maps">Abrir en Google Maps</a>`);
+  if (map) contacts.push(`<a class="accion-mapa" href="${escapeHTML(map)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${name} en Google Maps">Cómo llegar</a>`);
+  contacts.push(`<a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}" aria-label="Ver ficha de ${name}">Ver ficha</a>`);
   if (web) contacts.push(`<a href="${escapeHTML(web)}" target="_blank" rel="noopener noreferrer">Web</a>`);
   return `<article class="taller-card" data-taller-index="${index}" data-taller-slug="${escapeHTML(slug)}"><div class="taller-informacion"><h3><a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}">${name}</a></h3><p class="ubicacion">\u2316 ${address || "Ubicaci\u00f3n no indicada"}</p>${descriptionHTML}<div class="especialidades">${serviceHTML}</div>${renderSchedule(workshop.horarios)}<div class="taller-pie"><span class="taller-contactos">${contacts.join("") || "Sin contacto publicado"}</span></div></div></article>`;
 }

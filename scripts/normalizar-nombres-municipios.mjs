@@ -39,6 +39,20 @@ function titleFor(name) {
   const next = "Talleres en " + name + " | TallerMap";
   return next.length <= 65 ? next : name + " | TallerMap";
 }
+function normalizeWorkshopActions(contacts) {
+  const links = contacts
+    .replace(/>Ver servicios<\/a>/g, ">Ver ficha</a>")
+    .replace(/aria-label="Ver servicios de /g, 'aria-label="Ver ficha de ')
+    .replace(/>Abrir en Google Maps<\/a>/g, ">Cómo llegar</a>")
+    .replace(/https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=/g,
+      "https://www.google.com/maps/dir/?api=1&amp;destination=");
+
+  return links.replace(
+    /(<a\b[^>]*class="enlace-ficha-taller"[^>]*>Ver ficha<\/a>)(\s*)(<a\b[^>]*class="accion-mapa"[^>]*>Cómo llegar<\/a>)/g,
+    "$3$2$1"
+  );
+}
+
 function fixMunicipality(html, original, newName, fileName) {
   const originalCanonical = html.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   if (!originalCanonical) throw Error("Falta canonical en " + fileName);
@@ -51,7 +65,10 @@ function fixMunicipality(html, original, newName, fileName) {
       const label = canonicalize(location, original, newName);
       return opening + (isAlicante ? cleanAlicanteAddress(label) : label) + closing;
     });
-    stored.push(updated);
+    stored.push(updated.replace(
+      /(<span class="taller-contactos">)([\s\S]*?)(<\/span>)/g,
+      (_match, opening, links, closing) => opening + normalizeWorkshopActions(links) + closing
+    ));
     return "PLACEHOLDER_TALLERMAP_CARD_" + (stored.length - 1) + "_END";
   });
   out = canonicalize(out, original, newName);
