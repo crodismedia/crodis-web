@@ -1,3 +1,4 @@
+import { workshopRoute } from "./municipal-workshop-route.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -60,6 +61,24 @@ function placeWorkshopActions(card) {
   return card.replace(actions[0], "").replace(address[0], () => address[0] + actions[0]);
 }
 
+function alignWorkshopRoute(card) {
+  const address = card.match(/<p class="ubicacion">\s*⌖\s*([^<]+)<\/p>/);
+  if (!address) return card;
+
+  const entities = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", "#39": "'" };
+  const decoded = address[1].replace(/&(amp|lt|gt|quot|apos|#39);/g, (_, key) => entities[key]);
+  const route = workshopRoute(decoded);
+  if (!route) return card;
+
+  return card.replace(
+    /(<a class="accion-mapa" href=")https:\/\/www\.google\.com\/maps\/dir\/\?api=1&amp;destination=([^"&]+)(")/,
+    (match, opening, destination, closing) => {
+      if (/^-?\d+(?:\.\d+)?(?:%2C|,)(?:%20)?-?\d+(?:\.\d+)?$/i.test(destination)) return match;
+      return opening + route.replace("&", "&amp;") + closing;
+    }
+  );
+}
+
 function fixMunicipality(html, original, newName, fileName) {
   const originalCanonical = html.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   if (!originalCanonical) throw Error("Falta canonical en " + fileName);
@@ -94,6 +113,7 @@ function fixMunicipality(html, original, newName, fileName) {
     out = out.replace(/(<p class="ubicacion">)([^<]+)(<\/p>)/g,
       (_match, opening, address, closing) => opening + cleanAlicanteAddress(address) + closing);
   }
+  out = out.replace(/<article\b[^>]*class="[^"]*\btaller-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/gi, alignWorkshopRoute);
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   const newCards = (out.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   if (originalCanonical !== newCanonical || newCards !== originalCards) {

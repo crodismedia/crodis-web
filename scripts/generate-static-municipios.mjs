@@ -1,3 +1,4 @@
+import { workshopRoute } from "./municipal-workshop-route.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -72,6 +73,9 @@ function renderSchedule(schedule) {
 }
 
 function mapsURL(workshop, rawName) {
+  const route = workshopRoute([workshop.direccion, workshop.codigo_postal, workshop.ciudad, workshop.provincia].filter(Boolean).join(", "));
+  if (route) return route;
+
   const location = [rawName, workshop.direccion, workshop.codigo_postal, workshop.ciudad, workshop.provincia, "Espa\u00f1a"]
     .filter(Boolean).map(v => String(v).trim()).filter(Boolean).join(", ");
   return location ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(location)}` : "";
