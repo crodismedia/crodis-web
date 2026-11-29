@@ -33,9 +33,9 @@ jobs:
       - name: Verificar títulos y enlaces de los casos principales
         run: |
           grep -q '<title>Talleres mecánicos en Sagunto | TallerMap</title>' municipios/sagunt-sagunto-46220.html
-          grep -q '<title>Talleres mecánicos en Alicante | TallerMap</title>' municipios/alacant-alicante-03014.html
+          grep -q '<title>Talleres mecánicos en Alicante capital | TallerMap</title>' municipios/alacant-alicante-03014.html
           grep -q '<title>Talleres mecánicos en Jativa | TallerMap</title>' municipios/xativa-46145.html
-          grep -q '<title>Talleres mecánicos en Valencia | TallerMap</title>' municipios/valencia-46250.html
+          grep -q '<title>Talleres mecánicos en Valencia capital | TallerMap</title>' municipios/valencia-46250.html
       - name: Publicar páginas municipales y catálogo corregidos
         shell: bash
         run: |
