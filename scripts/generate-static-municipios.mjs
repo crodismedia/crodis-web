@@ -356,9 +356,11 @@ function updatePageStructuredData(head, description) {
 }
 
 function updateSEO(html, municipality, workshopCount) {
-  const title = municipality.fileName === "valencia-46250.html"
-    ? municipalityTitle("Valencia capital")
-    : municipalityTitle(municipality.name);
+  const capitalNames = {
+    "valencia-46250.html": "Valencia capital",
+    "alacant-alicante-03014.html": "Alicante capital"
+  };
+  const title = municipalityTitle(capitalNames[municipality.fileName] ?? municipality.name);
   const description = seoDescription(municipality, workshopCount);
   const canonical = `${SITE_URL}/municipios/${municipality.fileName}`;
   const robots = workshopCount || INDEX_EMPTY_MUNICIPALITIES
