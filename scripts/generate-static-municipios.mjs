@@ -85,7 +85,14 @@ function renderWorkshop(workshop, index) {
   const phone = safePhone(workshop.telefono);
   const web = safeWeb(workshop.web);
   const map = mapsURL(workshop, rawName);
-  const description = escapeHTML(workshop.descripcion || "Consulta servicios, datos de contacto y ubicaci\u00f3n del taller.");
+  const description = String(workshop.descripcion ?? "")
+    .trim()
+    .replace(/(?:^|(?<=[.!?])\s+)Consulta servicios, datos de contacto y ubicaci[oÃ³]n del taller\.?$/iu, "")
+    .replace(/(?:^|(?<=[.!?])\s+)Consulta en TallerMap su(?:s)? (?:ubicaci[oÃ³]n, contacto|datos de contacto, ubicaci[oÃ³]n) y servicios disponibles\b(?:\s+(?:en|de|para)\s+[^\r\n]+)?[.!?]?$/iu, "")
+    .trim();
+  const descriptionHTML = description
+    ? `<p class="taller-descripcion">${escapeHTML(description)}</p>`
+    : "";
   const services = Array.isArray(workshop.servicios) ? workshop.servicios : [];
   const serviceHTML = services.length ? services.map(s => `<span>${escapeHTML(serviceLabel(s))}</span>`).join("") : "<span>Taller mec\u00e1nico</span>";
   const contacts = [];
@@ -93,7 +100,7 @@ function renderWorkshop(workshop, index) {
   contacts.push(`<a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}" aria-label="Ver servicios de ${name}">Ver servicios</a>`);
   if (map) contacts.push(`<a class="accion-mapa" href="${escapeHTML(map)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${name} en Google Maps">Abrir en Google Maps</a>`);
   if (web) contacts.push(`<a href="${escapeHTML(web)}" target="_blank" rel="noopener noreferrer">Web</a>`);
-  return `<article class="taller-card" data-taller-index="${index}" data-taller-slug="${escapeHTML(slug)}"><div class="taller-informacion"><h3><a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}">${name}</a></h3><p class="ubicacion">\u2316 ${address || "Ubicaci\u00f3n no indicada"}</p><p class="taller-descripcion">${description}</p><div class="especialidades">${serviceHTML}</div>${renderSchedule(workshop.horarios)}<div class="taller-pie"><span class="taller-contactos">${contacts.join("") || "Sin contacto publicado"}</span></div></div></article>`;
+  return `<article class="taller-card" data-taller-index="${index}" data-taller-slug="${escapeHTML(slug)}"><div class="taller-informacion"><h3><a class="enlace-ficha-taller" href="/talleres/${encodeURIComponent(slug)}">${name}</a></h3><p class="ubicacion">\u2316 ${address || "Ubicaci\u00f3n no indicada"}</p>${descriptionHTML}<div class="especialidades">${serviceHTML}</div>${renderSchedule(workshop.horarios)}<div class="taller-pie"><span class="taller-contactos">${contacts.join("") || "Sin contacto publicado"}</span></div></div></article>`;
 }
 
 // Lee atributos HTML sin depender de su orden ni del tipo de comillas.
