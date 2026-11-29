@@ -28,6 +28,11 @@ function canonicalize(s, original, name) {
   out = out.replaceAll(name + " y " + name, name).replaceAll(name + "/" + name, name);
   return out;
 }
+function cleanAlicanteAddress(location) {
+  return location
+    .replace(/\b(\d{5})[.,]?\s+(?:Alacant|Alicante)(?:,\s*Alicante)?,\s*\1(?=,\s*Alicante$|,\s*Alicante,\s*Alicante$)/gi, "$1")
+    .replace(/,\s*Alicante,\s*Alicante$/i, ", Alicante");
+}
 function titleFor(name) {
   const first = "Talleres mecánicos en " + name + " | TallerMap";
   if (first.length <= 65) return first;
@@ -39,10 +44,13 @@ function fixMunicipality(html, original, newName, fileName) {
   if (!originalCanonical) throw Error("Falta canonical en " + fileName);
   const originalCards = (html.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   const stored = [];
+  const isAlicante = path.basename(fileName) === "alacant-alicante-03014.html";
   // Workshop names/descriptions remain verbatim. Only geographic labels are changed.
   let out = html.replace(/<article\b[^>]*class="[^"]*\btaller-card\b[^"]*>[\s\S]*?<\/article>/gi, block => {
-    const updated = block.replace(/(<p class="ubicacion">)([\s\S]*?)(<\/p>)/gi, (all,a,location,b) =>
-      a + canonicalize(location, original, newName) + b);
+    const updated = block.replace(/(<p class="ubicacion">)([\s\S]*?)(<\/p>)/gi, (_all, opening, location, closing) => {
+      const label = canonicalize(location, original, newName);
+      return opening + (isAlicante ? cleanAlicanteAddress(label) : label) + closing;
+    });
     stored.push(updated);
     return "PLACEHOLDER_TALLERMAP_CARD_" + (stored.length - 1) + "_END";
   });
