@@ -53,6 +53,9 @@ function fixMunicipality(html, original, newName, fileName) {
     : isCapital ? newName + " capital" : newName;
   out = out.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + entities(titleFor(titleName)) + "</title>");
   out = out.replace(/PLACEHOLDER_TALLERMAP_CARD_(\d+)_END/g, (_m,i) => stored[Number(i)]);
+  if (path.basename(fileName) === "castello-de-la-plana-castellon-de-la-plana-12040.html") {
+    out = out.replace(/Castelló de la Plana\s*\/\s*Castell[oó]n de la Plana/g, "Castellón de la Plana");
+  }
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   const newCards = (out.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   if (originalCanonical !== newCanonical || newCards !== originalCards) {
