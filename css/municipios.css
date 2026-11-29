@@ -461,10 +461,10 @@ body.pagina-municipio > .pie > .copyright {
 
 #lista-talleres .taller-contactos > a {
     display: inline-flex;
-    min-height: 44px;
+    min-height: 36px;
     align-items: center;
     justify-content: center;
-    padding: 8px 10px;
+    padding: 5px 9px;
     border-radius: 8px;
     background: #eef3f9;
     color: #15395c;
