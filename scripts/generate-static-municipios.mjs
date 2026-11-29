@@ -358,7 +358,8 @@ function updatePageStructuredData(head, description) {
 function updateSEO(html, municipality, workshopCount) {
   const capitalNames = {
     "valencia-46250.html": "Valencia capital",
-    "alacant-alicante-03014.html": "Alicante capital"
+    "alacant-alicante-03014.html": "Alicante capital",
+    "castello-de-la-plana-castellon-de-la-plana-12040.html": "Castellón de la Plana capital"
   };
   const title = municipalityTitle(capitalNames[municipality.fileName] ?? municipality.name);
   const description = seoDescription(municipality, workshopCount);

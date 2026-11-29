@@ -36,6 +36,7 @@ jobs:
           grep -q '<title>Talleres mecánicos en Alicante capital | TallerMap</title>' municipios/alacant-alicante-03014.html
           grep -q '<title>Talleres mecánicos en Jativa | TallerMap</title>' municipios/xativa-46145.html
           grep -q '<title>Talleres mecánicos en Valencia capital | TallerMap</title>' municipios/valencia-46250.html
+          grep -Fq '<title>Talleres mecánicos en Castellón de la Plana capital | TallerMap</title>' municipios/castello-de-la-plana-castellon-de-la-plana-12040.html
       - name: Publicar páginas municipales y catálogo corregidos
         shell: bash
         run: |

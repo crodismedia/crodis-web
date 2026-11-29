@@ -48,7 +48,9 @@ function fixMunicipality(html, original, newName, fileName) {
   });
   out = canonicalize(out, original, newName);
   const isCapital = /(?:^|\/)(?:valencia-46250|alacant-alicante-03014)\.html$/.test(fileName);
-  const titleName = isCapital ? newName + " capital" : newName;
+  const titleName = path.basename(fileName) === "castello-de-la-plana-castellon-de-la-plana-12040.html"
+    ? "Castellón de la Plana capital"
+    : isCapital ? newName + " capital" : newName;
   out = out.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + entities(titleFor(titleName)) + "</title>");
   out = out.replace(/PLACEHOLDER_TALLERMAP_CARD_(\d+)_END/g, (_m,i) => stored[Number(i)]);
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
