@@ -65,10 +65,7 @@ function fixMunicipality(html, original, newName, fileName) {
       const label = canonicalize(location, original, newName);
       return opening + (isAlicante ? cleanAlicanteAddress(label) : label) + closing;
     });
-    stored.push(updated.replace(
-      /(<span class="taller-contactos">)([\s\S]*?)(<\/span>)/g,
-      (_match, opening, links, closing) => opening + normalizeWorkshopActions(links) + closing
-    ));
+    stored.push(updated);
     return "PLACEHOLDER_TALLERMAP_CARD_" + (stored.length - 1) + "_END";
   });
   out = canonicalize(out, original, newName);
@@ -81,6 +78,10 @@ function fixMunicipality(html, original, newName, fileName) {
   if (path.basename(fileName) === "castello-de-la-plana-castellon-de-la-plana-12040.html") {
     out = out.replace(/Castelló de la Plana\s*\/\s*Castell[oó]n de la Plana/g, "Castellón de la Plana");
   }
+  out = out.replace(
+    /(<span class="taller-contactos">)([\s\S]*?)(<\/span>)/g,
+    (_match, opening, links, closing) => opening + normalizeWorkshopActions(links) + closing
+  );
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   const newCards = (out.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   if (originalCanonical !== newCanonical || newCards !== originalCards) {
