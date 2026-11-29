@@ -24,7 +24,15 @@ function variants(s) {
 function canonicalize(s, original, name) {
   let out = s;
   for (const [a,b] of replacementsProvince) out = out.replaceAll(a,b);
-  for (const a of variants(original)) out = out.replaceAll(a, entities(a) === a ? name : entities(name));
+  const suffix = name.slice(original.length);
+  if (name.startsWith(original) && /^\p{L}+$/u.test(original) && /^\p{L}$/u.test(suffix)) {
+    const municipalName = new RegExp(`(?<![\\p{L}])${original}${suffix}*(?![\\p{L}])`, "gu");
+    out = out.replace(municipalName, name);
+  } else {
+    for (const a of variants(original)) {
+      if (a !== name) out = out.replaceAll(a, entities(a) === a ? name : entities(name));
+    }
+  }
   // The Valencia page previously used "Valencia y València" in editorial text.
   out = out.replaceAll(name + " y " + name, name).replaceAll(name + "/" + name, name);
   return out;
