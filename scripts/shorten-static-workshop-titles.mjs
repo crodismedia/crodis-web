@@ -23,7 +23,7 @@ function shortCity(city){
 function makeTitle(name,city){
   const local=shortCity(city);
   const candidates=[
-    `${name} | Taller en ${local} | TallerMap`,
+    `${name} en ${local} | TallerMap`,
     `${name} | ${local} | TallerMap`,
     `${name} | Taller mecánico | TallerMap`,
     `${name} | TallerMap`
@@ -54,7 +54,7 @@ for(const entry of fs.readdirSync(DIR,{withFileTypes:true})){
   if(!titleMatch)continue;
   scanned++;
   const current=decodeHtml(titleMatch[1].replace(/<[^>]+>/g,'')).trim();
-  if(current.length>=MIN&&current.length<=MAX)continue;
+  const titleNeedsShortening=current.length<MIN||current.length>MAX;
 
   const nameMatch=html.match(/<h1[^>]*id=["']taller-nombre["'][^>]*>([\s\S]*?)<\/h1>/i);
   const cityMatch=html.match(/<p><strong>Municipio:<\/strong>\s*([\s\S]*?)<\/p>/i);
@@ -64,15 +64,42 @@ for(const entry of fs.readdirSync(DIR,{withFileTypes:true})){
   const city=decodeHtml(cityMatch[1].replace(/<[^>]+>/g,'')).trim();
   if(!name||!city)continue;
 
-  const next=makeTitle(name,city);
+  const local=shortCity(city);
+  const standardTitle=current===`${name} | Taller en ${local} | TallerMap`;
+  const next=titleNeedsShortening||standardTitle ? makeTitle(name,city) : current;
   if(next.length>MAX)stillLong++;
   if(next.length<MIN)stillShort++;
-  html=html.replace(titleMatch[0],`<title>${esc(next)}</title>`);
-  fs.writeFileSync(file,html,'utf8');
-  changed++;
+  const original=html;
+  if(next!==current)html=html.replace(titleMatch[0],()=>`<title>${esc(next)}</title>`);
+  const meta=html.match(/<meta\s+name="description"\s+content="([^"]*)"\s*\/?>/i);
+  const standardDescription=`Consulta teléfono, dirección, horarios, servicios y cómo llegar a ${name} en ${city}.`;
+  if(meta&&decodeHtml(meta[1])===standardDescription){
+    const schema=html.match(/<script\b[^>]*id="datos-estructurados-taller"[^>]*>([\s\S]*?)<\/script>/i);
+    if(schema){
+      let data;
+      try{data=JSON.parse(schema[1]);}catch{}
+      const street=data?.address?.streetAddress;
+      if(typeof street==='string'&&street.trim()){
+        const location=`${name} en ${city}, ${street.trim()}.`;
+        const topics=['servicios','cómo llegar'];
+        if(data.telephone)topics.unshift('teléfono');
+        if(data.openingHoursSpecification?.length)topics.splice(-1,0,'horario');
+        const last=topics.pop();
+        const detail=` Consulta ${topics.join(", ")} y ${last}.`;
+        const description=location.length+detail.length<=165 ? location+detail : `${name} en ${city}.${detail}`;
+        if(description.length<=165){
+          html=html.replace(meta[0],()=>`<meta name="description" content="${esc(description)}">`);
+        }
+      }
+    }
+  }
+  if(html!==original){
+    fs.writeFileSync(file,html,'utf8');
+    changed++;
+  }
 }
 console.log(`TITLES_ESCANEADOS=${scanned}`);
-console.log(`TITLES_ACORTADOS=${changed}`);
+console.log(`FICHAS_SEO_ACTUALIZADAS=${changed}`);
 console.log(`TITLES_AUN_LARGOS=${stillLong}`);
 console.log(`TITLES_AUN_CORTOS=${stillShort}`);
 if(stillLong>0||stillShort>0)process.exitCode=1;
