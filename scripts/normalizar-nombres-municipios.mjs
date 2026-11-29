@@ -70,7 +70,7 @@ function fixMunicipality(html, original, newName, fileName) {
   let out = html.replace(/<article\b[^>]*class="[^"]*\btaller-card\b[^"]*>[\s\S]*?<\/article>/gi, block => {
     const updated = block.replace(/(<p class="ubicacion">)([\s\S]*?)(<\/p>)/gi, (_all, opening, location, closing) => {
       const label = canonicalize(location, original, newName);
-      return opening + (isAlicante ? cleanAlicanteAddress(label) : label) + closing;
+      return opening + label + closing;
     });
     stored.push(updated);
     return "PLACEHOLDER_TALLERMAP_CARD_" + (stored.length - 1) + "_END";
@@ -90,6 +90,10 @@ function fixMunicipality(html, original, newName, fileName) {
     (_match, opening, links, closing) => opening + normalizeWorkshopActions(links) + closing
   );
   out = out.replace(/<article\b[^>]*class="[^"]*\btaller-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/gi, placeWorkshopActions);
+  if (isAlicante) {
+    out = out.replace(/(<p class="ubicacion">)([^<]+)(<\/p>)/g,
+      (_match, opening, address, closing) => opening + cleanAlicanteAddress(address) + closing);
+  }
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   const newCards = (out.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   if (originalCanonical !== newCanonical || newCards !== originalCards) {
