@@ -53,6 +53,13 @@ function normalizeWorkshopActions(contacts) {
   );
 }
 
+function placeWorkshopActions(card) {
+  const actions = card.match(/<div class="taller-pie">\s*<span class="taller-contactos">[\s\S]*?<\/span>\s*<\/div>/);
+  const address = card.match(/<p class="ubicacion">[\s\S]*?<\/p>/);
+  if (!actions || !address) return card;
+  return card.replace(actions[0], "").replace(address[0], () => address[0] + actions[0]);
+}
+
 function fixMunicipality(html, original, newName, fileName) {
   const originalCanonical = html.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   if (!originalCanonical) throw Error("Falta canonical en " + fileName);
@@ -82,6 +89,7 @@ function fixMunicipality(html, original, newName, fileName) {
     /(<span class="taller-contactos">)([\s\S]*?)(<\/span>)/g,
     (_match, opening, links, closing) => opening + normalizeWorkshopActions(links) + closing
   );
+  out = out.replace(/<article\b[^>]*class="[^"]*\btaller-card\b[^"]*"[^>]*>[\s\S]*?<\/article>/gi, placeWorkshopActions);
   const newCanonical = out.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"/i)?.[1];
   const newCards = (out.match(/<article\b[^>]*class="[^"]*\btaller-card\b/g) || []).length;
   if (originalCanonical !== newCanonical || newCards !== originalCards) {

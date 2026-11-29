@@ -450,7 +450,7 @@ body.pagina-municipio > .pie > .copyright {
 /* Acciones visibles de las fichas en los listados municipales. */
 #lista-talleres .taller-pie {
     display: block;
-    margin-top: 12px;
+    margin: 8px 0 12px;
 }
 
 #lista-talleres .taller-contactos {
