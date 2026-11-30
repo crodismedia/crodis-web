@@ -31,22 +31,56 @@ async function fetchRows() {
   return Array.isArray(rows) ? rows : [];
 }
 
+function formatAddress(address, postal, city) {
+  const parts = clean(address).replace(/\bProvince of (Castellón|Alicante|Valencia)\b/gi, '$1').split(',').map(part => part.trim()).filter(Boolean);
+  const code = clean(postal);
+  const embedded = parts.findLastIndex(part => /^\d{5}(?:\s|$)/.test(part));
+  const locality = clean(city);
+  if (embedded < 0) {
+    if (code && locality && parts.at(-1) === locality) parts.pop();
+    parts.push([code, locality].filter(Boolean).join(' '));
+  } else {
+    const postalPart = parts[embedded];
+    const existingCode = postalPart.slice(0, 5);
+    for (let i = 0; i < embedded; i++) {
+      parts[i] = parts[i].replace(new RegExp(`\\b${existingCode}\\b`, 'g'), '').replace(/\s+/g, ' ').trim();
+    }
+    if (postalPart === existingCode && locality && parts[embedded + 1] !== locality) parts[embedded] += ` ${locality}`;
+    const fold = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const town = fold(postalPart.slice(5).trim());
+    const aliases = locality.split('/').map(name => fold(name.trim()));
+    if (town && locality && !aliases.some(alias => town.includes(alias) || alias.includes(town)) && !parts.includes(locality)) {
+      parts.splice(embedded + 1, 0, locality);
+    }
+  }
+  return parts.filter(Boolean).join(', ');
+}
+
+function actionLinks(phone, phoneDisplay, maps, slug, web) {
+  const external = ' target="_blank" rel="noopener noreferrer"';
+  function button(kind, icon, label, href, attrs = '') {
+    return `<a class="accion-${kind}" href="${escapeHTML(href)}"${attrs}><span aria-hidden="true">${icon}</span>${label}</a>`;
+  }
+  return [
+    phone && button('telefono', '☎', 'Llamar', `tel:${phone}`, ` aria-label="Llamar al ${escapeHTML(phoneDisplay || phone)}" title="${escapeHTML(phoneDisplay || phone)}"`),
+    maps && button('mapa', '➜', 'Cómo llegar', maps, external),
+    button('ficha', '▤', 'Ver ficha', `/desguace/${slug}`),
+    web && button('web', '↗', 'Web', web, external)
+  ].filter(Boolean).join(' ');
+}
+
 function renderCard(d) {
   const slug = clean(d.slug, 160).toLowerCase();
   if (!/^[a-z0-9-]{2,160}$/.test(slug)) return '';
   const name = clean(d.nombre || 'Desguace', 120);
   const municipality = clean(d.municipio, 80);
-  const address = [d.direccion, d.codigo_postal, d.municipio].filter(Boolean).map(v => clean(v,120)).join(', ');
+  const address = formatAddress(d.direccion, d.codigo_postal, municipality);
   const services = Array.isArray(d.servicios) ? d.servicios.filter(Boolean).slice(0,5) : [];
   const phone = safePhone(d.telefono);
   const phoneDisplay = formatPhoneDisplay(d.telefono);
   const web = safeWeb(d.web);
   const maps = safeWeb(d.google_maps_url);
-  const links = [
-    phone ? `<a href="tel:${escapeHTML(phone)}">${escapeHTML(phoneDisplay || phone)}</a>` : '',
-    maps ? `<a href="${escapeHTML(maps)}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>` : '',
-    web ? `<a href="${escapeHTML(web)}" target="_blank" rel="noopener noreferrer">Web</a>` : ''
-  ].filter(Boolean).join(' · ');
+  const links = actionLinks(phone, phoneDisplay, maps, slug, web);
   return `<article class="desguace-card" data-desguace-slug="${escapeHTML(slug)}">` +
     `<p class="desguace-localidad">${escapeHTML(municipality)}</p>` +
     `<h3><a href="/desguace/${escapeHTML(slug)}">${escapeHTML(name)}</a></h3>` +
@@ -78,10 +112,6 @@ for (const key of Object.keys(groups)) {
 
 html = html.replace(/(<p id="contador-desguaces-publicados"[^>]*>)[\s\S]*?(<\/p>)/i, `$1${rows.length} desguaces publicados$2`);
 html = html
-  .replace(/\.desguace-card h3\{[^}]*\}/, '.desguace-card h3{margin:3px 0 0;font-size:1.08rem;line-height:1.3}.desguace-card h3 a{color:#155eef;text-decoration:none;font-weight:800}.desguace-card h3 a:hover,.desguace-card h3 a:focus{text-decoration:underline}')
-  .replace(/\.desguace-acciones\{[^}]*\}/, '.desguace-acciones{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;color:#667085}')
-  .replace(/\.desguace-acciones a\{[^}]*\}/, '.desguace-acciones a{display:inline;color:#155eef;text-decoration:none;font-weight:700;font-size:.9rem}')
-  .replace(/\.desguace-acciones a:nth-child\(n\+2\)\{[^}]*\}/, '.desguace-acciones a:hover,.desguace-acciones a:focus{text-decoration:underline}')
   .replace(/\s*<script src="https:\/\/cdn\.jsdelivr\.net\/npm\/@supabase\/supabase-js@[^\"]+"><\/script>/i, '')
   .replace(/\s*<script src="js\/supabase\.js[^\"]*"><\/script>/i, '')
   .replace(/\s*<script src="js\/desguaces-publico\.js[^\"]*"><\/script>/i, '');
