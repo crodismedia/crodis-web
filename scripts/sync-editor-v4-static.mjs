@@ -911,7 +911,7 @@ function syncDirectory(changes) {
       '<div class="enlaces">' +
       call +
       '<a href="/talleres/' + esc(slug) + '">Ver ficha</a>' +
-      '<a href="' + esc(maps) + '" target="_blank" rel="noopener">Maps</a>' +
+      '<a href="' + esc(maps) + '" target="_blank" rel="noopener">Cómo llegar</a>' +
       '</div></article>';
 
     const index = cards.findIndex(item =>
