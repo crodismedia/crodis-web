@@ -1,4 +1,4 @@
-import { workshopRoute } from "./municipal-workshop-route.mjs";
+import { verifiedWorkshopRoute, workshopRoute } from "./municipal-workshop-route.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -73,6 +73,8 @@ function renderSchedule(schedule) {
 }
 
 function mapsURL(workshop, rawName) {
+  const verified = verifiedWorkshopRoute(workshopSlug(workshop));
+  if (verified) return verified;
   const route = workshopRoute([workshop.direccion, workshop.codigo_postal, workshop.ciudad, workshop.provincia].filter(Boolean).join(", "));
   if (route) return route;
 

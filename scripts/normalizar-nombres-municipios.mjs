@@ -1,4 +1,4 @@
-import { workshopRoute } from "./municipal-workshop-route.mjs";
+import { verifiedWorkshopRoute, workshopRoute } from "./municipal-workshop-route.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -70,6 +70,12 @@ function placeWorkshopActions(card) {
 }
 
 function alignWorkshopRoute(card) {
+  const slug = card.match(/^<article\b[^>]*\bdata-taller-slug="([^"]+)"/i)?.[1];
+  const verified = verifiedWorkshopRoute(slug);
+  if (verified) {
+    return card.replace(/(<a class="accion-mapa" href=")https:\/\/www\.google\.com\/maps\/dir\/\?[^"]+(")/,
+      (_match, opening, closing) => opening + verified.replaceAll("&", "&amp;") + closing);
+  }
   const address = card.match(/<p class="ubicacion">\s*(?:⌖\s*)?([^<]+)<\/p>/);
   if (!address) return card;
 

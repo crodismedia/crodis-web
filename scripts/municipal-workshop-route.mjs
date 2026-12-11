@@ -1,3 +1,33 @@
+// Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
+const verifiedMunicipalPlaces = new Map([
+  [
+    "automocion-utiel-s-l-utiel-45ada907",
+    [
+      "Automoción Utiel, Utiel",
+      "ChIJN4MQzJjMYA0Rnxgi1Pq2ivQ"
+    ]
+  ],
+  [
+    "automoviles-carcel-utiel-76f92b56",
+    [
+      "Automóviles Cárcel, Utiel",
+      "ChIJqaMv0KHMYA0RGYrTnDpmGBQ"
+    ]
+  ],
+  [
+    "adaptaciones-de-vehiculos-pmr-talleres-carlos-burjassot-5fedd1be",
+    [
+      "Adaptaciones Talleres Carlos PMR, Burjassot",
+      "ChIJ9aZ0pplFYA0RXY1r30gbzg4"
+    ]
+  ]
+]);
+
+export function verifiedWorkshopRoute(slug) {
+  const match = verifiedMunicipalPlaces.get(slug);
+  return match ? "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(match[0]) + "&destination_place_id=" + match[1] : "";
+}
+
 function normalizePlace(value) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 }
