@@ -1,0 +1,339 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "c224bc81-3c80-44b2-9162-a803bcc5ce68",
+      "nombre": "Grillo's Motor Famili",
+      "slug": "grillo-s-motor-famili-vall-de-almonacid-c224bc81",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/vall-de-almonacid/grillo%27s-motor-famili-14534964.html",
+        "https://firmania.es/vall-de-almonacid/grillos-motor-famili-2638118"
+      ],
+      "nota": "Ambas fichas actualizadas el 03/07/2026; pueden compartir proveedor."
+    },
+    {
+      "id": "4b765a09-4aa2-46b6-acbc-f33ed7d3878f",
+      "nombre": "ALM Motos",
+      "slug": "alm-motos-peniscola-4b765a09",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/alm-motos/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/alm-motos-21701"
+      ],
+      "nota": "Coinciden identidad y semana completa."
+    },
+    {
+      "id": "e11c1754-9fb4-4438-a6b7-2d4ce36d1e23",
+      "nombre": "Motociclos Alcora",
+      "slug": "motociclos-alcora-l-alcora-e11c1754",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/l-alcora/motociclos-alcora-c-b--12799660.html",
+        "https://firmania.es/l-alcora/motociclos-alcora-cb-915403"
+      ],
+      "nota": "Coincidencia entre directorios que pueden compartir proveedor."
+    },
+    {
+      "id": "a1ef5126-c64e-4b3a-9b2a-78a5b19ed4c1",
+      "nombre": "Rapid Car Platinium",
+      "slug": "rapid-car-platinium-la-vall-d-uixo-a1ef5126",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/rapid-car-platinium/",
+        "https://automedesindustrial.es/la-vall-duixo/rapid-car-platinium/"
+      ],
+      "nota": "Dos directorios coinciden; AutoYas muestra otra jornada (https://www.autoyas.com/ES/Castell%C3%B3n/111470120464613/Rapid-Car). Se priorizan las dos fichas coincidentes, vigencia no confirmada por propietario."
+    }
+  ],
+  "pendientes_revision": [
+    "Extreme Choppers: discrepancia de jornada continua y partida",
+    "Maestro: horario atípico con lunes y viernes cerrado, falta contraste",
+    "Moto Motor Molina: horario de concesionario no desglosado por días",
+    "Sermoto: fuente consultada sin horario",
+    "Repris: directorio sin horario",
+    "Electroinyección Garbi: otra sede en resultados"
+  ],
+  "despliegue": "no verificado"
+}
