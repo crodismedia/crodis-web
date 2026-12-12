@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "criterion": "Business name and matching address checked against two public sources; not verified by calling.",
+  "records": [
+    {
+      "slug": "talleres-mector-ontinyent-45cfbdc7",
+      "phone": "962912004",
+      "municipal": "municipios/ontinyent-46184.html",
+      "sources": [
+        "https://www.paginasamarillas.es/f/ontinyent/talleres-mector_233225937_000000001.html",
+        "https://empresite.eleconomista.es/TALLERES-MECTOR.html"
+      ]
+    },
+    {
+      "slug": "talleres-t-pedron-requena-1fccde34",
+      "phone": "961676836",
+      "municipal": "municipios/requena-46213.html",
+      "sources": [
+        "https://www.cylex.es/requena/talleres-t--pedron-14079679.html",
+        "https://comparayrepara.com/comunidad-valenciana/valencia/requena/talleres-t-pedron/"
+      ]
+    },
+    {
+      "slug": "lagasca-garage-castello-de-la-plana-5cfd1301",
+      "phone": "605934732",
+      "municipal": "municipios/castello-de-la-plana-castellon-de-la-plana-12040.html",
+      "sources": [
+        "https://www.autojam.es/directorio/ficha/lagasca-garage-castellon-de-la-plana-54652/",
+        "https://guiatalleres.com/talleres/lagasca-garage/"
+      ]
+    },
+    {
+      "slug": "rafa-s-garage-benijofar-c2ea9540",
+      "phone": "966715321",
+      "municipal": "municipios/benijofar-03034.html",
+      "sources": [
+        "https://saboritcb.es/rafas-garage/",
+        "https://alicantetop.com/rafas-garage/"
+      ]
+    },
+    {
+      "slug": "el-taller-de-migue-benifla-86917bb0",
+      "phone": "625786438",
+      "municipal": "municipios/benifla-46061.html",
+      "sources": [
+        "https://local.one/es/el-taller-de-migue-46722-304177/",
+        "https://www.google.com/maps/search/?api=1&query=El%20Taller%20de%20Migue&query_place_id=ChIJN_4LMKXpYQ0Ro_lUJJP-vfQ"
+      ]
+    }
+  ]
+}
