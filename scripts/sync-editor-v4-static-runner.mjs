@@ -25,3 +25,5 @@ try{
 // Regenerar las fichas con servicios completados durante la auditoría global.
 
 // Regeneración de cuatro fichas corregidas en auditoría de direcciones coincidentes.
+
+// Regenerar ficha Neumáticos Diago Segarra con enlace oficial Driver Center verificado.
