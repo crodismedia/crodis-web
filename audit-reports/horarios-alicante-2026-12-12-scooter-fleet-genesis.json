@@ -1,0 +1,201 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "fleet-mechanics-alicante-alacant-b5f3345a",
+      "nombre": "Fleet Mechanics Alicante",
+      "horario": "Lunes a viernes: 07:00–15:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://localitybiz.es/24353782/fleet-mechanics-alicante-alicante-alacant | https://www.einforma.com/sucursales/fleet-mechanics/alicante/ | https://coparking.ch/es/Spain/taller-reparacion-coches/fleet-mechanics-alicante-3928 | https://localitybiz.es/24353782/fleet-mechanics-alicante-alicante-alacant"
+    },
+    {
+      "slug": "genesis-plastic-repair-alacant-alicante-06254bde",
+      "nombre": "Genesis Plastic Repair",
+      "horario": "Lunes a viernes: 07:00–18:00; fin de semana consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://alicante10.es/b/genesis-plastic-repair/ | https://alicantetop.com/genesis-plastic-repair/ | https://www.boe.es/diario_borme/txt.php?id=BORME-A-2023-146-03 | https://alicantetop.com/genesis-plastic-repair/ | https://torodoro.es/org/genesis-plastic-repair/c-carpinteros-1-alicante"
+    },
+    {
+      "slug": "scooter-and-cross-alacant-alicante-a32f1c7f",
+      "nombre": "Scooter And Cross",
+      "horario": "Lunes a viernes: 09:30–14:00 / 16:30–20:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.cylex.es/alicante-alicante-comunidad-valenciana/scooter-and-cross-13173624.html | https://es.espaciosweb.com/talleres-motos/alicante/alicante/ | https://www.cylex.es/alicante-alicante-comunidad-valenciana/scooter-and-cross-13173624.html | https://www.nomas900.org/scooter-and-cross-1246493"
+    }
+  ]
+}
