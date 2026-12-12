@@ -1,0 +1,124 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 0,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4234,
+    "pendientes": 521
+  },
+  "candidatos_revisados": [
+    [
+      "Benito Ballester Antonio",
+      "Quesa",
+      "Horario semanal no corroborado"
+    ],
+    [
+      "José Federico Andreu Moreno",
+      "Rafelbunyol",
+      "Sin horario corroborado"
+    ],
+    [
+      "RAFEL Automoción",
+      "Rafelbunyol",
+      "Ficha comercial sin horario"
+    ],
+    [
+      "Rafel Motor C.B.",
+      "Rafelbunyol",
+      "Autingo indica 09–19 jueves y viernes en distintas capturas; falta semana completa y segunda fuente; teléfono distinto en ficha comercial"
+    ],
+    [
+      "Talleres Hermanos Pérez",
+      "Rafelbunyol",
+      "Dos fichas consultadas sin horario"
+    ],
+    [
+      "Talleres Rafelcolor",
+      "Rafelbunyol",
+      "Autingo indica viernes cerrado en captura; no extrapolar"
+    ],
+    [
+      "Talleres Tamarit Mazcuñan",
+      "Rafelbunyol",
+      "Clasificación mecanizado de piezas; revisar actividad"
+    ],
+    [
+      "Femenia Escriva",
+      "Rafelcofer",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Martínez Gutiérrez",
+      "Riba-roja de Túria",
+      "Dirección y teléfono coinciden en Páginas Amarillas; sin horario"
+    ],
+    [
+      "Crespo Martí Chapa y Pintura",
+      "Riola",
+      "Horario localizado pertenece a Sueca y teléfono distinto"
+    ],
+    [
+      "Salvador Pitarch Ballester",
+      "Rocafort",
+      "Sin horario corroborado"
+    ],
+    [
+      "Andrés González Bonaque",
+      "Sagunto",
+      "Ficha comercial sin horario"
+    ],
+    [
+      "Juan José Moll Sebastià",
+      "Sagunto",
+      "Sin horario corroborado"
+    ],
+    [
+      "Raúl Gómez Correcher",
+      "Sagunto",
+      "Horarios discrepantes según ficha comercial"
+    ],
+    [
+      "Talleres Salvador",
+      "Sagunto",
+      "No corroborado horario completo de posventa; tallerguia muestra jueves 08–14 y 15–17:30; otras fichas inaccesibles"
+    ],
+    [
+      "Torres Juesas J.",
+      "Sagunto",
+      "Sin horario corroborado"
+    ],
+    [
+      "Jesús Montesinos Estevan",
+      "Serra",
+      "Sin horario corroborado"
+    ],
+    [
+      "Serra Automoción",
+      "Serra",
+      "Teléfono y dirección coinciden en Firmania; horario no corroborado"
+    ],
+    [
+      "Portacoches Lohr Servicios Talleres",
+      "Silla",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Els Barqueres",
+      "Silla",
+      "Teléfonos distintos; sin horario corroborado"
+    ]
+  ],
+  "fuentes_consultadas": [
+    "https://www.autingo.es/taller-mecanico/valencia/rafelbunyol/rafel-motor-c-b",
+    "https://saboritcb.es/talleres-hnos-perez-cb/",
+    "https://map24.es/taller-de-reparacion-de-automoviles/valencian-community/89769",
+    "https://www.artemek.com/rafelbunyol/talleres",
+    "https://www.autingo.es/taller-mecanico/valencia/rafelbunyol/talleres-rafelcolor-plancha-y-pintura-s-l",
+    "https://saboritcb.es/talleres-crespo-martichapa-y-pintura/",
+    "https://saboritcb.es/talleres-els-barqueres/",
+    "https://tallerguia.es/opel-talleres-salvador-sagunt/",
+    "https://www.paginasamarillas.es/f/riba-roja-de-turia/talleres-martinez-gutierrez-s-l-_233426188_000000001.html"
+  ],
+  "nota": "Varias fuentes inaccesibles. El incremento global de cuatro registros no corresponde a escrituras de esta revisión. No se modifican fichas ni Vercel."
+}
