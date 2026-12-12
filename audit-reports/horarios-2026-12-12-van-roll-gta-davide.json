@@ -1,0 +1,235 @@
+{
+  "fecha": "2026-12-12",
+  "estado": "guardado en Supabase; no implica despliegue",
+  "talleres": [
+    {
+      "nombre": "Van & Roll",
+      "slug": "van-roll-aigues-a4e7e55e",
+      "horarios": {
+        "lunes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "19:00"
+            }
+          ]
+        },
+        "martes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "19:00"
+            }
+          ]
+        },
+        "miercoles": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "19:00"
+            }
+          ]
+        },
+        "jueves": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "19:00"
+            }
+          ]
+        },
+        "viernes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "15:00"
+            }
+          ]
+        },
+        "sabado": {
+          "cerrado": true,
+          "turnos": []
+        },
+        "domingo": {
+          "cerrado": true,
+          "turnos": []
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/aigues/van-roll--taller-de-camperizaciones-14191699.html",
+        "https://camperizando.es/camperizador/van-roll/"
+      ]
+    },
+    {
+      "nombre": "Garage Tune Auto Alicante",
+      "slug": "garage-tune-auto-alicante-alacant-2308a73f",
+      "horarios": {
+        "lunes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "15:00",
+              "cierre": "18:00"
+            }
+          ]
+        },
+        "martes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "15:00",
+              "cierre": "18:00"
+            }
+          ]
+        },
+        "miercoles": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "15:00",
+              "cierre": "18:00"
+            }
+          ]
+        },
+        "jueves": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "15:00",
+              "cierre": "18:00"
+            }
+          ]
+        },
+        "viernes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "09:00",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "15:00",
+              "cierre": "18:00"
+            }
+          ]
+        },
+        "sabado": {
+          "cerrado": true,
+          "turnos": []
+        },
+        "domingo": {
+          "cerrado": true,
+          "turnos": []
+        }
+      },
+      "fuentes": [
+        "https://firmania.es/alicante-alicante-comunidad-valenciana/gta-alicante-2637684",
+        "https://getpits.com/es/listing/auto-taller-gta-alicante/"
+      ]
+    },
+    {
+      "nombre": "Taller Davide",
+      "slug": "taller-davide-albal-78c4a378",
+      "horarios": {
+        "lunes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "08:30",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "16:00",
+              "cierre": "20:00"
+            }
+          ]
+        },
+        "martes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "08:30",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "16:00",
+              "cierre": "20:00"
+            }
+          ]
+        },
+        "miercoles": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "08:30",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "16:00",
+              "cierre": "20:00"
+            }
+          ]
+        },
+        "jueves": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "08:30",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "16:00",
+              "cierre": "20:00"
+            }
+          ]
+        },
+        "viernes": {
+          "cerrado": false,
+          "turnos": [
+            {
+              "apertura": "08:30",
+              "cierre": "14:00"
+            },
+            {
+              "apertura": "16:00",
+              "cierre": "20:00"
+            }
+          ]
+        },
+        "sabado": {
+          "cerrado": true,
+          "turnos": []
+        },
+        "domingo": {
+          "cerrado": true,
+          "turnos": []
+        }
+      },
+      "fuentes": [
+        "https://firmania.es/albal/taller-davide-912901",
+        "https://encuentre-abierto.es/albal/taller-davide-392560"
+      ]
+    }
+  ]
+}
