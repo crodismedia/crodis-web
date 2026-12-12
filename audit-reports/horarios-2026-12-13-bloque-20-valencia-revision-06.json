@@ -1,0 +1,120 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 4,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4214,
+    "pendientes": 541
+  },
+  "actualizaciones": [
+    {
+      "id": "af34543f-04fe-4bfe-9334-b53140d8bfb6",
+      "nombre": "Cona Cars",
+      "horario": "L-V 08:30–14:00 y 16:00–19:00; S-D cerrado",
+      "fuentes": [
+        "https://concesionario.directoriogratis.es/cona-cars/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/cona-cars-59601"
+      ]
+    },
+    {
+      "id": "f3741d60-50e3-4ac9-a44e-f42c6757e549",
+      "nombre": "Taller El Perellis",
+      "horario": "L-V 08:00–13:30 y 15:30–20:00; S-D cerrado",
+      "fuentes": [
+        "https://saboritcb.es/taller-el-perellis/",
+        "https://techmotor.es/taller-el-perellis/"
+      ],
+      "nota": "Pueden compartir origen de datos."
+    },
+    {
+      "id": "dc0b7462-3045-48f1-a35f-1714be9dc60e",
+      "nombre": "Gusauto Import",
+      "horario": "L-V 09:00–14:00 y 15:30–19:30; S-D cerrado",
+      "fuentes": [
+        "https://saboritcb.es/gusauto-import/",
+        "https://abiertos.es/gusauto-import_i37836/servicios/talleres-camiones"
+      ],
+      "nota": "Segunda fuente antigua, coincide horario de lunes y viernes en resultados; Yofindo indica horario general distinto en otra dirección."
+    },
+    {
+      "id": "ddfe4220-cdd7-43a3-beef-59865d81035a",
+      "nombre": "Gasmocion S.L.",
+      "horario": "Lunes a viernes: 08:30–18:30 según varios directorios. Confirmar con el taller si hay pausa a mediodía. Sábado y domingo: cerrado.",
+      "fuentes": [
+        "https://saboritcb.es/gasmocion-sl/",
+        "https://encuentre-abierto.es/loriguilla/gasmocion-sl-587339",
+        "https://valenciarunner.com/lugar/gasmocion-s-l-loriguilla",
+        "https://gasmocion.com/"
+      ],
+      "nota": "Nomas900 publica turno partido distinto; se conserva advertencia."
+    }
+  ],
+  "pendientes": [
+    [
+      "Taller Órbita Tecniauto",
+      "Moeve muestra todos los días cerrado; no confirmar cierre definitivo"
+    ],
+    [
+      "Talleres La Mar",
+      "Sin horario corroborado"
+    ],
+    [
+      "Francisco Javier Terol Casanova",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Borrás Oviedo",
+      "Sin horario corroborado"
+    ],
+    [
+      "+KM",
+      "Identificado como gasolinera; no copiar horario de gasolinera"
+    ],
+    [
+      "Talleres Sayfer",
+      "Directorios lo clasifican como carpintería metálica; revisar coincidencia"
+    ],
+    [
+      "Hermanos Gonzaclim",
+      "Sin horario corroborado"
+    ],
+    [
+      "Fiat Autodem",
+      "No se pudo acceder al horario detallado"
+    ],
+    [
+      "Francisco Bori Torres",
+      "Sin horario corroborado"
+    ],
+    [
+      "Taller José L. Montesinos",
+      "Teléfonos discrepantes"
+    ],
+    [
+      "Taller Sánchez Ibáñez",
+      "Horario desconocido en directorio"
+    ],
+    [
+      "Talleres Ausina",
+      "Una fuente con horario; falta contraste horario"
+    ],
+    [
+      "Talleres Roig",
+      "Sin horario corroborado"
+    ],
+    [
+      "Alfonso Bellver Aullana",
+      "Sin horario corroborado"
+    ],
+    [
+      "B & B Soluciones",
+      "Sin horario atribuible al taller"
+    ],
+    [
+      "G & M Automoción",
+      "Horario detallado inaccesible"
+    ]
+  ],
+  "nota": "Sin cambios directos en Vercel. No se verificó despliegue público. Algunas fuentes secundarias pueden compartir origen; algunos resultados accesibles solo mediante fragmentos de búsqueda."
+}
