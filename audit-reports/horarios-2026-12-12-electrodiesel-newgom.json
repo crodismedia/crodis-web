@@ -1,0 +1,161 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "2125aa75-22f0-4619-9353-147684cd611c",
+      "nombre": "Electrodiesel Castellón S.L.",
+      "slug": "bosch-car-service-electrodiesel-castellon-almassora-982a3c44",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/electrodiesel-castellon-sl-bosch-car-service/",
+        "https://www.cylex.es/almassora/electrodiesel-castellon-s-l--bosch-car-service-13713396.html",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/electrodiesel-castellon-s-l-bosch-car-service-21142"
+      ]
+    },
+    {
+      "id": "3ec56331-27b9-479c-8c62-0eeb8bedda85",
+      "nombre": "Newgom",
+      "slug": "newgom-almoradi-3ec56331",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://firmania.es/almoradi/newgom-sl-710151",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/newgom-s-l-2630"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "Talleres Graval: jornada partida y continua discrepantes",
+    "Cristalbox Aldaia: horarios divergentes",
+    "RPM Motor: posible coincidencia de dirección con Electromecánica El Camí",
+    "Talleres Alemany: actividad del local dudosa"
+  ],
+  "despliegue": "no verificado"
+}
