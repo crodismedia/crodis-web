@@ -1,0 +1,182 @@
+{
+  "fecha": "2026-12-12",
+  "investigados": 20,
+  "actualizados": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4187,
+    "pendientes": 568
+  },
+  "actualizacion": {
+    "id": "7a274958-c0ea-4db1-8e89-cc9c50e77fac",
+    "nombre": "Talleres KS Motor",
+    "horarios": {
+      "lunes": {
+        "turnos": [
+          {
+            "apertura": "09:00",
+            "cierre": "14:00"
+          },
+          {
+            "apertura": "15:30",
+            "cierre": "18:30"
+          }
+        ],
+        "cerrado": false
+      },
+      "martes": {
+        "turnos": [
+          {
+            "apertura": "09:00",
+            "cierre": "14:00"
+          },
+          {
+            "apertura": "15:30",
+            "cierre": "18:30"
+          }
+        ],
+        "cerrado": false
+      },
+      "miercoles": {
+        "turnos": [
+          {
+            "apertura": "09:00",
+            "cierre": "14:00"
+          },
+          {
+            "apertura": "15:30",
+            "cierre": "18:30"
+          }
+        ],
+        "cerrado": false
+      },
+      "jueves": {
+        "turnos": [
+          {
+            "apertura": "09:00",
+            "cierre": "14:00"
+          },
+          {
+            "apertura": "15:30",
+            "cierre": "18:30"
+          }
+        ],
+        "cerrado": false
+      },
+      "viernes": {
+        "turnos": [
+          {
+            "apertura": "09:00",
+            "cierre": "13:30"
+          },
+          {
+            "apertura": "16:00",
+            "cierre": "18:30"
+          }
+        ],
+        "cerrado": false
+      },
+      "sabado": {
+        "turnos": [],
+        "cerrado": true
+      },
+      "domingo": {
+        "turnos": [],
+        "cerrado": true
+      }
+    },
+    "fuentes": [
+      "https://guiatalleres.com/talleres/talleres-ks-motor/",
+      "https://www.google.com/maps/search/?api=1&query=Talleres+KS+Motor+Carcaixent&query_place_id=ChIJt1K3NNC6YQ0RqcUtInRMW5U"
+    ],
+    "nota": "Coinciden horario del listado comercial y Guía Talleres, aunque Coparking muestra otro horario."
+  },
+  "pendientes": [
+    [
+      "Motor Beniparrell",
+      "Autingo muestra solo viernes y dirección distinta"
+    ],
+    [
+      "Talleres Framo",
+      "Sin horario específico confirmado"
+    ],
+    [
+      "Taller Stolz",
+      "No confundir con taller de Valencia capital"
+    ],
+    [
+      "Auto Asensio",
+      "Sociedad figura inactiva; verificar negocio físico"
+    ],
+    [
+      "Ont-Boc Llunes",
+      "Sin horario confirmado"
+    ],
+    [
+      "Auto-Mecánica Buñol",
+      "Sociedad figura inactiva"
+    ],
+    [
+      "Perpiñauto",
+      "Sin horario publicado en Cylex ni Autojam"
+    ],
+    [
+      "Planchista El Guerra",
+      "Sin horario confirmado"
+    ],
+    [
+      "Auto Perucho",
+      "Sociedad figura inactiva"
+    ],
+    [
+      "Pascual Blaya Requena",
+      "Sin horario semanal"
+    ],
+    [
+      "Talleres Juan Castillo",
+      "Autingo dirección discrepante y horario de un solo día"
+    ],
+    [
+      "Vicente Sanchis Barberá",
+      "Sin horario confirmado"
+    ],
+    [
+      "Bernardo José Puig Llopis",
+      "Sin horario confirmado"
+    ],
+    [
+      "Paco Cortell",
+      "Sin horario confirmado"
+    ],
+    [
+      "Hermanos Sebastián Hervás",
+      "Sociedad figura inactiva"
+    ],
+    [
+      "Muñoz Oliver",
+      "Sin horario semanal confirmado"
+    ],
+    [
+      "Automóvil San José",
+      "Sin coincidencia fiable"
+    ],
+    [
+      "Taller Automoción Polit",
+      "Horarios distintos en Guía Talleres y ficha comercial"
+    ],
+    [
+      "Taller Mecánico Lucas",
+      "Ficha comercial indica cierre temporal; comprobar antes de cambiar estado"
+    ]
+  ],
+  "fuentes_revision": [
+    "https://www.iberinform.es/empresa/893155/auto-asensio",
+    "https://www.iberinform.es/empresa/1276374/auto-mecanica-bunol",
+    "https://www.iberinform.es/empresa/181836/auto-perucho",
+    "https://www.iberinform.es/empresa/830410/hermanos-sebastian-hervas",
+    "https://guiatalleres.com/talleres/taller-automocion-polit/",
+    "https://talleresvalenciastolz.com/",
+    "https://autojam.es/directorio/ficha/agerauto-talleres-perpinauto-mecanica-y-electricidad-del-automovil-burjassot-19676/"
+  ],
+  "nota": "No se cambian estados ni se modifica Vercel. No se verificó despliegue público."
+}
