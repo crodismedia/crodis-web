@@ -1,0 +1,123 @@
+{
+  "fecha": "2026-12-12",
+  "objetivo": 20,
+  "actualizados": 0,
+  "recuento_inicial": {
+    "activos": 4755,
+    "con_horario": 4177,
+    "pendientes": 578
+  },
+  "criterio": "No publicar horarios contradictorios o sin confirmación suficiente. No se modifican las fichas.",
+  "candidatos": [
+    {
+      "nombre": "Talleres y Rectificados Valencia",
+      "ciudad": "Albal",
+      "resultado": "Sin horario en web oficial",
+      "fuentes": [
+        "https://www.talleresyrectificadosvalencia.com/contacto/"
+      ]
+    },
+    {
+      "nombre": "Domingo Mecánica del Automóvil",
+      "ciudad": "Aldaia",
+      "resultado": "Horarios contradictorios",
+      "fuentes": [
+        "https://domingomecanica.es/",
+        "https://guiatalleres.com/talleres/domingo-car-service/",
+        "https://valenciarunner.com/lugar/domingo-car-service-aldaia"
+      ]
+    },
+    {
+      "nombre": "Talleres Aram",
+      "resultado": "Dos horarios distintos en la propia web",
+      "fuentes": [
+        "https://talleresaram.es/"
+      ]
+    },
+    {
+      "nombre": "Auto Permas",
+      "resultado": "Horario y datos de sucursal discrepantes",
+      "fuentes": [
+        "https://localitybiz.es/24347142/auto-permas-s-l-requena",
+        "https://www.cylex.es/requena/auto-permas-s-l--11746384.html"
+      ]
+    },
+    {
+      "nombre": "Talleres Mundomotor",
+      "resultado": "Horarios contradictorios",
+      "fuentes": [
+        "https://saboritcb.es/talleresmundomotor/",
+        "https://tallerjoancarles.es/talleres-mundomotor-taller-mecanico-en-sedavi-valencia/"
+      ]
+    },
+    {
+      "nombre": "Talleres Ceferino Arenas",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "Tallers i Gruies Ayelo",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "Bombita MotorSport",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "Talleres RCC",
+      "resultado": "Sin horario publicado"
+    },
+    {
+      "nombre": "Electro Blasco",
+      "resultado": "Sin horario semanal confirmado"
+    },
+    {
+      "nombre": "Garibor Trucks & Cars",
+      "resultado": "Sin horario completo confirmado"
+    },
+    {
+      "nombre": "Reta Cargo",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "Rodes Albal",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "Manzaneda Herrera",
+      "resultado": "Coincidencia Google pendiente de validar"
+    },
+    {
+      "nombre": "Hijos de Tomás Hernández",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "Motorsport El Chicharrero",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "SDM Tapizados",
+      "resultado": "Dirección discrepante entre Aldaia y Manises"
+    },
+    {
+      "nombre": "Servicio Taller Valencia",
+      "resultado": "Sin horario confirmado"
+    },
+    {
+      "nombre": "AHR Motorsport",
+      "resultado": "Teléfono y horario discrepantes",
+      "fuentes": [
+        "https://www.muchoneumatico.com/talleres-neumaticos/valencia/alfafar/ahr-2107",
+        "https://tallerjoancarles.es/ahr-motorsport-taller-mecanico-en-alfafar-valencia/"
+      ]
+    },
+    {
+      "nombre": "Talleres Graval",
+      "resultado": "Horarios contradictorios",
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-graval-58108",
+        "https://saboritcb.es/talleres-graval/"
+      ]
+    }
+  ],
+  "observacion": "13 registros adicionales contienen google_horario_regular, pero están marcados revision_coincidencia o sin_coincidencia_google. No copiar automáticamente."
+}
