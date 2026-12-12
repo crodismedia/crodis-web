@@ -437,3 +437,16 @@ function buildWorkshopExperience(){
  console.log("WORKSHOP EXPERIENCE SUMMARY "+JSON.stringify({audited:urls.length,...stats,unsupportedExamples:unsupported}));
 }
 buildWorkshopExperience();
+
+
+const missingPhones=[];
+for(const m of fs.readFileSync("sitemap-talleres.xml","utf8").matchAll(/<loc>(.*?)<\/loc>/g)){
+ const route=new URL(m[1]).pathname;
+ const html=fs.readFileSync(route.slice(1)+"/index.html","utf8");
+ const x=html.match(/<script\b[^>]*id="datos-estructurados-taller"[^>]*>([\s\S]*?)<\/script>/i);
+ if(!x)continue;
+ const b=JSON.parse(x[1]);
+ if(!b.telephone)missingPhones.push({route,name:b.name,address:b.address,services:b.hasOfferCatalog?.itemListElement?.map(x=>x.itemOffered?.name),website:b.sameAs});
+}
+console.log("MISSING PHONES COUNT "+missingPhones.length);
+for(const x of missingPhones)console.log("MISSING PHONE "+JSON.stringify(x));
