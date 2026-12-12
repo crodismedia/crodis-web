@@ -1,0 +1,67 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 2,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4282,
+    "pendientes": 473
+  },
+  "actualizaciones": [
+    {
+      "id": "a2303826-c515-4d16-9c89-aec4b1a341a4",
+      "nombre": "MK Autoreparaturen",
+      "horario": "L-V 10:00–18:00; S-D cerrado",
+      "fuentes": [
+        "https://talleresmecanicos.com.es/es-es/i/2451-mk-autoreparaturen-sl-deutsche-autowerkstatt/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/mk-autoreparaturen-sl-deutsche-autowerkstatt-4227"
+      ],
+      "nota": "Coinciden horario y dirección; teléfono confirmado por primera fuente. Posible origen común."
+    },
+    {
+      "id": "6298689b-98f6-47c9-9303-8d1beac8f010",
+      "nombre": "Electromecánica Mazón",
+      "horario": "L-J 09:00–14:00 y 16:00–19:30 (otra fuente 20:00); V 08:00–14:00; S-D cerrado según TallerGuía",
+      "fuentes": [
+        "https://tallerguia.es/electro-mecanica-mazon-sl-orihuela/",
+        "https://lacronicademurcia.com/lugar/electro-mecanica-mazon-sl-orihuela"
+      ],
+      "nota": "Discrepancia de media hora en cierre; advertencia incluida."
+    }
+  ],
+  "pendientes": [
+    "Motos Mahiques",
+    "Taller Avenida",
+    "Autonil Antonio Raso",
+    "Francisco Ortuño Belmonte",
+    "Manuel Riquelme Fuentes",
+    "MT Racing",
+    "Talleres Graupor",
+    "Francisco Ibiza Mengual",
+    "Julio González y Otro C.B.",
+    "Polifibra de Pego",
+    "Autoreparaciones Hernández",
+    "ERT Mototienda",
+    "Taller Albamart",
+    "Taller Mecánico Huerta Torres",
+    "Talleres Hermanos Amat",
+    "Taller Chapa y Pintura Jesús Bonillo",
+    "Talleres Rodauto Pilar",
+    "TJ's British Auto Repair Centre"
+  ],
+  "alertas": [
+    {
+      "nombre": "Jesús Bonillo",
+      "nota": "Horario en Saborit, teléfono distinto y segunda fuente inaccesible."
+    },
+    {
+      "nombre": "Motos Mahiques",
+      "nota": "Horario en Saborit; segunda fuente inaccesible."
+    },
+    {
+      "nombre": "TJ's British Auto Repair Centre",
+      "nota": "Cybo indica cierre permanente; no se modifica estado sin confirmación."
+    }
+  ],
+  "nota": "Búsqueda preliminar de los 20 candidatos; 18 sin corroboración suficiente. El aumento global incluye escrituras concurrentes. No se modificó ni verificó Vercel. Cobertura incluye horarios parciales."
+}
