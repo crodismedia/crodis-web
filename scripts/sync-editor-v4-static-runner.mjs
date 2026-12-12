@@ -35,3 +35,5 @@ try{
 // Regeneración del lote de horarios de Motos Martín, Neumáticos Alejandro y Automecánica RC.
 
 // Regeneración de horarios de ELAT, Taller Domingo e Hijos y Taller Alhama.
+
+// Regeneración de horarios PowerFix, Speed Motors, Beralcar y Wall-auto.
