@@ -1,0 +1,65 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 3,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4288,
+    "pendientes": 467
+  },
+  "actualizaciones": [
+    {
+      "id": "29f768b6-1616-4fc9-b2ce-0364e3a08613",
+      "nombre": "Oleza Motor SEAT Redován",
+      "horario": "L-V 08:15–13:30 y 15:30–18:00; sábado cerrado; domingo consultar",
+      "fuentes": [
+        "https://seat.gruposerranoautomocion.es/contacto-direcciones/",
+        "https://www.gruposerranoautomocion.com/taller/"
+      ],
+      "nota": "Dos páginas oficiales del mismo grupo; horario de taller, no ventas."
+    },
+    {
+      "id": "1f0cd6ca-ec62-4110-8608-66af4add584f",
+      "nombre": "Meka Motos",
+      "horario": "L-V 08:00–14:00 y 16:30–20:00; fin de semana cerrado según Cylex; confirmar",
+      "fuentes": [
+        "https://www.cylex.es/sant-vicent-del-raspeig-alicante-comunidad-valenciana/meka-motos-12951765.html",
+        "https://www.autoyas.com/ES/San-Vicente-del-Raspeig/656502921150853/Meka-Motos",
+        "https://www.espainfo.com/meka-motos-F110CC8021FD942"
+      ],
+      "nota": "Espainfo indica apertura y cierre diferentes."
+    },
+    {
+      "id": "d3a30cc4-f883-4b7c-b1b0-1f039fa72ee8",
+      "nombre": "Taller PDR Motor",
+      "horario": "Franja común L-V 09:00–14:00; tarde consultar; S-D cerrado",
+      "fuentes": [
+        "https://tallerguia.es/taller-pdr-motor-sant-vicent-del-raspeig/",
+        "https://saboritcb.es/taller-pdr-motor/",
+        "https://alicantetop.com/taller-pdr-motor/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-pdr-motor-4654"
+      ],
+      "nota": "Horario parcial, las fuentes discrepan."
+    }
+  ],
+  "pendientes": [
+    "Luis Barberá Cervera",
+    "Taller El Pla",
+    "Auto One Group",
+    "Motos Quino",
+    "Taller Escorza",
+    "Motovicio",
+    "Autochapa Canastell",
+    "Injecturb",
+    "Leyzan Automoción",
+    "Renovauto Taller",
+    "Talleres Jover Llorca",
+    "Talleres Lizmar",
+    "Tecnoseñoria S.L.",
+    "Juan Rocamora Ruiz",
+    "Talleres Paypa",
+    "Asensio Hernández Campillo",
+    "EDS Auto"
+  ],
+  "nota": "Búsqueda preliminar de 20 candidatos; 17 sin corroboración suficiente. No se modificó ni verificó Vercel. El aumento global incluye escrituras concurrentes."
+}
