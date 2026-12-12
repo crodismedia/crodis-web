@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "19306f3e-e656-4222-adc2-98f77af75422",
+      "nombre": "Tec-Niko Taller",
+      "slug": "tec-niko-taller-manises-19306f3e",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://comparayrepara.com/comunidad-valenciana/valencia/manises/tec-niko-taller/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/tec-niko-taller-21838"
+      ]
+    }
+  ]
+}
