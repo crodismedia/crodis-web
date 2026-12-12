@@ -1,0 +1,158 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "538e5100-71f4-4c07-a83d-d79bd0e89753",
+      "nombre": "Riverocar",
+      "slug": "riverocar-catarroja-538e5100",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://riverocar.com/contacto/"
+    },
+    {
+      "id": "4465e9c9-c286-4dda-bfbf-ce76e5569cd7",
+      "nombre": "Gaspar Motos",
+      "slug": "gaspar-motos-xabia-4465e9c9",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://gasparmotos.com/en/ubicacion"
+    }
+  ],
+  "pendientes_revision": [
+    "Tallers Fixbocar: fuentes con diferentes horarios y sábado",
+    "Domingo Mecánica: dos webs con horarios diferentes",
+    "Talleres Vilop: discrepancia viernes y cierre"
+  ],
+  "despliegue": "no verificado"
+}
