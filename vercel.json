@@ -1,5 +1,5 @@
 {
-  "buildCommand": null,
+  "buildCommand": "node scripts/optimize-municipio-seo.mjs",
   "redirects": [
     {
       "source": "/talleres/taller-mecanico-pascual-glover-valencia-d0149a54",
