@@ -1,0 +1,187 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 0,
+  "talleres": [
+    {
+      "id": "9cc0f27d-c2aa-4d56-a6ce-5cf592579fde",
+      "nombre": "Reta Cargo S.L.",
+      "ciudad": "Albal",
+      "slug": "reta-cargo-s-l-albal-9cc0f27d",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Páginas Amarillas identifica dirección y teléfono, sin horario."
+    },
+    {
+      "id": "34a57c4d-3004-4a6f-9cfc-dea5fdde064b",
+      "nombre": "Rodes Albal S.L.",
+      "ciudad": "Albal",
+      "slug": "rodes-albal-s-l-albal-34a57c4d",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Autingo muestra únicamente domingo cerrado; semana sin confirmar."
+    },
+    {
+      "id": "10d87c37-021b-435f-86f8-39cfcb51afcd",
+      "nombre": "Chapa y Pintura Agua Amarga",
+      "ciudad": "Alacant/Alicante",
+      "slug": "chapa-y-pintura-agua-amarga-alacant-10d87c37",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Carfy declara horario no disponible; discrepancia de dirección en directorio de polígono."
+    },
+    {
+      "id": "4e9cf39c-b888-4427-b974-1f1ad70b03e4",
+      "nombre": "Electro Blasco S.L.",
+      "ciudad": "Albaida",
+      "slug": "electro-blasco-s-l-albaida-4e9cf39c",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Autingo publica jueves 09:00–14:00 / 16:00–19:30 únicamente; ficha cartográfica sin horario."
+    },
+    {
+      "id": "c1490b4c-a8c9-48ff-9b84-357c5a9ac0a5",
+      "nombre": "Garibor Trucks & Cars",
+      "ciudad": "Albaida",
+      "slug": "garibor-trucks-cars-albaida-c1490b4c",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Firmania y EncuentreAbierto localizan sede Albaida, pero ficha completa inaccesible; no usar horario de Bellreguard."
+    },
+    {
+      "id": "0fa4943c-eac6-41eb-affa-bae10eb1f023",
+      "nombre": "TALLERS I GRUIES AYELO",
+      "ciudad": "Aielo de Malferit",
+      "slug": "tallers-i-gruies-ayelo-aielo-de-malferit-0fa4943c",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Páginas Amarillas y ASTAC: identidad localizada, sin horario semanal confirmado."
+    },
+    {
+      "id": "85e93468-9f12-4b7b-bc53-c4652f687049",
+      "nombre": "Soler Chapa y Pintura",
+      "ciudad": "Alacant/Alicante",
+      "slug": "soler-chapa-y-pintura-alacant-alicante-85e93468",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Talleres Jimar no publica horas; Nexo Mecánico no accesible."
+    },
+    {
+      "id": "9407c814-afdd-4ffb-a90c-3221fa27ebaa",
+      "nombre": "Frances Richard",
+      "ciudad": "Alacant/Alicante",
+      "slug": "frances-richard-alicante-9407c814",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Nomas900: identidad localizada; sin horario confirmado."
+    },
+    {
+      "id": "4e59f06e-a6c3-4802-8ba5-cd174b050086",
+      "nombre": "Bombita MotorSport",
+      "ciudad": "Alaquàs",
+      "slug": "bombita-motorsport-alaquas-4e59f06e",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Artemek declara horario no publicado."
+    },
+    {
+      "id": "5a04f071-88c1-404f-bdd9-8db6f588ff7e",
+      "nombre": "Talleres RCC",
+      "ciudad": "Alaquàs",
+      "slug": "talleres-rcc-alaquas-5a04f071",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Ficha cartográfica sin horario; Taller Joan Carles indica horario desconocido."
+    },
+    {
+      "id": "3d924817-38ff-4935-9ca5-82543af90c8e",
+      "nombre": "José & Tito S.L.",
+      "ciudad": "Alacant/Alicante",
+      "slug": "jose-tito-s-l-alicante-3d924817",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Misma dirección de otros talleres; no trasladar horarios de otra razón social."
+    },
+    {
+      "id": "7346db8c-9d59-42b9-a0b8-b6625ea98d5b",
+      "nombre": "José Esquer Cases",
+      "ciudad": "Alacant/Alicante",
+      "slug": "jose-esquer-cases-alicante-7346db8c",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Búsqueda por nombre y dirección sin horario verificable."
+    },
+    {
+      "id": "071795c1-e4bc-42b8-b30e-01b1b1cb3c02",
+      "nombre": "La Talladora Mecánica",
+      "ciudad": "Alacant/Alicante",
+      "slug": "la-talladora-mecanica-alicante-071795c1",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Cylex y Firmania identifican dirección; falta horario semanal."
+    },
+    {
+      "id": "e365dfe9-6c58-443f-9312-dab75139fa1a",
+      "nombre": "Talleres Aldebarán",
+      "ciudad": "Alacant/Alicante",
+      "slug": "talleres-aldebaran-alicante-e365dfe9",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Páginas Amarillas identifica dirección; evitar confusión con talleres de Aldebarán 59 o 61."
+    },
+    {
+      "id": "75ff5d37-8a90-400c-a0a6-5de4ed36d71a",
+      "nombre": "Valcon Carrocería S.L.",
+      "ciudad": "Alacant/Alicante",
+      "slug": "valcon-carroceria-s-l-alicante-75ff5d37",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Directorios identifican dirección, pero sin horario verificable."
+    },
+    {
+      "id": "3b1d09b8-a753-45f6-883b-928c2ca771f9",
+      "nombre": "Juan Francisco Martínez Molina",
+      "ciudad": "Alacant/Alicante",
+      "slug": "juan-francisco-martinez-molina-alicante-3b1d09b8",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Búsqueda por nombre y dirección sin horario verificable."
+    },
+    {
+      "id": "7e267714-da77-43e3-b567-7be1ab2c09c3",
+      "nombre": "José Manuel Juárez Cámara",
+      "ciudad": "Alacant/Alicante",
+      "slug": "jose-manuel-juarez-camara-alicante-7e267714",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Ficha cartográfica sin horario; Nexo Mecánico no accesible."
+    },
+    {
+      "id": "869d80e6-c72f-48aa-bd98-279f9e9a03e4",
+      "nombre": "Francisco Cantos Peral",
+      "ciudad": "Alacant/Alicante",
+      "slug": "francisco-cantos-peral-alicante-869d80e6",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Páginas Amarillas: identidad localizada, sin horario."
+    },
+    {
+      "id": "9a97c860-2eb9-4e5b-a06f-902bcb06a398",
+      "nombre": "Antonio Sánchez Rodenas",
+      "ciudad": "Alacant/Alicante",
+      "slug": "antonio-sanchez-rodenas-alicante-9a97c860",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Carfy y Búsqueda Local: sin horario confirmado."
+    },
+    {
+      "id": "f98ad207-8e7e-4da9-b18e-a9a815b77367",
+      "nombre": "Ángel Cifuentes Martínez",
+      "ciudad": "Alacant/Alicante",
+      "slug": "angel-cifuentes-martinez-alicante-f98ad207",
+      "tiene_horario": false,
+      "resultado": "Pendiente de confirmación",
+      "nota": "Directorios localizan dirección; no horario confirmado."
+    }
+  ]
+}
