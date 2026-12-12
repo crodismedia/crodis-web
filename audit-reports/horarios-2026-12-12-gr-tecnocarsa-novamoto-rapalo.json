@@ -1,0 +1,295 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "d8ae6b83-87a4-4a8e-bdbf-d9c242ca08e5",
+      "nombre": "GR Automoció",
+      "slug": "gr-automocio-benimodo-d8ae6b83",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/gr-automocio/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/gr-automocio-58626"
+      ]
+    },
+    {
+      "id": "0aa13fe2-500a-49b6-9bfe-c44ce117844b",
+      "nombre": "Carrocerías Tecnocarsa",
+      "slug": "carrocerias-tecnocarsa-gandia-0aa13fe2",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.autojam.es/directorio/ficha/carrocerias-tecnocarsa-gandia-27773/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/carrocerias-tecnocarsa-59352",
+        "https://tecnocarsa.com.es/tecnocarsa"
+      ]
+    },
+    {
+      "id": "687a2515-7127-4a76-bfca-48fcd5d39570",
+      "nombre": "Novamoto C3P",
+      "slug": "novamoto-c3p-la-vall-d-uixo-687a2515",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://firmania.es/la-vall-d-uixo/novamoto-c3p-2627868",
+        "https://concesionariosdemotos.com/tienda-novamoto",
+        "https://novamoto.bike/index.php"
+      ]
+    },
+    {
+      "id": "ce7c27fe-a9e8-49c6-8857-58b747d25d1f",
+      "nombre": "Talleres Rapalo - Scania",
+      "slug": "talleres-rapalo-scania-almassora-ce7c27fe",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.scania.com/es/es/home/admin/misc/dealer/dealer-details.html?dealer=aee2e8a6-748e-4ef9-a7b5-9e1434dec1a0",
+        "https://goodcoches.com/es/spain/talleres/castellon/almazora/"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "Transifret: discrepancias en horario",
+    "Remolques Silvestre: horario tienda y taller divergentes",
+    "Venture Fleet: solo horario de oficina",
+    "Autoprieto: dirección de web no coincide con ficha"
+  ],
+  "despliegue": "no verificado"
+}
