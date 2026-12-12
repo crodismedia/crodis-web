@@ -1,0 +1,215 @@
+{
+  "municipio": "Castellón de la Plana",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "aurelio-centelles-motos-castello-de-la-plana-42cfcac5",
+      "nombre": "Aurelio Centelles Motos",
+      "horario": "Lunes a viernes: 08:30–13:30 / 16:00–19:30; sábado y domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://sites.google.com/view/vespaaureliocentellesmoto/sobre-nosotros | https://www.paginasamarillas.es/f/castello-de-la-plana/aurelio-centelles-motos_004255444_000000001.html | https://www.cylex.es/castellon-de-la-plana/aurelio-centelles-segarra-s-l--12468211.html | https://www.paginasamarillas.es/f/castello-de-la-plana/aurelio-centelles-motos_004255444_000000001.html | https://guiademicroempresas.es/taller-mecanico/castellon/aurelio-centelles-segarra/ | https://www.cylex.es/castellon-de-la-plana/aurelio-centelles-segarra-s-l--12468211.html",
+      "observaciones": "Dirección y teléfono coinciden en fuentes sectoriales y web del negocio. Alta independiente, no se presume identidad con AC Racing. | Páginas Amarillas y Guía de Microempresas coinciden en horario semanal; Cylex indica cierre a las 19:00 el lunes. Orientativo, confirmar directamente."
+    },
+    {
+      "slug": "carrocerias-ferrer-selma-castello-de-la-plana-1afba452",
+      "nombre": "Carrocerías Ferrer Selma",
+      "horario": "Lunes a viernes: 08:00–19:00; sábado y domingo cerrado (horario general orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": "687762510",
+      "fuente": "https://www.ferrerselma.es/ | https://www.discapnet.es/talleres-para-adaptar-vehiculos | https://www.ferrerselma.es/ | https://saboritcb.es/carrocerias-ferrer-selma/ | https://www.ferrerselma.es/",
+      "observaciones": "Dos entradas de Pistonify corresponden a un único negocio. Se usa el contacto de la web oficial. | Horario general según directorio Saborit; teléfono y dirección coinciden con empresa. Web oficial no confirma horario; pendiente de segunda fuente de horario."
+    },
+    {
+      "slug": "meccanica-2005-castello-de-la-plana-6de3473c",
+      "nombre": "Meccanica 2005",
+      "horario": "Lunes a viernes: 08:00–17:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": "634934817",
+      "fuente": "https://www.ktmmeccanicacastellon.com/ | https://comparayrepara.com/comunidad-valenciana/castellon/castellon-de-la-plana/meccanica-2005/ | https://www.ktmmeccanicacastellon.com/ | https://comparayrepara.com/comunidad-valenciana/castellon/castellon-de-la-plana/meccanica-2005/",
+      "observaciones": "Taller y concesionario de motos; contacto contrastado. | Horario de web oficial corroborado por directorio; jornada continua. WhatsApp exclusivo publicado en web oficial: 634934817."
+    }
+  ]
+}
