@@ -17,3 +17,5 @@ try{
 // Sincronizar el lote de 26 altas que completa los 2.000 talleres de Alicante.
 
 // Regeneración del primer lote de 16 altas de Valencia.
+
+// Regeneración del segundo lote de 19 altas de Valencia.
