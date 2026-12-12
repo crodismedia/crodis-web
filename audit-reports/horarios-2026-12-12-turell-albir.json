@@ -1,0 +1,155 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "2426b8db-7830-4d44-8a85-fa9112283feb",
+      "nombre": "Talleres Turell",
+      "slug": "talleres-turell-alberic-2426b8db",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Talleres%20Turell&query_place_id=ChIJ47RGvm6nYQ0RFjtiPpDCK5A",
+        "https://saboritcb.es/talleres-turell/"
+      ],
+      "nota": "Horario coincidente en ficha cartográfica y directorio."
+    },
+    {
+      "id": "fb899748-de22-4b94-b0c2-31e3fe3a1dd3",
+      "nombre": "Talleres Albir Auto",
+      "slug": "talleres-albir-auto-albir-fb899748",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Talleres%20Albir%20Auto&query_place_id=ChIJlXx18dgDYg0RasztGUcckbA",
+        "https://nexomecanico.es/alicante/l-alfas-del-pi/talleres-albir-auto/"
+      ],
+      "nota": "Horario de ficha cartográfica actual, coincide con Nexo Mecánico (83 reseñas); directorios discrepantes indican otras franjas. Confirmar por teléfono antes de desplazarse."
+    }
+  ]
+}
