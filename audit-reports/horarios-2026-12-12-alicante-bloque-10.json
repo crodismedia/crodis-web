@@ -1,0 +1,800 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "025e4c04-321b-4315-9a7f-c6f8c5eeff64",
+      "nombre": "Marco Motor's",
+      "slug": "marco-motors-la-nucia-025e4c04",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/marco-motor-s-4096",
+        "https://alicantetop.com/marco-motors/"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "ae217d81-dc82-4e69-8f3c-c5daad9e271f",
+      "nombre": "Motorauto",
+      "slug": "motorauto-monovar-ae217d81",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/motorauto-3988",
+        "https://saboritcb.es/motorauto/"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "13f459ce-1ba5-4a40-bd7d-b32e3bd0176a",
+      "nombre": "Taller Safor Union",
+      "slug": "taller-safor-union-ondara-13f459ce",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-safor-union-4231",
+        "https://guiatalleres.com/talleres/taller-safor-union/",
+        "https://saboritcb.es/taller-safor-union/"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "5e34c686-9ccb-4143-8247-91799411f53e",
+      "nombre": "Talleres Alcon",
+      "slug": "talleres-alcon-finestrat-5e34c686",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tallerjoancarles.es/talleres-alcon-taller-de-reparacion-de-automoviles-en-finestrat-alicante/",
+        "https://alicantetop.com/talleres-alcon/"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "cb4f51ad-9f0d-46e5-a618-7201b18ce618",
+      "nombre": "GT Autos (Bernachapa)",
+      "slug": "gt-autos-bernachapa-rojales-cb4f51ad",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.tallergtautos.com/contacto",
+        "https://www.poligonolabernada.com/"
+      ],
+      "nota": "Horario de web oficial; segunda fuente corrobora identidad."
+    },
+    {
+      "id": "6314b6d9-2961-443f-ab74-43866c89b24e",
+      "nombre": "Otescar Garage",
+      "slug": "otescar-garage-finestrat-6314b6d9",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.todosbiz.es/otescar-965-89-88-37",
+        "https://www.cylex.es/finestrat/otescar-13082724.html",
+        "https://www.turismofinestrat.org/descubre/otestar"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "6f3a45a1-bc62-445e-971d-308b4a901d8a",
+      "nombre": "Enter ALC",
+      "slug": "enter-alc-mutxamel-6f3a45a1",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/enter-alc-4079",
+        "https://saboritcb.es/enter-alc/",
+        "https://localitybiz.es/24327044/enter-alc-mutxamel"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "77eeac5c-7ddc-4210-a56f-bea4fcb87e0f",
+      "nombre": "Taller Báuti Sport",
+      "slug": "taller-bauti-sport-villajoyosa-77eeac5c",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://talleresmecanicos.com.es/es-es/i/1345-bauti-sport-castrol-service/",
+        "https://www.paginasamarillas.es/f/la-vila-joiosa-villajoyosa/taller-bauti-sport_218360634_000000001.html"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    },
+    {
+      "id": "b3c354c5-d92c-4255-adae-8fc81ecd57ba",
+      "nombre": "Taller Relleu",
+      "slug": "taller-relleu-la-vila-joiosa-villajoyosa-b3c354c5",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/taller-relleu/",
+        "https://tallerjoancarles.es/taller-relleu-taller-de-reparacion-de-automoviles-en-villajoyosa-alicante/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-relleu-61072"
+      ],
+      "nota": "Tres directorios coinciden, Pits indica otro tramo diario; vigencia requiere confirmación directa."
+    },
+    {
+      "id": "1ad323ec-344c-45dd-bded-0eb9ca1e0c60",
+      "nombre": "Cele Projet",
+      "slug": "cele-projet-novelda-1ad323ec",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "17:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "17:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "17:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "17:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "17:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/en/Spain/car-repair-shop/cele-projet-4131",
+        "https://tallerjoancarles.es/cele-projet-taller-de-reparacion-de-motos-en-novelda-alicante/"
+      ],
+      "nota": "Fuentes públicas, no confirmación telefónica."
+    }
+  ],
+  "despliegue": "no verificado"
+}
