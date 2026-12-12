@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 2,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4271,
+    "pendientes": 484
+  },
+  "actualizaciones": [
+    {
+      "id": "5fcfe2ca-d254-4878-a343-772f03c55548",
+      "nombre": "Mula Motor",
+      "horario": "L-J 08:30–14:00 y 16:00–20:00; V 08:30–17:00; S-D cerrado",
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/mula-motor-3096",
+        "https://saboritcb.es/mula-motor/",
+        "https://tallerjoancarles.es/mula-motor-taller-mecanico-en-el-campello-alicante/"
+      ],
+      "nota": "Coincidencias en fragmentos indexados; algunas páginas no accesibles directamente."
+    },
+    {
+      "id": "f3badde7-ed85-433c-b3da-0e447661b668",
+      "nombre": "Recauchutados Basilio S.L.",
+      "horario": "L-V 08:00–13:30 y 15:30–19:00; otros directorios cierre 20:00; sábado consultar; domingo cerrado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/el-pinos-pinoso/recauchutados-basilio-s-l-_019791102_000000001.html",
+        "https://first-stop-es.open-closed.net/pinoso-horario-pg-ind-el-cabezo-calle-8-p1",
+        "https://www.autoyas.com/ES/Pinoso/934720139881733/Recauchutados-Basilio-S.L."
+      ],
+      "nota": "Páginas Amarillas indica L-V hasta 20:00 y sábado cerrado; anuncio comercial menciona 19:00 en determinados días; First Stop indica sábado abierto. Mantener advertencia."
+    }
+  ],
+  "pendientes": [
+    [
+      "José Ramón Martínez",
+      "Sin horario corroborado"
+    ],
+    [
+      "PAECH Lackiererei",
+      "Sin resultados suficientes"
+    ],
+    [
+      "Gómez Lillo",
+      "Identidad mercantil confirmada, sin horario"
+    ],
+    [
+      "100vehiculos",
+      "Sin horario corroborado"
+    ],
+    [
+      "Alkabir Motor",
+      "Fuentes discrepan"
+    ],
+    [
+      "Auto-Alex Competición",
+      "Direcciones y horarios discrepantes"
+    ],
+    [
+      "Antonio Perea García",
+      "Sin horario corroborado"
+    ],
+    [
+      "Hermanos Perea",
+      "Posible coincidencia de actividad con otra ficha; sin horario"
+    ],
+    [
+      "Autocer",
+      "Identidad confirmada sin horario"
+    ],
+    [
+      "Chapa y Pintura Abellán",
+      "Horario no corroborado"
+    ],
+    [
+      "Garaje Autocross",
+      "Sin horario corroborado"
+    ],
+    [
+      "Neumáticos Benitachell",
+      "Fuentes de identidad coinciden, no horario"
+    ],
+    [
+      "Autos Elda Móvil",
+      "Sin horario publicado corroborado"
+    ],
+    [
+      "Javier Antonio Rivera Villa",
+      "Sin horario corroborado"
+    ],
+    [
+      "Automoción Klimov",
+      "Una fuente con franjas de lunes y viernes, falta corroboración"
+    ],
+    [
+      "Electricidad de Automóvil Helike",
+      "Sin horario en registro público"
+    ],
+    [
+      "Euromecánica de Elche",
+      "Sin horario corroborado"
+    ],
+    [
+      "Grupo Automoción Torrents & Caballero",
+      "Teléfono discrepante; sin horario"
+    ]
+  ],
+  "nota": "No se modificó ni verificó Vercel. El aumento global incluye escrituras concurrentes."
+}
