@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 4,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4223,
+    "pendientes": 532
+  },
+  "actualizaciones": [
+    {
+      "id": "77c48d85-d932-4ff7-bc02-b0a80a55c35b",
+      "nombre": "MBV Taller",
+      "horario": "L-V 09:00–18:00; S-D cerrado",
+      "fuentes": [
+        "https://guiatalleres.com/talleres/mbv-taller-taller-mecanico-en-manises-motores-diagnosis-y-pre-itv/",
+        "https://ucranianos.es/kataloh/mbv-taller/"
+      ]
+    },
+    {
+      "id": "ee9516f3-5144-46f7-8117-5b50d081c432",
+      "nombre": "Génesis Europlanxa",
+      "horario": "L-V 08:00–14:00 y 16:00–19:00; S-D cerrado",
+      "fuentes": [
+        "https://nexomecanico.es/valencia/massanassa/genesis-europlanxa-s-l-l/",
+        "https://coparking.ch/en/Spain/car-repair-shop/genesis-europlanxa-s-l-l-59686"
+      ],
+      "nota": "Nexo no informa fin de semana; Coparking indica cerrado."
+    },
+    {
+      "id": "c2cee167-3cf7-40fc-8f8e-cb732a87d88b",
+      "nombre": "SEKKOURI Automoción",
+      "horario": "Recepción y entrega L-V 09:00–19:00; sábado con cita previa; domingo cerrado según directorio",
+      "fuentes": [
+        "https://sites.google.com/view/sekkouriautomocion/inicio",
+        "https://tallerjoancarles.es/sekkouri-automocion-taller-mecanico-en-mislata-valencia/",
+        "https://encuentre-abierto.es/valencia/sekkouri-automoci%C3%B3n-590259"
+      ],
+      "nota": "Se prioriza horario de recepción de web propia, recuperado en resultados de búsqueda, sobre directorio que indica cierre 19:30."
+    },
+    {
+      "id": "88f3d83f-967d-415a-a3f8-724758590dab",
+      "nombre": "Fusauto",
+      "horario": "L-J 08:30–14:00 y 15:30–19:30; V 08:30–14:00; S-D cerrado; confirmar cierre de tarde",
+      "fuentes": [
+        "https://saboritcb.es/fusauto-cooperativa-valenciana/",
+        "https://www.autingo.es/taller-mecanico/valencia/massanassa/fusauto-coop-v"
+      ],
+      "nota": "Autingo indica cierre jueves 20:00; discrepancia visible."
+    }
+  ],
+  "pendientes": [
+    [
+      "José Francisco Carrascosa Gimeno",
+      "Sin horario corroborado"
+    ],
+    [
+      "Monvetec 21",
+      "Sin horario corroborado"
+    ],
+    [
+      "Santiago Colomer Gallego",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Dacope",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Stons",
+      "Sin horario corroborado"
+    ],
+    [
+      "Jesús Teodoro García Izquierdo",
+      "Clasificación comercial requiere revisión"
+    ],
+    [
+      "José Dolz Giner",
+      "Sin horario corroborado"
+    ],
+    [
+      "PRO Automoción",
+      "Clasificado como compraventa; falta horario de taller"
+    ],
+    [
+      "Talleres Auto Levante",
+      "Sin horario corroborado"
+    ],
+    [
+      "Ballester C.B.",
+      "Sin horario corroborado"
+    ],
+    [
+      "Mecanxpert",
+      "Firmania indica L-V 08:30–14:00 y 16:00–20:00, sábado 08:30–14:00; falta segunda fuente de horario"
+    ],
+    [
+      "Miguel Máñez Picazo",
+      "Sin horario corroborado"
+    ],
+    [
+      "Taller Jesús Felguera",
+      "Otro nombre comercial en dirección y teléfono idénticos, horarios discrepantes"
+    ],
+    [
+      "Automoción Fran",
+      "Dos directorios sin horario"
+    ],
+    [
+      "Automecánica Casanova Hermanos",
+      "Sin horario corroborado"
+    ],
+    [
+      "José Vicente Martínez Lladosa",
+      "Sin horario corroborado"
+    ]
+  ],
+  "nota": "Fuentes secundarias pueden compartir origen. Algunas páginas inaccesibles directamente; se usaron resultados indexados cuando contenían los datos. No se modificó Vercel ni verificó publicación pública."
+}
