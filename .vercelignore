@@ -3,7 +3,8 @@
 .env
 .env.*
 supabase
-scripts
+scripts/*
+!scripts/optimize-municipio-seo.mjs
 crodis-web-main
 *.csv
 *.xlsx
