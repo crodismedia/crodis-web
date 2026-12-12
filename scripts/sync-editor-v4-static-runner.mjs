@@ -31,3 +31,5 @@ try{
 // Regenerar las nueve fichas con horarios oficiales y Auto Palazón con teléfono.
 
 // Regenerar cinco fichas de Alicante con horarios contrastados en webs oficiales.
+
+// Regeneración del lote de horarios de Motos Martín, Neumáticos Alejandro y Automecánica RC.
