@@ -1,0 +1,4879 @@
+{
+  "fecha": "2026-12-12",
+  "total": 609,
+  "criterio": "1: sin estado previo; 2: comprobar identidad; 3: horario complejo; 4: sin horario publicado en consulta previa; 5: sin coincidencia o resultado. Reconsultar estado actual antes de cada escritura.",
+  "candidatos": [
+    {
+      "id": "a1511a91-2320-4596-9730-077948ecdb66",
+      "slug": "auto-palazon-alfafara-a1511a91",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "95a48da0-d201-4833-9f98-802dd3453bd6",
+      "slug": "talleres-parodi-biar-biar-95a48da0",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "b0c9d63f-3aa2-4fb9-9d9d-fdde9aeb6038",
+      "slug": "peumovil-peugeot-denia-denia-b0c9d63f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "7102599f-80a9-4dcc-856e-4af8718ce835",
+      "slug": "automocion-anton-suzuki-elche-elx-elche-7102599f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "069a2513-b936-4c36-82ae-e37a17df0409",
+      "slug": "ecological-drive-elx-elche-069a2513",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "22c170fe-fde2-4189-9e85-0f57694db1b2",
+      "slug": "toyota-medimotors-premium-elche-elx-elche-22c170fe",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "8800190e-864b-4679-993c-b1094f687370",
+      "slug": "transifret-reparaciones-la-nucia-8800190e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "fd407aab-21af-4538-94b9-ef5713e5d1ea",
+      "slug": "venture-fleet-los-montesinos-fd407aab",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "514fddb9-53e2-4f81-a327-3babc0c1bdeb",
+      "slug": "auto-dehesa-peugeot-orihuela-514fddb9",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "4735224f-a8d6-42a7-a911-9df37d24c1c3",
+      "slug": "automoviles-crespo-ford-orihuela-orihuela-4735224f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "29da8642-24ed-401d-ad3a-17d9188eafbf",
+      "slug": "moto-mas-pilar-de-la-horadada-29da8642",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "5158d620-050a-462f-b936-3b48f75195f8",
+      "slug": "brian-neumaticos-yeray-san-isidro-5158d620",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "67948451-2497-4209-b70a-3e7a59aba00b",
+      "slug": "eci-reparaciones-san-miguel-de-salinas-67948451",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "0cae41ec-994e-475d-85d5-23ccf5207df0",
+      "slug": "ruta-y-vida-motorcycles-san-vicente-0cae41ec",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "f45a3a98-6344-4ed2-9465-0f78cbeb1cfa",
+      "slug": "movil-amoros-renault-villena-villena-f45a3a98",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "89a55863-e4ad-46e1-ba77-a4607f6ffc69",
+      "slug": "ibertrans-castellon-almassora-89a55863",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "683aeb81-48d6-494b-9b2c-60a6fc75a2ba",
+      "slug": "remolques-silvestre-la-vall-d-uixo-683aeb81",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "5b9fda11-22b1-47c8-a1c8-80eb9c5299fa",
+      "slug": "monti-cars-onda-5b9fda11",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "6b886c0a-e9de-4354-9711-b8f3f85e68a6",
+      "slug": "autoespadan-renault-segorbe-segorbe-6b886c0a",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "381a5025-e089-4fc7-b91d-1fd3ee2b3b7e",
+      "slug": "domingo-mecanica-automovil-aldaia-381a5025",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "3232ac29-2273-4031-8c19-27b63b9fb211",
+      "slug": "autoagro-alfarb-3232ac29",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "16f5b313-3409-4c08-8614-2cb504e37e07",
+      "slug": "rectificados-pellicer-alzira-16f5b313",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "3730ac79-d8a2-4649-b128-df41f88c2f08",
+      "slug": "talleres-aram-llocnou-de-la-corona-3730ac79",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "ff292e36-c13a-4418-9769-c87ef9c7ba15",
+      "slug": "talleres-mundomotor-sedavi-ff292e36",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "10d87c37-021b-435f-86f8-39cfcb51afcd",
+      "slug": "chapa-y-pintura-agua-amarga-alacant-10d87c37",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "85e93468-9f12-4b7b-bc53-c4652f687049",
+      "slug": "soler-chapa-y-pintura-alacant-alicante-85e93468",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0e9749cd-6b11-4758-85dd-318f55058ff8",
+      "slug": "spark-premium-cars-albatera-0e9749cd",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1cc2ca16-9f0b-484d-b6a6-6f5f3b5246ec",
+      "slug": "rpm-motor-alcoi-alcoy-1cc2ca16",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a4fd3204-0650-40ba-bac7-e7283ca25b6c",
+      "slug": "pitstop-almoradi-a4fd3204",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c3118584-4df5-4e06-b123-c1eb5f3e83e4",
+      "slug": "auto-leader-altea-c3118584",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4794a02a-433d-4258-9d3d-5dbcb59a71a0",
+      "slug": "salvador-olivares-talleres-aspe-4794a02a",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "279690a5-d30d-4bba-99c8-72d0e16a5194",
+      "slug": "valdivino-e-hijos-aspe-279690a5",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1faa024d-433c-4077-9c65-c8e86c06b2c9",
+      "slug": "agmotor-benejuzar-1faa024d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "08c5e709-41c7-4df7-8d8e-27887fe91b63",
+      "slug": "talleres-beviauto-benejuzar-08c5e709",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "52aae0dd-ce1b-4dd3-af68-f65837744105",
+      "slug": "talleres-comur-benejuzar-52aae0dd",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "12d665a3-30cf-4d89-8efa-bf5aaf01c84e",
+      "slug": "talleres-cosme-benejuzar-12d665a3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ded1cac7-974a-4ce9-850e-7d260aa1aebc",
+      "slug": "dynamic-motor-benidorm-ded1cac7",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e8262c92-c186-4493-b2ea-748a44798901",
+      "slug": "felip-motors-benidorm-e8262c92",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "aef4fa5f-6f44-40d7-baa0-8ece89d132b2",
+      "slug": "luan-auto-sport-benidorm-aef4fa5f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "37ae3ee3-c476-488e-8b75-7b7f9c0f373e",
+      "slug": "motos-saoro-benidorm-37ae3ee3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c2ea9540-24ef-4a3d-bdec-d967185a61c5",
+      "slug": "rafa-s-garage-benijofar-c2ea9540",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "34c2f069-89f9-4828-b596-1576ecae247a",
+      "slug": "benissa-car-company-benissa-34c2f069",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a7461e44-f7de-45e2-b0e6-cba5829749e0",
+      "slug": "lh-autobodies-benissa-a7461e44",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "521e8040-e5e5-4922-ad53-742a30fad90d",
+      "slug": "talleres-garauto-benissa-521e8040",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8cc70622-92aa-4f85-acbf-afd067f73a39",
+      "slug": "jorge-baello-automocion-biar-8cc70622",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "011064e4-7fa1-426e-8483-6d8bee0c8bd0",
+      "slug": "viguauto-callosa-den-sarria-011064e4",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0e72af3e-c119-4c22-b115-d0802f4ae3d1",
+      "slug": "chapa-y-pintura-moya-callosa-de-segura-0e72af3e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8b261828-94af-45d7-b707-114e2103a064",
+      "slug": "senen-automocion-callosa-de-segura-8b261828",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "eefad1ad-4d1f-4375-aa76-17ee0753c039",
+      "slug": "renault-juan-sempere-blanes-e-hijos-castalla-castalla-eefad1ad",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a3f55f10-fd27-4b35-8392-c93311a668d8",
+      "slug": "zone-lujo-cars-catral-a3f55f10",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e5ad9ef0-95f2-4c32-8220-ffa5b66e0457",
+      "slug": "crevicotxe-crevillent-e5ad9ef0",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "387b19e0-1827-4915-bf6d-69e978c284d8",
+      "slug": "neumaticos-carlos-miras-crevillent-387b19e0",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "22832c8a-6e4a-4e32-94d6-0b16f4852320",
+      "slug": "taller-rives-auto-crevillent-22832c8a",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "65654ec0-16b2-4749-a4b0-5f8c2582c95f",
+      "slug": "demona888-automocion-denia-65654ec0",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7ba8abcd-1d16-4e25-be7d-bd34041b82ed",
+      "slug": "moreno-taller-lavadero-autos-denia-7ba8abcd",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b5cf2776-5686-44f9-9fe6-e64809a86808",
+      "slug": "elymar-auto-wagen-dolores-b5cf2776",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "76f52ed9-5ad7-45d4-845a-f428d1880faa",
+      "slug": "alkabir-motor-el-campello-76f52ed9",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "dca4cdac-e7bb-4505-ad76-c5c0de1c91e6",
+      "slug": "auto-alex-competicion-el-campello-dca4cdac",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c1e104df-2e6f-4a3c-aabc-02628872eca5",
+      "slug": "motoland-off-road-el-campello-c1e104df",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5fcfe2ca-d254-4878-a343-772f03c55548",
+      "slug": "mula-motor-el-campello-5fcfe2ca",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4f14b870-13c1-4465-8497-50b5d047cf43",
+      "slug": "chapa-y-pintura-abellan-pinoso-4f14b870",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b5883075-0ad1-4ba2-9b3e-707bd2d4b4b8",
+      "slug": "garaje-autocross-pinoso-b5883075",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f3badde7-ed85-433c-b3da-0e447661b668",
+      "slug": "recauchutados-basilio-s-l--pinoso-f3badde7",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0c6e77a1-be13-40d4-9f46-72cbfd907f1e",
+      "slug": "neumaticos-benitachell-el-poble-nou-de-benitatxell-benitachell-0c6e77a1",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c399cf8e-cd55-499e-828f-76a4f4e1ad4a",
+      "slug": "mecanica-automotriz-rafif-elda-c399cf8e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "988230e0-f924-4b04-8745-a25e93eadabb",
+      "slug": "automocion-klimov-elx-elche-988230e0",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fa4bf1eb-2a4b-448c-b8d8-92102cdc6718",
+      "slug": "electricidad-de-automovil-helike-elx-elche-fa4bf1eb",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cfa05300-25ae-429b-9ea0-81d38ea16209",
+      "slug": "grupo-automocion-torrents-caballero-elx-elche-cfa05300",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3fd4a369-481f-44c6-992c-9e93d95e88a5",
+      "slug": "talleres-gomez-galvez-elx-elche-3fd4a369",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6314b6d9-2961-443f-ab74-43866c89b24e",
+      "slug": "otescar-garage-finestrat-6314b6d9",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f7848376-c04c-463a-824f-7b4acb32c581",
+      "slug": "taller-auto-levante-finestrat-f7848376",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "82f124bb-0c0e-48aa-90dd-19e70a21dff8",
+      "slug": "taller-davip-auto-finestrat-82f124bb",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5e34c686-9ccb-4143-8247-91799411f53e",
+      "slug": "talleres-alcon-finestrat-5e34c686",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2c458c4e-5010-4622-8be8-7677d7630676",
+      "slug": "martinez-vera-s-l-formentera-del-segura-2c458c4e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f6fbde9e-3a84-4e8b-88b3-bc664dad038b",
+      "slug": "x77moto-rbsservice-gata-de-gorgos-f6fbde9e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1c81e614-6105-4751-bce9-4aafd0388513",
+      "slug": "neumaticos-top-cox-granja-de-rocamora-1c81e614",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ebfe6589-40eb-480b-ad02-7da4aaaac3c5",
+      "slug": "automocion-hondon-hondon-de-los-frailes-ebfe6589",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7c53a5ba-bc16-459d-9bad-e1878d3cc83a",
+      "slug": "neumaticos-masegosa-ibi-7c53a5ba",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "025e4c04-321b-4315-9a7f-c6f8c5eeff64",
+      "slug": "marco-motors-la-nucia-025e4c04",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ab7591b0-c142-42c0-b2ac-edb9d309d0c8",
+      "slug": "motos-artur-la-nucia-ab7591b0",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9740f2a8-634f-4bea-96ca-4ff6bd3b79dd",
+      "slug": "autocasa-taller-villajoyosa-9740f2a8",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b194a9c6-a340-40a5-89b3-4386a78192a1",
+      "slug": "neumaticos-s-roca-la-vila-joiosa-villajoyosa-b194a9c6",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b48da706-025c-456a-b7e7-99934b450f79",
+      "slug": "rsi-taller-de-motos-la-vila-joiosa-villajoyosa-b48da706",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "77eeac5c-7ddc-4210-a56f-bea4fcb87e0f",
+      "slug": "taller-bauti-sport-villajoyosa-77eeac5c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "501df1ca-e1c3-402e-8b73-89539f508390",
+      "slug": "taller-la-torreta-la-vila-joiosa-villajoyosa-501df1ca",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b3c354c5-d92c-4255-adae-8fc81ecd57ba",
+      "slug": "taller-relleu-la-vila-joiosa-villajoyosa-b3c354c5",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c667969d-4300-4ebe-9122-b1a02ab278c6",
+      "slug": "talleres-gruas-a-verdu-monforte-del-cid-c667969d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ae217d81-dc82-4e69-8f3c-c5daad9e271f",
+      "slug": "motorauto-monovar-ae217d81",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "37b20876-ec23-4f8b-af13-591cd52a2ac9",
+      "slug": "xapa-i-pintura-el-pi-muro-de-alcoy-37b20876",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6f0d5b2d-58ff-4585-89a5-f54c2bcfe4bf",
+      "slug": "automecanica-jose-navarro-mutxamel-6f0d5b2d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6f3a45a1-bc62-445e-971d-308b4a901d8a",
+      "slug": "enter-alc-mutxamel-6f3a45a1",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f7364a26-20d2-430c-b661-a0a4d25b8770",
+      "slug": "proauto-mutxamel-f7364a26",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e544bfb8-c5e7-4bb6-b149-6f40fb3ca94d",
+      "slug": "vistamotor-mutxamel-e544bfb8",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1ad323ec-344c-45dd-bded-0eb9ca1e0c60",
+      "slug": "cele-projet-novelda-1ad323ec",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b5cb4f5a-3209-4ddb-a98d-01f796a6799e",
+      "slug": "movil-amoros-renault-novelda-b5cb4f5a",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "dbe9699d-8ecb-4944-93ec-25d176713130",
+      "slug": "byrnecars-ondara-dbe9699d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a2303826-c515-4d16-9c89-aec4b1a341a4",
+      "slug": "mk-autoreparaturen-ondara-a2303826",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fe801eea-0775-4fe5-a944-8bd340e74d4c",
+      "slug": "motos-mahiques-ondara-fe801eea",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "13f459ce-1ba5-4a40-bd7d-b32e3bd0176a",
+      "slug": "taller-safor-union-ondara-13f459ce",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6298689b-98f6-47c9-9303-8d1beac8f010",
+      "slug": "electromecanica-mazon-orihuela-6298689b",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e4c926fa-b2a0-47ea-8d0c-03c3ccf43f62",
+      "slug": "mt-racing-orihuela-e4c926fa",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "13ea3558-c796-4b46-ae53-3102d67da388",
+      "slug": "tacografos-benejuzar-orihuela-13ea3558",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6a127d41-b583-4c85-b60c-720a4c91d256",
+      "slug": "talleres-galin-orihuela-6a127d41",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "34334e79-5693-46d5-b04b-3facf0c755f5",
+      "slug": "talleres-graupor-orihuela-34334e79",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "149a1803-b29a-4d13-b2c4-d2dccc63e60d",
+      "slug": "talleres-nayser-orihuela-149a1803",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0111986c-98f1-4f2e-9b1b-af3e27989ec5",
+      "slug": "talleres-ramon-oltra-orihuela-0111986c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2059de47-3aae-4970-a519-2c7e5b3e9b7d",
+      "slug": "castrol-service-miguel-signes-costa-pedreguer-2059de47",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "be1f2a11-4976-468a-be65-aa6787732964",
+      "slug": "xapa-i-pintura-bas-pedreguer-be1f2a11",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8a60575f-f491-40a1-9efc-0fa5d1a2a0aa",
+      "slug": "ert-mototienda-petrer-8a60575f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8da2fbd2-c214-45bf-a1a7-4fb600d6f7b2",
+      "slug": "taller-albamart-petrer-8da2fbd2",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4ff7bf04-373d-440d-936c-2993a68dd884",
+      "slug": "taller-mecanico-huerta-torres-petrer-4ff7bf04",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d3c7b7be-da65-4ca3-bd27-deac76dddf67",
+      "slug": "autos-merlica-pilar-de-la-horadada-d3c7b7be",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "df032beb-e502-460d-a6af-1392097f1f6a",
+      "slug": "chapa-pintura-jesus-bonillo-pilar-de-la-horadada-df032beb",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "af094f8c-c0d1-4ced-99f7-55ed2e918421",
+      "slug": "talleres-rodauto-pilar-pilar-de-la-horadada-af094f8c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f49bc91e-047d-4160-b801-8aaa7b283318",
+      "slug": "tj-s-british-auto-repair-centre-pilar-de-la-horadada-f49bc91e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4b4cf212-9d5c-469e-9046-2e45ab906e38",
+      "slug": "faz-auto-polop-4b4cf212",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "29f768b6-1616-4fc9-b2ce-0364e3a08613",
+      "slug": "oleza-motor-seat-redovan-redovan-29f768b6",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ca0dcd9a-fe8d-4107-9b1d-f6304628596c",
+      "slug": "auto-one-group-rojales-ca0dcd9a",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "45e9bf0d-192f-4948-8ab1-e280bbf78d23",
+      "slug": "europa-garage-rojales-45e9bf0d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cb4f51ad-9f0d-46e5-a618-7201b18ce618",
+      "slug": "gt-autos-bernachapa-rojales-cb4f51ad",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e6852c8e-00d1-4ca8-b5e7-031bd0f86963",
+      "slug": "talleres-tari-automocion-rojales-e6852c8e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3296f2b8-02ae-4b31-8935-adf9dc0d0354",
+      "slug": "bruno-taller-servicio-rapido-san-miguel-de-salinas-3296f2b8",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fcce7505-6ecc-473a-a5cd-12c8b8e2e45d",
+      "slug": "motos-quino-san-miguel-de-salinas-fcce7505",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e178523f-a724-405d-9c46-94fd9f176847",
+      "slug": "taller-escorza-san-miguel-de-salinas-e178523f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1481b8c9-2380-4474-b56d-494044a1ae07",
+      "slug": "motovicio-sant-joan-d-alacant-1481b8c9",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f33c0f77-e437-44a1-a17d-b8257b45b042",
+      "slug": "xtierra4x4-sant-joan-dalacant-f33c0f77",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7eba7103-9213-4529-97ab-1c4c0f2e01e9",
+      "slug": "autochapa-canastell-sant-vicent-del-raspeig-san-vicente-del-raspeig-7eba7103",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d28befbe-fa0f-4f5c-8d03-90bd88c89591",
+      "slug": "leyzan-automocion-san-vicente-d28befbe",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1f0cd6ca-ec62-4110-8608-66af4add584f",
+      "slug": "meka-motos-sant-vicent-del-raspeig-san-vicente-del-raspeig-1f0cd6ca",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "07155c24-e9ca-48ac-84c7-9cc1f4ab3104",
+      "slug": "renovauto-taller-san-vicente-07155c24",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d3a30cc4-f883-4b7c-b1b0-1f039fa72ee8",
+      "slug": "taller-pdr-motor-san-vicente-d3a30cc4",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7250e99f-f75e-4f09-a159-4a7aeadf9f77",
+      "slug": "talleres-jover-llorca-sant-vicent-del-raspeig-san-vicente-del-raspeig-7250e99f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "30ebd77f-f9d2-4e20-9af1-699cad022e48",
+      "slug": "talleres-roberto-domenech-sant-vicent-del-raspeig-san-vicente-del-raspeig-30ebd77f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "61252334-4224-4bfc-b744-ab1dc2addaaf",
+      "slug": "auto-cristal-ralarsa-torrevieja-torrevieja-61252334",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "665c1c91-168b-4668-9a64-a02e3187a6d1",
+      "slug": "oc-garage-services-torrevieja-665c1c91",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "72f9ef3b-1065-466c-adfc-91b74d5dd860",
+      "slug": "gandiauto-el-rubial-villena-72f9ef3b",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "08f59db2-6eaa-44ce-91ac-f70b36e7b49c",
+      "slug": "motos-jose-camus-villena-08f59db2",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a8bf2ca5-6c0d-4881-8492-dc19cfd290a7",
+      "slug": "repris-talleres-alcossebre-b7c774f3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5f49540c-bdf3-45ce-91c6-8d1e71497a12",
+      "slug": "tren-21-almassora-5f49540c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c75a815b-a19d-494d-8b78-d8be682fc82d",
+      "slug": "talleres-dominguez-almenara-c75a815b",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "57b46724-ab8f-45ef-8610-9d01353d0c5b",
+      "slug": "electroinyeccion-garbi-s-l-altura-57b46724",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1d4dfffb-24b3-4ea4-8d7e-f3f828ebf3b5",
+      "slug": "talleres-pagi-betxi-1d4dfffb",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "272a805b-98c7-4456-8669-a1f097168876",
+      "slug": "sermoto-sergio-garcia-borriana-272a805b",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fd042dfe-886e-4355-84be-7575b0e0c14d",
+      "slug": "maestro-taller-mecanico-de-automoviles-castello-de-la-plana-fd042dfe",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6faba358-bcb8-473b-8f4e-2ed383386518",
+      "slug": "moto-motor-molina-castello-de-la-plana-6faba358",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6cdf267d-284d-4065-ab4f-16cb02351aa2",
+      "slug": "neumaticos-aba-castello-de-la-plana-6cdf267d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "227bdfc2-e879-4cff-b9ed-2e400fc251a3",
+      "slug": "talleres-briki-motors-43-castello-de-la-plana-227bdfc2",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e11c1754-9fb4-4438-a6b7-2d4ce36d1e23",
+      "slug": "motociclos-alcora-l-alcora-e11c1754",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a1ef5126-c64e-4b3a-9b2a-78a5b19ed4c1",
+      "slug": "rapid-car-platinium-la-vall-d-uixo-a1ef5126",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4b765a09-4aa2-46b6-acbc-f33ed7d3878f",
+      "slug": "alm-motos-peniscola-4b765a09",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c224bc81-3c80-44b2-9162-a803bcc5ce68",
+      "slug": "grillo-s-motor-famili-vall-de-almonacid-c224bc81",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6ab3a448-c404-4e1c-a57f-71b0d57ec5c6",
+      "slug": "extreme-choppers-vila-real-6ab3a448",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9a7a6be3-ddb7-4fea-919d-e434418c9cdc",
+      "slug": "cristalbox-vinaroz-vinaros-9a7a6be3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8ee4cf30-3623-4171-a237-30dfb026d710",
+      "slug": "tallers-ferras-sanz-xert-8ee4cf30",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4e59f06e-a6c3-4802-8ba5-cd174b050086",
+      "slug": "bombita-motorsport-alaquas-4e59f06e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5a04f071-88c1-404f-bdd9-8db6f588ff7e",
+      "slug": "talleres-rcc-alaquas-5a04f071",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4e9cf39c-b888-4427-b974-1f1ad70b03e4",
+      "slug": "electro-blasco-s-l-albaida-4e9cf39c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c1490b4c-a8c9-48ff-9b84-357c5a9ac0a5",
+      "slug": "garibor-trucks-cars-albaida-c1490b4c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9cc0f27d-c2aa-4d56-a6ce-5cf592579fde",
+      "slug": "reta-cargo-s-l-albal-9cc0f27d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "34a57c4d-3004-4a6f-9cfc-dea5fdde064b",
+      "slug": "rodes-albal-s-l-albal-34a57c4d",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "440ce0cd-fa27-4a60-8562-d84b76f76c0c",
+      "slug": "hijos-de-tomas-hernandez-s-l-alcasser-440ce0cd",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "72d58593-180c-4711-806b-e7efcb62f3cb",
+      "slug": "sdm-tapizados-aldaia-72d58593",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "30afa053-2020-457e-9242-41ec6c04accb",
+      "slug": "servicio-taller-valencia-s-l-aldaia-30afa053",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "192fef45-8148-4867-87c8-ddac1a6fd3de",
+      "slug": "ahr-motorsport-alfafar-192fef45",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "542dd496-9d31-447b-9cf1-b13a167be6f4",
+      "slug": "talleres-graval-alfafar-542dd496",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c09a485c-223b-45cd-8138-e7339cca2f4e",
+      "slug": "diego-manuel-canete-ruiz-algemesi-97188c6f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5d2c510c-e9fe-4264-8ecb-f6bc8f839993",
+      "slug": "taller-la-ribera-algemesi-5d2c510c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f9560a41-2f10-4ede-a53b-5401f7cc940a",
+      "slug": "crispem-alginet-f9560a41",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "87a1b36d-e665-4d65-b5c0-36999766198d",
+      "slug": "juan-francisco-avellaneda-palau-alginet-5e4b2841",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1d987aea-246f-4101-8378-11fea62acf10",
+      "slug": "servi-trans-ayora-s-l-ayora-1d987aea",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1063fd07-50c8-45c1-a58c-1aca8b4fee92",
+      "slug": "egocentric-sportline-beniarjo-1063fd07",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3a180f17-fd8a-4313-9963-b031f70ca9c1",
+      "slug": "talleres-framo-s-l-beniparrell-3a180f17",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ee029744-7e0d-4845-a766-a05a39d27b6f",
+      "slug": "talleres-climent-estrada-carcaixent-ee029744",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7a274958-c0ea-4db1-8e89-cc9c50e77fac",
+      "slug": "talleres-ks-motor-carcaixent-7a274958",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5e2763e2-56d3-45c6-ba59-7783188dbca9",
+      "slug": "calesa-plancha-pintura-catarroja-5e2763e2",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "56e44f70-92e0-4062-ba59-28a6fa0f9e1e",
+      "slug": "taller-automocion-polit-catarroja-56e44f70",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2ba00543-d24e-4a17-afe1-cf63132b4ce2",
+      "slug": "taller-jv-motors-catarroja-2ba00543",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2c825804-68f8-4c26-b259-d11be30d494b",
+      "slug": "taller-mecanico-lucas-catarroja-2c825804",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bc76b856-9d40-44ed-bb02-0d0c46a1cad4",
+      "slug": "talleres-autocapsa-catarroja-bc76b856",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0139ec1e-27b0-4258-9dd0-8a2e289625d4",
+      "slug": "treceauto-plancha-pintura-catarroja-0139ec1e",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7815140f-a0ba-4050-9120-864777439c24",
+      "slug": "talleres-maz-chelva-7815140f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e54fdc75-ebe0-4b93-8527-69f2fd066447",
+      "slug": "premium-auto-mediterrania-s-l-el-real-de-gandia-e54fdc75",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "122174b3-5ace-46bb-9a4b-c8b48fe4c4bc",
+      "slug": "tallers-germans-escriva-el-real-de-gandia-122174b3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4734bcba-df19-47db-9039-f3dc57f91836",
+      "slug": "eurorepar-mauricio-paton-tarrega-enguera-4734bcba",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5eeb186c-c233-4fa4-9e7d-198423fb6c75",
+      "slug": "talleres-pesoal-motos-soler-enguera-5eeb186c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "004dda6c-d538-4b0d-b187-eb093f30954b",
+      "slug": "motos-ramon-baron-gandia-004dda6c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4da7463c-8dc7-46c6-aaf1-a861f23e1f84",
+      "slug": "autocuarl-guadassuar-4da7463c",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4b04f514-b561-4af7-838a-ce376d24156b",
+      "slug": "planxa-i-pintura-david-lopez-s-l-guadassuar-4b04f514",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9b539237-540f-4909-a69c-411b22029a8d",
+      "slug": "restacar-guadassuar-9b539237",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0986bad7-feba-407f-bc77-f18a3d191c17",
+      "slug": "gavila-motors-l-alqueria-de-la-comtessa-0986bad7",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "dc0b7462-3045-48f1-a35f-1714be9dc60e",
+      "slug": "gusauto-import-la-pobla-del-duc-dc0b7462",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9a143184-7d4c-4bc8-9338-9704edecb960",
+      "slug": "hermanos-gonzaclim-s-l-la-pobla-del-duc-9a143184",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "af34543f-04fe-4bfe-9334-b53140d8bfb6",
+      "slug": "cona-cars-lliria-af34543f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f3741d60-50e3-4ac9-a44e-f42c6757e549",
+      "slug": "taller-el-perellis-llombai-f3741d60",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4a8a4945-9c54-4b0c-8d2b-20d149ab631f",
+      "slug": "talleres-ausina-llombai-4a8a4945",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5b46ac67-f508-4075-bcb6-d484eb5be2b7",
+      "slug": "talleres-roig-llombai-5b46ac67",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ddfe4220-cdd7-43a3-beef-59865d81035a",
+      "slug": "gasmocion-s-l-loriguilla-ddfe4220",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "77c48d85-d932-4ff7-bc02-b0a80a55c35b",
+      "slug": "mbv-taller-manises-77c48d85",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "88f3d83f-967d-415a-a3f8-724758590dab",
+      "slug": "fusauto-massanassa-88f3d83f",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ee9516f3-5144-46f7-8117-5b50d081c432",
+      "slug": "genesis-europlanxa-massanassa-ee9516f3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c2cee167-3cf7-40fc-8f8e-cb732a87d88b",
+      "slug": "sekkouri-automocion-mislata-c2cee167",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d91ef735-7e16-4e19-b830-d8d762b36e0f",
+      "slug": "talleres-bana-oliva-d91ef735",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b6911fb3-f3b0-4e5b-8d69-eb983b1363a6",
+      "slug": "mrc-sport-ontinyent-b6911fb3",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c563fccb-c003-4051-9046-391479818822",
+      "slug": "autoesteve-paiporta-c563fccb",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fc52fce1-6c39-46f5-9c50-b3ffb1f62acf",
+      "slug": "soauto-paiporta-fc52fce1",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7fcf1153-7b22-48e0-8f76-0f5ad08835ea",
+      "slug": "talleres-mocholi-paiporta-7fcf1153",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "33740353-9749-4059-9a0a-49ddd565d598",
+      "slug": "vergaras-speed-shop-garage-paiporta-33740353",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9ac7a8ca-0719-4d1a-85d1-64070c0e60ec",
+      "slug": "neugomez-paterna-9ac7a8ca",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7d4627ef-fe57-4a03-bd3f-7aa40335c851",
+      "slug": "talleres-araujo-paterna-7d4627ef",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "21fc32b5-c880-4ff3-b192-2b887d85c47e",
+      "slug": "motos-victor-picanya-21fc32b5",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5c1b2d85-7d38-488a-9a6c-30b9480a75af",
+      "slug": "automocion-yago-quart-de-poblet-5c1b2d85",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b54c47dd-28b8-4d9c-8570-01ed087b6d5e",
+      "slug": "restura-car-valencia-quart-de-poblet-b54c47dd",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "72f481cb-c358-433b-8b98-027a65c9aac5",
+      "slug": "talleres-auto-mm-sedavi-72f481cb",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "42bebf2b-1bae-41b3-a941-b75df3d90de7",
+      "slug": "carkeepers-sueca-42bebf2b",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b739d196-23e9-4a8b-97d5-f5e95717fcfb",
+      "slug": "javauto-sueca-b739d196",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0f7f4594-0f84-49d9-8282-c83c458b8d5b",
+      "slug": "auto-moto-gascon-s-l-valencia-0f7f4594",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5f220ab9-a93d-4bff-8db0-81597e9485a6",
+      "slug": "talleres-alegre-s-l-valencia-5f220ab9",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fd7ec191-82ae-45ac-af0c-f64e759f048e",
+      "slug": "talleres-epamotor-valencia-fd7ec191",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "74e79741-a50a-43f5-868e-2da315f3522d",
+      "slug": "talleres-rufo-valencia-74e79741",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "96691026-c68e-4f33-a9b9-0113bf20dfe0",
+      "slug": "talleres-medina-xativa-96691026",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2a9af5d7-c86b-4d08-bd5c-1d4f0a9211b2",
+      "slug": "autolavado-mecanica-xirivella-2a9af5d7",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6d392cb9-e807-4382-ba6e-57f885e8fee9",
+      "slug": "lucautos-garage-xirivella-6d392cb9",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "56432c39-0112-4fca-b0b8-2847cc3521ef",
+      "slug": "pneumatics-el-petit-les-alqueries-56432c39",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "f9fcc998-d004-4817-9451-214069ec3efe",
+      "slug": "soluciones-y-reparaciones-mecanicas-vinaros-f9fcc998",
+      "estado": "sin revisar",
+      "prioridad": 1,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "f98ad207-8e7e-4da9-b18e-a9a815b77367",
+      "slug": "angel-cifuentes-martinez-alicante-f98ad207",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9a97c860-2eb9-4e5b-a06f-902bcb06a398",
+      "slug": "antonio-sanchez-rodenas-alicante-9a97c860",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "869d80e6-c72f-48aa-bd98-279f9e9a03e4",
+      "slug": "francisco-cantos-peral-alicante-869d80e6",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3d924817-38ff-4935-9ca5-82543af90c8e",
+      "slug": "jose-tito-s-l-alicante-3d924817",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7346db8c-9d59-42b9-a0b8-b6625ea98d5b",
+      "slug": "jose-esquer-cases-alicante-7346db8c",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e365dfe9-6c58-443f-9312-dab75139fa1a",
+      "slug": "talleres-aldebaran-alicante-e365dfe9",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "99711f02-85fc-41b1-8b2c-73f373554a2c",
+      "slug": "hermanos-rubio-segura-s-l-albatera-99711f02",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cc434a22-b980-40e5-96bf-e98be7a85b41",
+      "slug": "carrocerias-alcoy-s-l-alcoy-cc434a22",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "619e1208-1de8-4b71-993a-d52f00161544",
+      "slug": "electromecanica-serpis-alcoy-619e1208",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "12ea2969-d5fb-4c15-bd5d-2a2a0d9c879d",
+      "slug": "talleres-jorda-alcoy-alcoy-12ea2969",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "00a2cff0-96a7-4588-8d5d-ed3b80f9db1f",
+      "slug": "talleres-600-s-l-ciudad-quesada-00a2cff0",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "58eaff40-f7ef-490a-8a5b-2260c58f711b",
+      "slug": "gomez-lillo-s-l-el-altet-58eaff40",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2320644b-ed9d-43d0-aa6d-c43d1f11d290",
+      "slug": "macia-chinchilla-l-elche-2320644b",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7d6879cb-4e9f-4804-ac98-c131710886e1",
+      "slug": "reinon-martinez-ulpiano-elche-7d6879cb",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "df5feb0d-c2d0-42db-b4db-5e1a7e115f12",
+      "slug": "sola-quesada-a-hondon-de-los-frailes-df5feb0d",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7f99a642-4c99-4b6c-9bb8-420997f3e7e9",
+      "slug": "talleres-juguete-ibi-ibi-7f99a642",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "47822e9d-5dc8-4286-b0e8-1cabc2d9ece2",
+      "slug": "victor-saavedra-morilla-ibi-47822e9d",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "43e234d3-18ed-4dbb-8b10-8feba027e9d1",
+      "slug": "tallers-la-torruana-la-torre-de-les-macanes-43e234d3",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "91a31a16-7156-4c8e-817d-cea00a1901ba",
+      "slug": "taller-electromecanica-poble-nou-villajoyosa-91a31a16",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "10dde6f2-b967-4663-a9c4-ee5842a3f0d1",
+      "slug": "miguel-perez-mas-la-xara-10dde6f2",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "883ec507-f77f-4a0c-9904-d3638242b33d",
+      "slug": "luis-torres-lorente-los-montesinos-883ec507",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6d142ad3-9829-4c8a-8547-a3ed947acb7a",
+      "slug": "antonio-ramon-alzamora-berenguer-monforte-del-cid-6d142ad3",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c77305fd-b302-4be8-ae93-0a83d848ef1a",
+      "slug": "jomafer-taller-movil-s-l-monforte-del-cid-c77305fd",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "72b687f8-028b-4e62-a8d1-161ae3f6f65d",
+      "slug": "neumaticos-monovar-monovar-72b687f8",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8366e11d-8e33-455b-bf7a-a058221f5153",
+      "slug": "de-ree-gerrit-moraira-8366e11d",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c91955bd-872b-4504-bc79-15c0d023239d",
+      "slug": "diego-sanchez-cayuela-muro-de-alcoy-c91955bd",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "93f906bf-088e-4c1d-b990-2b4da5b6e674",
+      "slug": "juan-garcia-legaz-novelda-93f906bf",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3c02b7c8-b958-412f-8708-9c4b13a3a766",
+      "slug": "manuel-riquelme-fuentes-orihuela-3c02b7c8",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "181137e0-c399-4df0-b02b-746cc88a1ca2",
+      "slug": "francisco-ibiza-mengual-pego-181137e0",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8cff90e9-d9a0-4ab9-8ccf-7e8f37f1028d",
+      "slug": "julio-gonzalez-y-otro-c-b-pego-8cff90e9",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ae85a3f2-5353-4c8f-a10a-4de92a12460d",
+      "slug": "injecturb-san-vicente-del-raspeig-ae85a3f2",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b24f2d44-c612-4a06-9cf6-1407749fbe14",
+      "slug": "asensio-hernandez-campillo-torrevieja-b24f2d44",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "01c1ff63-b314-4195-b727-27552498bcb0",
+      "slug": "auto-albalate-benicarlo-01c1ff63",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "60d04817-057e-463a-8cea-483524256367",
+      "slug": "manuel-fernandez-robledo-benicarlo-60d04817",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c3c988f0-cc56-4b4d-b0bd-f3b1d4810314",
+      "slug": "joaquin-prunonosa-antoli-calig-c3c988f0",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "25d92b91-6996-4ab0-925a-c937b678b12e",
+      "slug": "carrocerias-arenal-s-l-castello-de-la-plana-25d92b91",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4ebc38d8-6e4b-4a46-b38a-21c82b981129",
+      "slug": "jose-miguel-viciano-ortiz-castello-de-la-plana-4ebc38d8",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d729fcec-ea76-423c-af8a-4b9f34673433",
+      "slug": "talleres-rocer-s-l-cati-d729fcec",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c74f9308-880b-4afc-96f3-1b8df5a8f2c9",
+      "slug": "fustauto-s-l-culla-c74f9308",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e3b97125-78bb-4c3e-b430-9600363849ff",
+      "slug": "manuel-blesa-marin-geldo-e3b97125",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a2974739-f486-485f-b0cf-28e1ff7907ce",
+      "slug": "dyro-motors-s-l-l-alcora-a2974739",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cdbe6414-8274-48f1-899c-e49e8c061cf8",
+      "slug": "hijos-de-brun-s-l-la-vall-d-uixo-cdbe6414",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1200a948-f3e3-4e41-a0b1-89dbed07fc51",
+      "slug": "neumaticos-gema-llama-la-vall-d-uixo-1200a948",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5ac70971-91b3-4f49-8895-0445044f5830",
+      "slug": "federico-montins-pons-llucena-lucena-del-cid-5ac70971",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a14e0791-77f9-4beb-b286-93b385502d4a",
+      "slug": "antonio-tomas-falagan-sansano-onda-a14e0791",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fd60a0a1-bfa3-445d-b25a-4b111efae1ce",
+      "slug": "auto-gica-c-b-onda-fd60a0a1",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ffe95b7d-9ce0-4584-bbb5-079086a6790a",
+      "slug": "tecnomotor-oropesa-s-l-orpesa-oropesa-del-mar-ffe95b7d",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d1267319-8776-496e-8c70-93f568bbc125",
+      "slug": "beltran-bernat-j-vila-real-d1267319",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2100156f-ed30-496b-8592-4dd3c38f956c",
+      "slug": "dykra-ysmina-s-c-vinaros-2100156f",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a4bdd6a9-843d-4250-a1ca-fcb120fe0811",
+      "slug": "garcia-miralles-m-vinaros-a4bdd6a9",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0fa4943c-eac6-41eb-affa-bae10eb1f023",
+      "slug": "tallers-i-gruies-ayelo-aielo-de-malferit-0fa4943c",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8a705578-d0b6-4152-bbfb-a52b341f2afe",
+      "slug": "manzaneda-herrera-alboraya-8a705578",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "01cdea29-1879-4999-bf39-c540181109ec",
+      "slug": "domingo-martinez-company-barxeta-01cdea29",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fd141131-7ec7-46bd-9681-8dd1b4b9d51b",
+      "slug": "alfonso-bo-garrido-benaguasil-fd141131",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "41794cea-6824-4ae0-9264-3a73c4ba2e16",
+      "slug": "roig-y-soler-c-b-benifaio-41794cea",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cb8ad7b8-fcfd-4ed0-b624-d878371259e3",
+      "slug": "taller-miquel-benifaio-cb8ad7b8",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7adab29d-0f04-4edb-b63e-c0f74d9042b6",
+      "slug": "juan-antonio-verdu-alvarez-benifairo-de-la-valldigna-7adab29d",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "26ea45d5-2e6e-433e-89ac-fbd267703389",
+      "slug": "taller-stolz-betera-26ea45d5",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "376703d8-6ff3-4392-a793-e5d4078581f7",
+      "slug": "auto-asensio-s-l-bocairent-376703d8",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4dea4de2-0eed-4f82-883d-a78004ccab1b",
+      "slug": "auto-perucho-s-l-canals-4dea4de2",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0d1d9169-6d9a-452d-92c8-3fe9f37e26da",
+      "slug": "bernardo-jose-puig-llopis-carcaixent-0d1d9169",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "30401672-3bc3-4ae8-86dc-9821f2cb0ccd",
+      "slug": "taller-de-chapa-y-pintura-paco-cortell-carcaixent-30401672",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "504bc773-ac34-4470-a3ae-c1c7adf57c8b",
+      "slug": "hermanos-sebastian-hervas-s-l-carlet-504bc773",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7ec9bc57-c624-4b43-b154-5c4edec3a16d",
+      "slug": "munoz-oliver-e-carlet-7ec9bc57",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "037764e4-dec3-4634-a2aa-a796d01b49e4",
+      "slug": "mariano-frigols-frigols-chella-037764e4",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "89bd8a10-190a-4eec-890a-962c2dd6f75e",
+      "slug": "tecnomovil-cheste-avenida-castilla-cheste-89bd8a10",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "aa5cc41c-4645-4371-8dbd-1da2ffbfbe80",
+      "slug": "tecnomovil-cheste-san-juan-cheste-aa5cc41c",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9545f9ea-7974-4a6f-9c6f-46c88ee9a85d",
+      "slug": "david-lopez-montagut-cullera-9545f9ea",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1ba8dc19-4c48-4810-a9bd-c1960aa81c1a",
+      "slug": "mario-ruiz-lopez-el-port-de-sagunt-1ba8dc19",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "245c1430-d793-4f91-a300-b6571db522e4",
+      "slug": "gomez-piquer-y-otro-cdad-el-puig-de-santa-maria-245c1430",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ae89bead-1f83-4e0a-aff7-c229a13c3ec3",
+      "slug": "francisco-javier-terol-casanova-l-olleria-ae89bead",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8e0cbc40-2a16-411d-b617-7933e01038d0",
+      "slug": "km-la-pobla-de-farnals-8e0cbc40",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "751f9b12-bc48-492c-b604-e6837c19e516",
+      "slug": "talleres-sayfer-s-l-la-pobla-de-farnals-751f9b12",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "46482f7b-2dbf-4f3c-9b0c-09cf7e2118c5",
+      "slug": "francisco-bori-torres-lliria-46482f7b",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c5cc951e-861c-44df-8836-50f20aa5c308",
+      "slug": "b-b-soluciones-de-principio-a-fin-s-l-manises-c5cc951e",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ff38ad68-79a4-4da7-8036-68d32d9642a2",
+      "slug": "jose-francisco-carrascosa-gimeno-manises-ff38ad68",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3df829ee-89ea-4f61-a09b-6096b42aae08",
+      "slug": "santiago-colomer-gallego-manises-3df829ee",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d2925b2b-57aa-4846-a590-055db53fcbba",
+      "slug": "jesus-teodoro-garcia-izquierdo-massamagrell-d2925b2b",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cab0671a-0de1-4755-99e4-bf28f362d6f9",
+      "slug": "jose-dolz-giner-massamagrell-cab0671a",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7a1a8180-42e8-4796-8ec4-747394a22006",
+      "slug": "jose-vicente-martinez-lladosa-moixent-7a1a8180",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b1bcf1d9-cb19-4636-819f-7ba0b9beb775",
+      "slug": "amagautos-montroi-b1bcf1d9",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5df91a06-d6d2-4ef5-b227-cd6125bd1bd5",
+      "slug": "joaquin-ruzafa-sanchez-oliva-5df91a06",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fb6c5a8a-336e-49ea-b985-e0e9523d5956",
+      "slug": "pinel-paterna-fb6c5a8a",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a5de88de-3bbb-47b3-920a-c89ad703c893",
+      "slug": "antonio-llorca-pablo-pedralba-a5de88de",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "48d47d83-7cdc-4987-b273-b88e1164ae91",
+      "slug": "vicente-chirivella-farinos-picassent-48d47d83",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ebd8e764-7cc7-4f10-bf1f-793dce97a7fa",
+      "slug": "fernando-diego-tormos-pucol-ebd8e764",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2f4d8f7a-edc2-4b03-b09e-a761e904e4f3",
+      "slug": "talleres-guerra-puerto-de-sagunto-2f4d8f7a",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a69e75c6-4478-4ea0-8b8f-573a034b8367",
+      "slug": "radiadores-levantinos-quart-de-poblet-a69e75c6",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d1c7a3fe-64e9-48ad-a599-68684a25ecff",
+      "slug": "jose-federico-andreu-moreno-rafelbunyol-d1c7a3fe",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c7ebebb6-d3a7-462c-bc4a-98bd5b94db73",
+      "slug": "talleres-tamarit-mazcunan-s-l-rafelbunyol-c7ebebb6",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b65cd7ed-3506-42f1-9566-1b68fa0a19a5",
+      "slug": "femenia-escriva-rafelcofer-b65cd7ed",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "29c4e35d-d63c-4cd0-a7a4-22b6eeff988b",
+      "slug": "talleres-martinez-gutierrez-s-l-riba-roja-de-turia-29c4e35d",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "aecc0d04-d864-46ea-817d-2d4d5e0db077",
+      "slug": "crespo-marti-chapa-y-pintura-s-l-u-riola-aecc0d04",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2c4804ab-bde4-4763-aa26-a35ab8de291e",
+      "slug": "juan-jose-moll-sebastia-sagunto-2c4804ab",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "dbe32c27-4312-4011-a9dd-cb35a7f0cef8",
+      "slug": "jesus-montesinos-estevan-serra-dbe32c27",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "87a9e1bd-608f-4f0e-9a27-35e15a8f4490",
+      "slug": "mecanica-motor-talleres-sollana-sollana-87a9e1bd",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ff24792f-ee33-4bb2-aec4-c8ed08450452",
+      "slug": "angel-jose-colomar-vercher-tavernes-de-la-valldigna-ff24792f",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6737fe65-8179-4189-87f2-a31efbb744cb",
+      "slug": "talleres-antonio-herrera-tavernes-de-la-valldigna-6737fe65",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d489d822-b171-4e27-95a7-07ef971587db",
+      "slug": "inversiones-y-distribuciones-eyin-2021-s-l-torrent-d489d822",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b246c70c-08dd-4008-b8de-8111fa2dc0af",
+      "slug": "alfa-y-fiat-utiel-utiel-b246c70c",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "06ce7a35-fb37-482f-ace6-933abdcfac33",
+      "slug": "fernando-ribeiro-valencia-06ce7a35",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7c678dd6-9462-46da-8e0c-ea352c6b7728",
+      "slug": "jose-maria-hernandez-carpio-valencia-7c678dd6",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "517fa8bf-ad33-4c15-a35f-fe15b147f5ec",
+      "slug": "jose-roman-munoz-valencia-517fa8bf",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7b09eaf5-aaf4-41a6-8986-5c88b7ab7462",
+      "slug": "luis-vega-ramos-valencia-7b09eaf5",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3f83fce0-07d6-4b45-8881-d5c92d9fc904",
+      "slug": "otein-valencia-3f83fce0",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "98d1dd06-4e9a-4777-aa3c-740874fb5026",
+      "slug": "vicente-navarro-campos-valencia-98d1dd06",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fb817ce2-f30b-436a-9808-c28729f9d9cb",
+      "slug": "francisco-javier-molina-garcia-villar-del-arzobispo-fb817ce2",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3bf008cc-4a84-4c1b-bb3b-52dd827dedbb",
+      "slug": "taller-qr-automocion-xativa-3bf008cc",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0d166c9b-432f-4b04-8fe1-44b043953936",
+      "slug": "talleres-virgen-de-la-salud-s-l-xirivella-0d166c9b",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4a5dac44-936f-4e0b-884e-e8d8aec06f66",
+      "slug": "antonio-perea-garcia-hondon-de-las-nieves-4a5dac44",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "a14a5de2-89b3-4d83-89c4-5542a08bcd6b",
+      "slug": "vengut-cardona-juan-jose-xalo-a14a5de2",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "4505fc4e-09d5-40fd-b88f-8734f01be19f",
+      "slug": "automocion-spanomovil-s-l-u-requena-4505fc4e",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "db0696ec-16f9-455a-9d9e-810132aae51d",
+      "slug": "taller-mecanico-requena-n-iii-requena-db0696ec",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "0b542143-21e3-408b-a8af-be8a6b1babd8",
+      "slug": "talleres-el-romeral-requena-requena-0b542143",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "f69aaab5-bbdc-4100-b3c0-c2442b5255c3",
+      "slug": "talleres-alejandro-lopez-utiel-utiel-f69aaab5",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "974e07f9-4388-4942-9796-af4b3f704974",
+      "slug": "talleres-gival-valencia-974e07f9",
+      "estado": "revision_coincidencia",
+      "prioridad": 2,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "17a38a1a-38a5-45d8-996b-966f4b4c9cc0",
+      "slug": "erjoma-s-l-castello-de-la-plana-17a38a1a",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "c51c0a57-ee6e-4593-a55b-cfab583512f5",
+      "slug": "jose-alvaro-garcia-valero-benejuzar-c51c0a57",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e03439ec-f64b-4650-bd42-7059f1fb3684",
+      "slug": "la-cosa-calp-e03439ec",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b870c89b-51ba-4d0b-909d-6557a871fece",
+      "slug": "aarts-auto-s-daya-nueva-b870c89b",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "21d05810-6411-4acd-90bb-18551f20725a",
+      "slug": "paech-lackiererei-dolores-21d05810",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4e464471-f6eb-455f-8074-41f4392778d7",
+      "slug": "autonil-antonio-raso-onil-4e464471",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d1fb37a2-f40a-43ff-bc40-c842d3a456b3",
+      "slug": "talleres-cano-vila-real-d1fb37a2",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ef7f2542-ff52-4c58-bc96-b780a8938482",
+      "slug": "jose-ramon-montagut-montagut-barx-ef7f2542",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "034d190e-0f34-4ef6-a4e8-3f1a2afee40f",
+      "slug": "pedro-francisco-sanchez-redondo-cheste-034d190e",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "be94467b-faff-4f58-8718-47420649c151",
+      "slug": "talleres-borras-oviedo-s-l-l-olleria-be94467b",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9848e8c1-3335-415a-a31d-21ec8a1d2609",
+      "slug": "a-m-s-gallego-s-l-moncada-9848e8c1",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2c4753b5-5f50-4b6b-8d70-41631f71cae3",
+      "slug": "talleres-r-g-s-l-paiporta-2c4753b5",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9bf5fa12-c647-43cb-aa83-0afb6c844a50",
+      "slug": "benito-ballester-antonio-quesa-9bf5fa12",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4aa3bcd7-9479-41fa-b42a-be61762f1c98",
+      "slug": "taller-joaquin-lacruz-esteban-rodri-requena-4aa3bcd7",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0af47f0d-e4b3-406f-8f61-9c934a32014c",
+      "slug": "torres-juesas-j-sagunto-0af47f0d",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9560891d-0bae-4cfa-a3af-088afaf319d2",
+      "slug": "g-m-automocion-manises-9560891d",
+      "estado": "horario_complejo",
+      "prioridad": 3,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "b699edc3-8814-4b18-8b45-477e8dc2bd4e",
+      "slug": "taller-cga-gata-gata-de-gorgos-b699edc3",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "e2b2ad6b-26ed-4967-8fe8-ef241c6e0bb4",
+      "slug": "mg-taller-auto-castello-de-la-plana-e2b2ad6b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "f470f284-d3aa-4fd6-b967-a4e17a44ad80",
+      "slug": "talleres-maestrazgo-s-l-sant-mateu-f470f284",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "d219e510-76be-4410-8bdb-f2a887e67d12",
+      "slug": "talleres-santi-soneja-d219e510",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "742524f7-107b-4f87-bfa1-21b3fde1464a",
+      "slug": "talleres-y-rectificados-valencia-albal-742524f7",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "e194c6ae-057e-4d5d-8c81-e9abf7b2f279",
+      "slug": "auto-permas-requena-e194c6ae",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "f67fb669-2f0a-4082-aef0-c10ce675eb35",
+      "slug": "talleres-ceferino-arenas-valencia-f67fb669",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": true
+    },
+    {
+      "id": "7e267714-da77-43e3-b567-7be1ab2c09c3",
+      "slug": "jose-manuel-juarez-camara-alicante-7e267714",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3b1d09b8-a753-45f6-883b-928c2ca771f9",
+      "slug": "juan-francisco-martinez-molina-alicante-3b1d09b8",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "071795c1-e4bc-42b8-b30e-01b1b1cb3c02",
+      "slug": "la-talladora-mecanica-alicante-071795c1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "75ff5d37-8a90-400c-a0a6-5de4ed36d71a",
+      "slug": "valcon-carroceria-s-l-alicante-75ff5d37",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "770fbc68-b692-4816-b66a-383238bfe8c0",
+      "slug": "talleres-batoi-alcoy-770fbc68",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cfa8e98a-113b-418f-b667-f8401dfd63bc",
+      "slug": "talleres-reconquista-alcoi-cfa8e98a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "21d89e7d-f15d-40b1-8b8b-cd891bcb003b",
+      "slug": "manuel-martinez-bruna-algorfa-21d89e7d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d0c53e7a-9579-4c2c-b6f1-c5a644780215",
+      "slug": "eurocrystal-catral-d0c53e7a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e52f06e8-a91a-4539-85e5-0757d0d1bc79",
+      "slug": "jose-manuel-climent-electromecanica-cocentaina-e52f06e8",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5469ef3b-0b61-4fe8-822e-99f3356846f8",
+      "slug": "auto-parabrisas-crevillente-crevillent-5469ef3b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2c160f98-c3d8-4431-a12f-19baed81b633",
+      "slug": "oliver-miralles-l-crevillent-2c160f98",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7e729b61-f480-4c60-a28e-e4ef7c5e9a70",
+      "slug": "boxes-denia-s-l-denia-7e729b61",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "437b056b-494a-4cc6-99bc-da2ec7fc0f29",
+      "slug": "juan-hilario-palacios-garcia-denia-437b056b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8c5ef176-e53f-47fd-b6fb-810e29ec8cba",
+      "slug": "the-zone-car-s-l-denia-8c5ef176",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1e84e6d7-890e-4a3d-b974-b8ea87b3932b",
+      "slug": "jose-ramon-martinez-dolores-1e84e6d7",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0ea1007d-3859-4328-87fe-decba9aff5d9",
+      "slug": "100vehiculos-el-campello-0ea1007d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "728cc6de-480d-4501-99da-935acf2651d5",
+      "slug": "autocer-pinoso-728cc6de",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "122c1df9-a238-42dc-bb27-9ebce1fc5960",
+      "slug": "autos-elda-movil-elda-122c1df9",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0798d396-491b-4f21-bd78-c1cca2353be5",
+      "slug": "javier-antonio-rivera-villa-elda-0798d396",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8705913e-8f03-47e2-af05-fde83dc19485",
+      "slug": "euromecanica-de-elche-elche-8705913e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fd6f0e47-2ab2-4449-8d78-925359632f82",
+      "slug": "santiago-comino-elche-fd6f0e47",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8323c91c-3355-4f62-bb88-3bfdb42a1bb8",
+      "slug": "taller-mecanico-auto-elche-elche-8323c91c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c5789f67-3ab5-464c-a9a1-14507c801d1f",
+      "slug": "taller-pedro-jose-elche-c5789f67",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8216c8de-183a-48d8-b17a-3e6d095dce8c",
+      "slug": "automecanizados-2014-s-l-finestrat-8216c8de",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fa0ed3c3-00be-486b-bc19-8fb7812cc7c8",
+      "slug": "talleres-anta-granja-de-rocamora-fa0ed3c3",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1e39f14e-55ae-4ced-9586-385340bff5fe",
+      "slug": "vicente-hurtado-zaragoza-guardamar-del-segura-1e39f14e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a6e20927-33c6-4149-af05-41df5cbf1e3f",
+      "slug": "automocion-2000-c-b-ibi-a6e20927",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "78e9ea5b-baa5-4846-8407-b514241fb5ff",
+      "slug": "esquivias-molina-p-ibi-78e9ea5b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "246b692f-5ae3-4e34-9e72-66c074d14261",
+      "slug": "garcia-y-pardo-lopez-src-ibi-246b692f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "025d1d81-9f90-4f35-98ec-fcee70753f8c",
+      "slug": "talleres-sanjuan-gomez-ibi-025d1d81",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6fd92c8a-13e2-4396-acbc-df643669ccbd",
+      "slug": "cto-it-teller-torrevieja-6fd92c8a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "eb80751c-5ba0-437e-a214-a71bf590e45c",
+      "slug": "talleres-pizarro-novelda-eb80751c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7a8e1012-aff4-4d9e-a8bc-aa11183f46ed",
+      "slug": "truckhouse-novelda-7a8e1012",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "22b33e3c-0c71-420e-87db-7ba2785c15cc",
+      "slug": "agustin-garrido-s-l-ondara-22b33e3c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "540648d9-a85e-4b55-8a16-1ef47eecf3da",
+      "slug": "taller-avenida-ondara-540648d9",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9c8576d1-0362-4fe4-8e8d-7d364c29f975",
+      "slug": "francisco-ortuno-belmonte-orihuela-9c8576d1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f5acccca-617e-4f13-bf53-196a2f152e5a",
+      "slug": "polifibra-de-pego-pego-f5acccca",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "304a4a73-ef19-468c-966b-1d3d7bb17cc6",
+      "slug": "autoreparaciones-hernandez-s-l-petrer-304a4a73",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "58c70a66-95d6-466c-a7c2-3ce5389dc6b4",
+      "slug": "luis-barbera-cervera-planes-58c70a66",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4fa2d52d-f485-4c3b-9f1b-8d11b06801f7",
+      "slug": "taller-el-pla-relleu-4fa2d52d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f2f860e0-f040-4324-8303-14d0aa14d3a6",
+      "slug": "talleres-lizmar-san-vicente-del-raspeig-f2f860e0",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9b846a71-402b-47bd-888f-9f3f734af37e",
+      "slug": "juan-rocamora-ruiz-torrellano-9b846a71",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a3fe4a2d-d53b-415b-9922-5d39342e1018",
+      "slug": "talleres-paypa-torrellano-a3fe4a2d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d7e3f11c-f9a8-4183-84c8-2733b96421bf",
+      "slug": "eds-auto-torrevieja-d7e3f11c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2eecedc2-7aa1-4e62-be6c-0dbdf0616538",
+      "slug": "eugenio-motor-torrevieja-2eecedc2",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4c548679-0fa0-4a21-964a-72576c4a61f2",
+      "slug": "talleres-torre-luz-torrevieja-4c548679",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5223e81a-afaf-477b-bd9f-045e066a7216",
+      "slug": "taller-galeno-s-l-villena-5223e81a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7c1f25b7-c946-4c2f-8e91-770b6264bde7",
+      "slug": "servicios-fiat-lancia-y-alfa-romeo-xabia-xabia-7c1f25b7",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d7f89914-23c7-471a-98a2-5c190aa1a516",
+      "slug": "automociones-bisquert-c-b-xalo-d7f89914",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8a09480f-6f7d-49c7-8e4d-60435daaba7f",
+      "slug": "talleres-opel-ferreres-gimena-alcala-de-xivert-8a09480f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "756b3b92-6851-4e7b-b12b-2afdc533f663",
+      "slug": "talleres-montanana-s-l-almassora-756b3b92",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fa0aedcc-22d8-4884-9ee4-dae03d3895b9",
+      "slug": "jose-manuel-bueno-lores-benicarlo-fa0aedcc",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a75e78c4-1130-42bf-bed5-cf0cf780122d",
+      "slug": "talleres-carlos-salinas-benicarlo-a75e78c4",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d803248d-109c-4455-953a-c87e9751510f",
+      "slug": "soliva-talleres-benicassim-d803248d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b6f275ef-7039-44fd-aaca-c74d8bf10a6e",
+      "slug": "talleres-vilauto-betxi-b6f275ef",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "42e430a8-1bb5-475f-a03e-a53e646ff018",
+      "slug": "autowerk-borriana-42e430a8",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ec258810-d641-47cc-b415-74bb472c84b7",
+      "slug": "jose-lopez-martinez-borriana-ec258810",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "72ca62aa-3c5c-4964-8949-60786375afdd",
+      "slug": "talleres-juan-dominguez-s-l-borriana-72ca62aa",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "af84d015-e326-405d-bbf8-6dc4cbb43b29",
+      "slug": "talleres-j-beltran-cabanes-af84d015",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3605a92c-8669-417b-93a8-12a396a94ec6",
+      "slug": "taller-crisanto-sanz-calig-3605a92c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6de18f25-4439-4dc3-a193-c01e1b55b474",
+      "slug": "auto-mecanica-clemente-castello-de-la-plana-6de18f25",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "af221bb2-de70-4d3d-ba4a-20e615c80d80",
+      "slug": "castellonense-de-reparaciones-castello-de-la-plana-af221bb2",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "052d2839-d822-4f33-b180-52803520825f",
+      "slug": "dijosa-azahar-s-l-castello-de-la-plana-052d2839",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "17a73308-8cb1-4c93-9784-31b41630a11d",
+      "slug": "federico-ibanez-ibanez-s-l-castello-de-la-plana-17a73308",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "19338445-4226-4698-9144-56b318d16705",
+      "slug": "jose-miguel-luna-tello-castello-de-la-plana-19338445",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "074420fd-5abf-45c6-a644-493aba53527b",
+      "slug": "juan-miguel-polo-taller-electrico-castello-de-la-plana-074420fd",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4708ae4e-8323-437a-ad29-6ec885129019",
+      "slug": "martos-simarro-j-e-castello-de-la-plana-4708ae4e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e979cd6f-ed6c-4717-8941-534a0d487f75",
+      "slug": "mecanica-andres-castello-de-la-plana-e979cd6f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9356286d-dcec-4937-8ab1-1ca0b664f93e",
+      "slug": "paint-car-s-l-castello-de-la-plana-9356286d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1e47b502-0de4-4470-a834-659c52be49ae",
+      "slug": "paintcar-castello-de-la-plana-1e47b502",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d33f7da0-1cf6-44f0-b9bc-a9292207a16f",
+      "slug": "salzur-c-b-castello-de-la-plana-d33f7da0",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c0b90b35-83d4-47c4-9a99-0f71a7f944f4",
+      "slug": "talleres-monaco-castello-de-la-plana-c0b90b35",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c93fb6da-79dd-4223-9d99-314fe5f28767",
+      "slug": "talleres-padilla-castello-de-la-plana-c93fb6da",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5de01a76-5e38-43f9-a838-70f27e48fd1d",
+      "slug": "talleres-salvador-castello-castello-de-la-plana-5de01a76",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a0b8f8e1-2a09-491f-8cb6-cb7c8198451b",
+      "slug": "talleres-juan-ramon-tomas-navarro-l-alcora-a0b8f8e1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "800b9855-c453-4827-a730-5083ef7a937a",
+      "slug": "taller-sebastian-la-jana-800b9855",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9497cd61-1341-45e3-9c45-37b6e0c9b612",
+      "slug": "automecanica-j-a-rodrigo-la-salzadella-9497cd61",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "693f823a-6312-4965-ab8a-179869826c3e",
+      "slug": "manuel-debon-e-hijos-s-l-la-vall-d-uixo-693f823a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "31b7b02b-faf1-4400-9efa-ea93c0b6d766",
+      "slug": "talleres-barres-s-l-la-vilavella-31b7b02b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ad93f629-c86c-446e-b875-50cd51e65916",
+      "slug": "talleres-girona-y-fores-s-l-les-coves-de-vinroma-ad93f629",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "16bbc508-a857-400d-b088-89bab3ca4fec",
+      "slug": "benavent-chapa-y-pintura-llucena-16bbc508",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3b176c6b-a44a-4668-81bc-f963202ec3ac",
+      "slug": "electromecanica-flich-nules-3b176c6b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "39594686-1982-432b-99ec-898ee9cb679a",
+      "slug": "chapi-onda-onda-39594686",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "792e4788-9b0a-4e83-8c8c-51ee8d318f68",
+      "slug": "talleres-viopa-s-l-onda-792e4788",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d0ee8711-36db-4ef5-93ff-4eb14c902db2",
+      "slug": "taller-mecanico-llandells-c-b-peniscola-peniscola-d0ee8711",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f7c363a2-0551-4c83-8250-4ab7367ec721",
+      "slug": "talleres-esteban-traver-sant-joan-de-moro-f7c363a2",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e63d831a-3c17-4197-b10a-94f0fb3f2aef",
+      "slug": "joaquin-rovira-bolumar-segorbe-e63d831a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e6359952-cf99-4a93-9884-4ec63c99f0ad",
+      "slug": "auto-rafa-torreblanca-e6359952",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b9581428-6eb9-4bb6-8060-ae384f930eeb",
+      "slug": "francisco-roca-pitarch-torreblanca-b9581428",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "210346ef-152a-423f-a5ab-c2f131ff2c58",
+      "slug": "carrocerias-mijares-vila-real-210346ef",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ec926bd2-7f8c-4777-bed8-70707481bbc2",
+      "slug": "talleres-alvaro-andreu-vilafames-ec926bd2",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a4671a64-d25d-4e96-abe9-4a0d454ce4af",
+      "slug": "cristobal-gil-gil-vilafranca-a4671a64",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b763c754-489c-409d-90ef-6a9ea109c67e",
+      "slug": "taller-auza-s-l-vinaros-b763c754",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7675fcde-c8a0-4ad8-a38b-08b173cf629d",
+      "slug": "taller-fonollosa-vinaros-7675fcde",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "58dc4dd8-da97-4b2d-ac82-1a44ba584ab8",
+      "slug": "motorsport-el-chicharrero-s-l-alcasser-58dc4dd8",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "92e98053-806d-44db-b074-e8f26de229df",
+      "slug": "talleres-el-italiano-anna-92e98053",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c96de0af-2017-49ee-ae05-4aca8b3421c3",
+      "slug": "automoviles-loren-benetusser-c96de0af",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e51fb727-5ddf-4cdb-b4b0-2dbbb34f5830",
+      "slug": "eurorepar-talleres-hertoar-s-l-benetusser-e51fb727",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "40d8ab0e-c5b2-4abb-809d-17a0e3a7305a",
+      "slug": "jesus-cordoba-sanchez-benetusser-40d8ab0e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6dbd9eb4-2aa4-42ac-9b52-6c3b09e57a2a",
+      "slug": "juan-borrallo-gomez-benetusser-6dbd9eb4",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "12225bc5-0e69-4df6-9ea8-4d2317cc35ad",
+      "slug": "talleres-cervantes-benetusser-12225bc5",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6f70ede2-95ea-4fe8-b784-90d6f0c20f32",
+      "slug": "auto-reparaciones-benifaio-benifaio-6f70ede2",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "26b5aa5f-6316-4f81-8f35-b1c06659d997",
+      "slug": "cesar-epifanio-blasco-blasco-benifaio-26b5aa5f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "59b4671a-59b0-4c99-8596-d44520d1d197",
+      "slug": "motor-beniparrell-beniparrell-59b4671a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d5b75bf1-9fc2-44ba-94c8-7775a2c5c5db",
+      "slug": "auto-mecanica-bunol-s-l-bunol-d5b75bf1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d336c0cb-1457-4edf-885a-00d57bf29daf",
+      "slug": "perpinauto-burjassot-d336c0cb",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c338b5b6-0098-4ffd-a0b0-792a724a170b",
+      "slug": "planchista-el-guerra-s-l-burjassot-c338b5b6",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "68fb1fb5-4f9a-460f-9afa-e979c3ffeec6",
+      "slug": "pascual-blaya-requena-canals-68fb1fb5",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bd4a52b0-a5fd-4f9b-9aaa-be2d0fdba578",
+      "slug": "talleres-juan-castillo-s-l-canals-bd4a52b0",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1d00eefd-08d6-4c89-8f48-70f235f1f10a",
+      "slug": "vicente-sanchis-barbera-s-l-canals-1d00eefd",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bc1412ef-618e-4cd4-afd2-ffd76a3c762f",
+      "slug": "automovil-san-jose-castellar-oliveral-bc1412ef",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5ad82123-9b85-4eea-9234-643d6d32173b",
+      "slug": "talleres-herrero-chelva-5ad82123",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "375f022e-39a5-4136-a67a-de3bff1d8a5d",
+      "slug": "sax-quality-paint-cheste-375f022e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4efda5ed-be09-4ac1-af5c-bcb24037659e",
+      "slug": "taller-mecanico-cooperativa-cheste-agraria-cheste-4efda5ed",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f27b5a50-eefb-4ae0-a7a0-c792c9cffa09",
+      "slug": "talleres-monzon-delgado-cheste-f27b5a50",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c6c94296-ef49-40b3-8396-ba4a4d1affec",
+      "slug": "taller-de-automoviles-a3-coches-chiva-c6c94296",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "036939ff-fa55-4859-a332-04e90b3283d4",
+      "slug": "taller-mecanico-j-sanchez-chiva-036939ff",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "335e0179-d364-41b9-a675-36c9bd9d770e",
+      "slug": "xuquer-auto-s-l-cullera-335e0179",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3564771c-d4b6-478f-919d-c64deefd2378",
+      "slug": "manucars-taller-el-puig-de-santa-maria-3564771c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4e908297-3770-47a4-986e-dde983a8fffd",
+      "slug": "motortech-puig-el-puig-de-santa-maria-4e908297",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "394ca31f-abbc-44c4-9cc4-3d511f08c9f5",
+      "slug": "xapa-puig-el-puig-de-santa-maria-394ca31f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "edca343b-bb85-4aec-88bf-e8b7deb6aa03",
+      "slug": "trans-grua-bocha-s-l-el-real-de-gandia-edca343b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "80e89352-4023-45c7-9328-4d4fcc7670f1",
+      "slug": "jose-perales-vila-enguera-80e89352",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e4b74e70-0c61-4fde-8513-98239501af9b",
+      "slug": "antonio-leon-selma-faura-e4b74e70",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "593a28ae-897f-4da6-b7ed-1ac040e0a363",
+      "slug": "auto-sport-camilo-gandia-593a28ae",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "33350bca-c25b-4758-a0a6-ac6487cdfbc0",
+      "slug": "ronaki-taller-automocion-c-b-gandia-33350bca",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "195b323e-c58c-4a1e-8135-07889b8ec193",
+      "slug": "taller-reparacion-automoviles-bersan-gandia-195b323e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "63125b06-2bbe-4480-a540-662d8802b314",
+      "slug": "talleres-jose-ramon-hernandez-godella-63125b06",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8fb34b28-2ff9-458e-8a13-23a69d0a94c5",
+      "slug": "l-alcudia-motors-s-l-l-alcudia-8fb34b28",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3acff8a3-25b4-4229-ba10-dd562df873fe",
+      "slug": "neumaticos-baati-l-alcudia-3acff8a3",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "181c0983-8556-446b-b813-208c46c55618",
+      "slug": "planxa-i-pintura-alcar-s-l-l-alcudia-181c0983",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "faa6f4ea-b1fd-4a96-b8d8-d67a96785919",
+      "slug": "taller-orbita-tecniauto-l-eliana-faa6f4ea",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9c44827a-83ed-486c-a925-eef1cf8a8d0b",
+      "slug": "talleres-la-mar-l-eliana-9c44827a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "17880542-3ccb-42fd-9cc2-83aa17c1b913",
+      "slug": "fiat-autodem-s-a-lliria-17880542",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "93c95f5f-3c3d-4ad9-b16e-9cf27ecf305e",
+      "slug": "taller-jose-l-montesinos-lliria-93c95f5f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3a81be35-a46b-4253-8097-979e926b364a",
+      "slug": "taller-sanchez-ibanez-lliria-3a81be35",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a81e117b-0c8a-42fb-b979-cc98d7047cde",
+      "slug": "talleres-sese-lliria-a81e117b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "490c0419-ca70-4aa1-bd11-609303b5d333",
+      "slug": "alfonso-bellver-aullana-manises-490c0419",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4d5bd696-a297-4f6c-8be7-5870f8b033bc",
+      "slug": "monvetec-s-l-manises-4d5bd696",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1fa9c82c-27d5-4a93-8f5b-b78b6b503fde",
+      "slug": "talleres-dacope-manises-1fa9c82c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5bcbbf39-8296-435f-bac4-177469cf73fd",
+      "slug": "talleres-stons-s-l-manises-5bcbbf39",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bcf3c3f5-dcee-4d5b-9597-c4aea2cc0121",
+      "slug": "pro-automocion-massamagrell-bcf3c3f5",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e28693b9-ba0a-4a0a-a8ab-19f7c195949b",
+      "slug": "talleres-auto-levante-s-l-massamagrell-e28693b9",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a4855c09-686f-45f5-ab1d-386de3a39c45",
+      "slug": "ballester-c-b-massanassa-massanassa-a4855c09",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5a98bf1b-c7b0-4cdf-9cfa-9f963497d332",
+      "slug": "mecanxpert-massanassa-5a98bf1b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "47a95ca8-b937-4979-b68e-8c05413cc0ca",
+      "slug": "taller-jesus-felguera-meliana-47a95ca8",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d8aee684-8c30-4b8f-afa4-5317dd525cbd",
+      "slug": "automocion-fran-mislata-d8aee684",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "69e09a93-1322-4252-a9a4-71eaffb3cf9e",
+      "slug": "automecanica-casanova-hermanos-s-l-moixent-69e09a93",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "09dc1f0a-b45e-4aa8-8d6d-0f2b3f728843",
+      "slug": "rectificados-culatero-moncada-09dc1f0a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "28a574cb-f2b6-4a11-813d-ccd9ff24bc1f",
+      "slug": "talleres-vallada-elevauto-s-l-montesa-28a574cb",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8217df55-7e47-42ab-9aca-77702f501e41",
+      "slug": "francisco-hernandez-cantos-montortal-8217df55",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4f765b39-2b27-4975-8fa1-b65e88883441",
+      "slug": "jose-miguel-galan-garcia-montserrat-4f765b39",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "289f1ab1-b102-4b4b-81b6-1c52db8414d1",
+      "slug": "master-auto-oliva-289f1ab1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fa4e983d-20db-4806-b519-36c1c83a7837",
+      "slug": "carrosseries-ontinyent-s-l-ontinyent-fa4e983d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "45cfbdc7-ab8d-4eaf-bbd6-eade86aeace8",
+      "slug": "talleres-mector-ontinyent-45cfbdc7",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3777221a-52cd-44e7-85ad-804743b650a8",
+      "slug": "alcar-paterna-3777221a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2a5625ed-66b2-40ad-bdc3-5e75909aa64d",
+      "slug": "valero-quiles-juan-luis-pedralba-2a5625ed",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ca7adb41-2c3d-4d52-be5e-6890b62f7527",
+      "slug": "amoroso-gomez-moya-picassent-ca7adb41",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3b1cb369-da73-4cea-bf49-66fc1d7a7575",
+      "slug": "taller-salvador-campos-picassent-3b1cb369",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "444fae2a-bbf1-468c-bc45-2d2e46872898",
+      "slug": "tempra-motors-polinya-de-xuquer-444fae2a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a8a1530d-b812-4175-90a2-60947aab7f8b",
+      "slug": "almela-y-giner-s-l-pucol-a8a1530d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1048dbd6-de4e-420d-8a31-bf2618e6b2ac",
+      "slug": "taller-diego-pucol-1048dbd6",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0164658c-b44d-4e3c-bf02-92e14b68478e",
+      "slug": "talleres-luis-pucol-pucol-0164658c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f930a549-7e85-4b30-8f90-eaf696108551",
+      "slug": "talleres-sancho-pucol-f930a549",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d80b154d-3715-42ce-b3d0-dd5505c13db0",
+      "slug": "automoviles-y-talleres-luvi-quart-de-poblet-d80b154d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "294f5255-7522-464c-ad21-a4b6b79e6757",
+      "slug": "talleres-fusionval-s-l-quart-de-poblet-294f5255",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0ba854e1-c207-41da-977f-f0b02930add7",
+      "slug": "talleres-tuauto-s-l-quart-de-poblet-0ba854e1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "30e68cfd-0a35-4b34-84e9-bab942ea5f2b",
+      "slug": "rafel-automocion-rafelbunyol-30e68cfd",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4cea9473-156b-4def-818b-233ed98189bd",
+      "slug": "rafel-motor-c-b-rafelbunyol-4cea9473",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "48cac1f1-278d-423a-b525-281467074a66",
+      "slug": "talleres-hermanos-perez-rafelbunyol-48cac1f1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "32442b95-9d01-4dc9-b280-f211f1d5f1d4",
+      "slug": "talleres-rafelcolor-plancha-y-pintura-s-l-rafelbunyol-32442b95",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b50d44ad-6a9e-42fc-be2a-1a5f64866bf4",
+      "slug": "apacauto-requena-b50d44ad",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "df695b03-224e-4362-9139-9cbd5a6027e8",
+      "slug": "enrique-perez-armero-requena-df695b03",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "970203db-5bb7-4432-8487-214f9499146a",
+      "slug": "jupauto-s-l-requena-970203db",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5f5b8608-c763-41be-b61f-3187b26cb641",
+      "slug": "talleres-saus-c-b-requena-5f5b8608",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "6a5cdc5e-3178-4919-ba7d-2d5b74d7c7b2",
+      "slug": "salvador-pitarch-ballester-s-l-rocafort-6a5cdc5e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "67be9685-61f8-42f9-8c26-280ae421c4d6",
+      "slug": "andres-gonzalez-bonaque-sagunto-67be9685",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4e69e012-03d5-43c3-89ec-72d269176bb6",
+      "slug": "raul-gomez-correcher-sagunt-4e69e012",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "583a822d-a596-4566-9233-084768feb203",
+      "slug": "talleres-salvador-sagunt-583a822d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bfbc0877-d1dc-4864-8a4e-02b75c8a48d2",
+      "slug": "taller-chapa-azagador-sedavi-bfbc0877",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "65fa77f3-dcf7-4a54-8142-56bfa9e4fc60",
+      "slug": "taller-mecanico-hermanos-leoncio-sedavi-65fa77f3",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1129da99-c922-4c06-b0ae-f484aabd8f8f",
+      "slug": "serra-automocion-serra-1129da99",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0abd8202-10f9-4e03-a216-a9857bf6e81f",
+      "slug": "portacoches-lohr-servicios-talleres-silla-0abd8202",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1556713a-79cf-4e1d-8a9e-4dc465ad8956",
+      "slug": "talleres-els-barqueres-silla-1556713a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c3f0b512-2401-40cb-9ffe-c20e96ac948b",
+      "slug": "tf-trucks-silla-c3f0b512",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ca9bf95c-5656-45b8-b1b9-f4286fd3b4e7",
+      "slug": "taller-de-chapa-y-pintura-el-frances-simat-de-la-valldigna-ca9bf95c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "73205aa2-03c8-4c32-bf7e-0e9b61752bf8",
+      "slug": "auto-electricidad-camvi-s-a-l-sueca-73205aa2",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e420f10a-4ff2-4c0c-b6dc-42a5f55a18e7",
+      "slug": "manolo-chapa-y-pintura-sueca-e420f10a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ece5f8f5-4ba7-43a4-ba5d-698de3733796",
+      "slug": "taller-soriano-simo-jose-luis-sueca-ece5f8f5",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bcdf542b-40b7-464f-8705-618e25839c2d",
+      "slug": "talleres-piera-s-l-sueca-bcdf542b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2d71c60a-a295-4521-8a58-4399e610fbe9",
+      "slug": "talleres-uso-maxcolor-s-l-tavernes-blanques-2d71c60a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "3db6ad18-edeb-4bec-b055-ba76eded5cfe",
+      "slug": "jose-martinez-sala-tavernes-de-la-valldigna-3db6ad18",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "bfa9f32c-d87f-47f0-b3b2-27d6f17fd9de",
+      "slug": "viuda-de-ismael-plancha-s-l-tavernes-de-la-valldigna-bfa9f32c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8078fd98-8832-412b-9bfb-fad0648b5ced",
+      "slug": "xermans-tormos-s-l-tavernes-de-la-valldigna-8078fd98",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f56e5556-b7f1-4b43-b386-a075a231f408",
+      "slug": "automocion-guemar-torrent-f56e5556",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "56a620c4-15b7-46a7-887d-ded998374b72",
+      "slug": "autos-rapid-torrent-a-6-s-l-torrent-56a620c4",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "fbe73dfd-badc-452c-bc38-e7aac5e2eb0f",
+      "slug": "group-alma-plancha-y-pintura-s-l-torrent-fbe73dfd",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "76aba58f-f212-42ab-aa5a-3778773162bb",
+      "slug": "electricidad-utiel-s-l-utiel-76aba58f",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "34716feb-b3bc-46f3-afbd-370425c1bce9",
+      "slug": "electroauto-utiel-utiel-34716feb",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b9520178-78b0-4f87-a331-7387244635b2",
+      "slug": "rafael-alfredo-pons-lopez-utiel-b9520178",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cdc34f95-7ac9-4fbe-9d10-788ed0e17d4b",
+      "slug": "talleres-vigo-mayordomo-utiel-cdc34f95",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "635ecca1-4a68-48fb-95ed-8cc49adffa0e",
+      "slug": "hermanos-mata-valencia-635ecca1",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "05a3096d-2336-4b79-af4b-e81a8c2c59cd",
+      "slug": "hg-talleres-sportauto-valencia-05a3096d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "13b86443-c913-4402-ba93-ee53bdf6b377",
+      "slug": "jose-maria-febrer-rovira-valencia-13b86443",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b319f143-2284-4f43-ad41-9134bef4311a",
+      "slug": "miguel-ramon-chiralt-y-otro-cdad-valencia-b319f143",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "9bf3adb9-608b-48bc-bd97-8eb9cbadd477",
+      "slug": "patraix-motor-s-l-valencia-9bf3adb9",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "aa2d735a-86d7-4b75-8bab-a036bb1bfcfe",
+      "slug": "segura-castello-r-y-otro-cdad-valencia-aa2d735a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "acf8d212-3b48-4ea3-9f31-d6b8b7eb53a0",
+      "slug": "taller-antonio-ros-valencia-acf8d212",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "68f98234-b89c-4f07-aa3f-2f829e64aee7",
+      "slug": "talleres-almi-valencia-68f98234",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "74b732fa-d0c0-41fd-bb8c-737b61868b3b",
+      "slug": "talleres-gorriz-valencia-74b732fa",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "cb8e1eca-1187-4422-920a-b4acdfe562b9",
+      "slug": "talleres-helio-lope-valencia-cb8e1eca",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "f3ef4165-9fbd-4c51-91d8-6da964aa13a4",
+      "slug": "talleres-juan-sayago-valencia-f3ef4165",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "907db387-7651-4eba-9917-6617b98adf80",
+      "slug": "talleres-orts-valencia-907db387",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "8213785e-96d9-4fa7-a57f-9dc739448e8e",
+      "slug": "talleres-raju-valencia-8213785e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "44fc462a-06d5-4d1d-8eaa-99cbe3c51309",
+      "slug": "talleres-torre-fiel-valencia-44fc462a",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "a06d2fad-1e8c-4d3f-a1f1-e978d82b3d04",
+      "slug": "servicios-automoviles-la-serrania-villar-del-arzobispo-a06d2fad",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "7ad7419d-c75a-4586-a51c-b64ee11be406",
+      "slug": "talleres-torres-ramos-villar-del-arzobispo-7ad7419d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "adf46075-da57-4057-9a2a-7f804b320d55",
+      "slug": "autorep-xativa-s-l-xativa-adf46075",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "4066b06c-145e-477d-85e0-9a1b01294ae8",
+      "slug": "taller-multimarca-motor-a-punt-xativa-4066b06c",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c9b392a6-69c9-4961-8019-fffa052a41ef",
+      "slug": "taller-v12-xativa-xativa-c9b392a6",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "917269ed-d34f-4a2e-8b89-360668458b93",
+      "slug": "alper-mecanica-s-l-xeraco-917269ed",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "79450594-dff1-47ed-bd48-68c0c3cc8287",
+      "slug": "aliquan-eu-investiment-xeresa-79450594",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "deadc31b-a9e7-404e-aee8-ed1aed58d8a3",
+      "slug": "talleres-claysan-s-l-xirivella-deadc31b",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b091c690-4cc7-41ee-847d-6390e400d187",
+      "slug": "talleres-clemente-yatova-b091c690",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "b1de3972-f1ee-45f8-a214-7abcda429be5",
+      "slug": "tallers-perez-vidal-s-l-castalla-b1de3972",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "e32a5576-04a6-4a01-be5a-dd80c0832f0d",
+      "slug": "tomas-navarro-juan-ramon-l-alcora-e32a5576",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "9a11089d-159f-441f-b4c7-cad9b0f8e4d1",
+      "slug": "motos-coches-ael-mecanico-el-real-de-gandia-9a11089d",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "439bf6fe-03b2-4417-b672-a38c7b21997f",
+      "slug": "miguel-manez-picazo-meliana-439bf6fe",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "e3e6f2aa-1e6d-4c4c-998d-544eaf2802b1",
+      "slug": "talleres-fervi-2000-requena-e3e6f2aa",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "d97f1311-524e-4800-924f-ee7d2be05509",
+      "slug": "mecanico-omar-valencia-d97f1311",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "b885ce1e-eddf-4262-b364-d5f0d0d4a4f1",
+      "slug": "talleres-abastos-valencia-b885ce1e",
+      "estado": "sin_horario",
+      "prioridad": 4,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "9407c814-afdd-4ffb-a90c-3221fa27ebaa",
+      "slug": "frances-richard-alicante-9407c814",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "134e78f4-92e0-4be3-8407-709600f63a5b",
+      "slug": "chapa-y-pintura-san-isidro-alcoi-134e78f4",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "e51d75f4-7312-4931-aa34-f5f8a9977218",
+      "slug": "fortes-serrano-a-canada-e51d75f4",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "5ae08e9e-d51d-4aec-92af-92ff05dd6008",
+      "slug": "gaspar-frances-molina-canada-5ae08e9e",
+      "estado": "sin_resultado_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "c6996edc-5a19-4bf4-9aae-aa3ed3c55ca2",
+      "slug": "taller-de-electricidad-german-s-c-mutxamel-c6996edc",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "1c575949-7bf2-4a7e-91ad-1599e75c0aac",
+      "slug": "talleres-hermanos-amat-petrer-1c575949",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "da74f47c-4e82-4547-a22c-c7ca383f1f57",
+      "slug": "tecnosenoria-s-l-benifato-da74f47c",
+      "estado": "sin_resultado_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "0987eaac-c003-40b1-be6f-828e00e16e8b",
+      "slug": "guzman-albiol-l-castello-de-la-plana-0987eaac",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "ee61304c-3bef-4ca2-ab5b-e025889315ac",
+      "slug": "ont-boc-llunes-sociedad-limitada-bocairent-ee61304c",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "dcf91d45-a4cd-4cdb-9346-1b6c657d536d",
+      "slug": "racing100-factory-cheste-dcf91d45",
+      "estado": "sin_resultado_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "89b21db7-7e77-4c92-a33c-9b1243fba8e2",
+      "slug": "geisman-car-montserrat-89b21db7",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "d21c21f0-5ce2-4e57-ab70-1681d6cd23f6",
+      "slug": "jose-alpuente-soriano-pucol-d21c21f0",
+      "estado": "sin_resultado_google",
+      "prioridad": 5,
+      "contacto_disponible": true,
+      "web_disponible": false
+    },
+    {
+      "id": "2ec30b13-5485-45f6-a279-73d778397905",
+      "slug": "hermanos-perea-c-b-hondon-de-las-nieves-2ec30b13",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "a1ed2101-2ed4-47ad-9ce9-c413f5561533",
+      "slug": "tres-joses-s-l-foios-a1ed2101",
+      "estado": "sin_coincidencia_google",
+      "prioridad": 5,
+      "contacto_disponible": false,
+      "web_disponible": false
+    },
+    {
+      "id": "d1086efa-0ff9-46f5-a0d6-06fa76471529",
+      "slug": "vicente-pena-martin-valencia-d1086efa",
+      "estado": "sin_resultado_google",
+      "prioridad": 5,
+      "contacto_disponible": false,
+      "web_disponible": false
+    }
+  ]
+}
