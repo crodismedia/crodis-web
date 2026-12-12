@@ -1,0 +1,159 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos_consultados": 20,
+  "actualizados": 0,
+  "limitacion": "Búsquedas públicas; algunas páginas inaccesibles. No se realizaron llamadas. Sin horario corroborado no se modifica la ficha.",
+  "candidatos": [
+    {
+      "nombre": "TALLERS I GRUIES AYELO",
+      "estado": "pendiente",
+      "motivo": "Páginas Amarillas confirma identidad, sin horario recuperado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/aielo-de-malferit/tallers-i-gruies-ayelo_174781765_000000001.html"
+      ]
+    },
+    {
+      "nombre": "Ángel Cifuentes Martínez",
+      "estado": "pendiente",
+      "motivo": "Sin horario externo corroborado",
+      "fuentes": []
+    },
+    {
+      "nombre": "Antonio Sánchez Rodenas",
+      "estado": "pendiente",
+      "motivo": "Teléfono localizado, horario no recuperado",
+      "fuentes": [
+        "https://www.busqueda-local.es/alicante/antonio-sanchez-rodenas-aY6hVJ.html"
+      ]
+    },
+    {
+      "nombre": "Frances Richard",
+      "estado": "pendiente",
+      "motivo": "Teléfono localizado, horario no recuperado",
+      "fuentes": [
+        "https://www.busqueda-local.es/tangel/frances-richard-aY75ST.html"
+      ]
+    },
+    {
+      "nombre": "Francisco Cantos Peral",
+      "estado": "pendiente",
+      "motivo": "Sin resultado útil de horario",
+      "fuentes": []
+    },
+    {
+      "nombre": "José & Tito S.L.",
+      "estado": "pendiente",
+      "motivo": "Identidad mercantil confirmada; otra denominación en la misma dirección, sin horario corroborado",
+      "fuentes": [
+        "https://www.axesor.es/Informes-Empresas/2394824/JOSE__TITO_SL.html",
+        "https://www.autingo.es/taller-mecanico/alicante/alicante/automecanica-hercules-s-l"
+      ]
+    },
+    {
+      "nombre": "José Esquer Cases",
+      "estado": "pendiente",
+      "motivo": "Talleres Esquer, teléfono y dirección coinciden; sin horario recuperado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/alacant-alicante/talleres-esquer_005092556_000000001.html"
+      ]
+    },
+    {
+      "nombre": "José Manuel Juárez Cámara",
+      "estado": "pendiente",
+      "motivo": "Sin resultado útil de horario",
+      "fuentes": []
+    },
+    {
+      "nombre": "Juan Francisco Martínez Molina",
+      "estado": "pendiente",
+      "motivo": "Sin resultado útil de horario",
+      "fuentes": []
+    },
+    {
+      "nombre": "La Talladora Mecánica",
+      "estado": "pendiente",
+      "motivo": "Teléfono localizado, horario no recuperado",
+      "fuentes": [
+        "https://www.busqueda-local.es/alicante/la-talladora-mecanica-aY4YvI.html"
+      ]
+    },
+    {
+      "nombre": "Talleres Aldebarán",
+      "estado": "pendiente",
+      "motivo": "Registro sin horario; no confundir con Hidalgo en la misma calle",
+      "fuentes": [
+        "https://carfy.es/talleres/alicante/alicante-alacant/talleres-aldebaran-1134"
+      ]
+    },
+    {
+      "nombre": "Valcon Carrocería S.L.",
+      "estado": "pendiente",
+      "motivo": "Google Places coincide en teléfono y dirección, sin horario; otras páginas inaccesibles",
+      "fuentes": [
+        "https://firmania.es/alicante-alicante-comunidad-valenciana/valcon-carroceria-sl-2391009",
+        "Google Places: ChIJ7UfuCnM2Yg0RSzioWohzLcQ"
+      ]
+    },
+    {
+      "nombre": "Talleres y Rectificados Valencia",
+      "estado": "pendiente",
+      "motivo": "Web oficial y directorio coinciden en dirección y teléfono, ninguno publica horario",
+      "fuentes": [
+        "https://www.talleresyrectificadosvalencia.com/contacto/",
+        "https://saboritcb.es/motores-y-rectificados-valencia/"
+      ]
+    },
+    {
+      "nombre": "Hermanos Rubio Segura S.L.",
+      "estado": "pendiente",
+      "motivo": "Directorio mercantil señala inactividad; no implica cierre confirmado; sin horario corroborado",
+      "fuentes": [
+        "https://www.iberinform.es/empresa/1230048/hermanos-rubio-segura"
+      ]
+    },
+    {
+      "nombre": "Talleres Opel Ferreres Gimena",
+      "estado": "pendiente",
+      "motivo": "Google Places coincide en identidad pero no publica horario",
+      "fuentes": [
+        "Google Places: ChIJN0QQoKsUoBIR0552xCK-oa8",
+        "https://nexomecanico.es/castellon/pagina/2/"
+      ]
+    },
+    {
+      "nombre": "Motorsport El Chicharrero S.L.",
+      "estado": "pendiente",
+      "motivo": "Google Places coincide en identidad pero no publica horario",
+      "fuentes": [
+        "Google Places: ChIJNULnippNYA0R5Ax_X_bZT18",
+        "https://www.flexfuel-company.es/encuentra-un-taller/centro-autorizado-flexfuel-14/"
+      ]
+    },
+    {
+      "nombre": "Carrocerías Alcoy S.L.",
+      "estado": "pendiente",
+      "motivo": "Sin resultado útil de horario propio",
+      "fuentes": []
+    },
+    {
+      "nombre": "Chapa y Pintura San Isidro",
+      "estado": "pendiente",
+      "motivo": "Registro coincide en teléfono y dirección; sin horario publicado",
+      "fuentes": [
+        "https://carfy.es/talleres/alicante/alcoy-alcoi/san-isidro-1023"
+      ]
+    },
+    {
+      "nombre": "Electromecánica Serpis",
+      "estado": "pendiente",
+      "motivo": "Resultados de otros negocios; sin horario corroborado",
+      "fuentes": []
+    },
+    {
+      "nombre": "Talleres Batoi",
+      "estado": "pendiente",
+      "motivo": "Resultados de otras instalaciones y talleres; sin horario corroborado",
+      "fuentes": []
+    }
+  ]
+}
