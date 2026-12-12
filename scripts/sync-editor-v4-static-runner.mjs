@@ -29,3 +29,5 @@ try{
 // Regenerar ficha Neumáticos Diago Segarra con enlace oficial Driver Center verificado.
 
 // Regenerar las nueve fichas con horarios oficiales y Auto Palazón con teléfono.
+
+// Regenerar cinco fichas de Alicante con horarios contrastados en webs oficiales.
