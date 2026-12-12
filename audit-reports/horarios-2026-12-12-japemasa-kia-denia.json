@@ -1,0 +1,257 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "184f994a-0eda-4411-bc70-97d805495a51",
+      "nombre": "Renault Dacia Japemasa San Vicente",
+      "slug": "renault-dacia-japemasa-san-vicente-sant-vicent-del-raspeig-san-vicente-del-raspeig-184f994a",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.renaultjapemasa.com/concesionarios/san-vicente/"
+      ],
+      "nota": "Horario de taller mecánica; recambios y carrocería tienen horario distinto."
+    },
+    {
+      "id": "2de6dbbb-10fc-4db6-a34d-ce993bbef4fe",
+      "nombre": "Kia Valgauto Motor Dénia",
+      "slug": "kia-valgauto-motor-denia-denia-2de6dbbb",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.marcosautomocion.es/kia/instalaciones/"
+      ],
+      "nota": "Horario de taller de la sede Dénia, distinto de ventas; identidad corroborada por https://es.cybo.com/ES-biz/kia-denia-marcos-automoci%C3%B3n-nuevos-y."
+    },
+    {
+      "id": "5dba6bd3-bd46-410d-87d4-a434e32dc2a9",
+      "nombre": "Renault Dacia Japemasa Cocentaina",
+      "slug": "renault-dacia-japemasa-cocentaina-cocentaina-5dba6bd3",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.renaultjapemasa.com/concesionarios/alcoy-cocentaina/"
+      ],
+      "nota": "Horario de taller mecánica y Renault Minuto, no ventas."
+    }
+  ]
+}
