@@ -1,0 +1,173 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "taller-gsr-electromecanica-alacant-f9f3a106",
+      "nombre": "Taller GSR Electromecánica",
+      "horario": "Lunes a viernes: 08:00–16:00",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2024-204-03 | https://guiatalleres.com/talleres/taller-gsr-electromecanica-s-l/ | https://guiatalleres.com/talleres/taller-gsr-electromecanica-s-l/ | https://nexomecanico.es/alicante/alicante/taller-gsr-electromecanica-s-l/ | https://nexomecanico.es/alicante/alicante/taller-gsr-electromecanica-s-l/ | https://guiatalleres.com/talleres/taller-gsr-electromecanica-s-l/"
+    },
+    {
+      "slug": "teddy-automocion-alacant-alicante-58463012",
+      "nombre": "Teddy Automoción",
+      "horario": "Lunes a viernes: 08:00–16:30; sábado y domingo: cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://autojam.es/directorio/ficha/teddy-automocion-alicante-1479/ | https://guia-alicante.com/lieux/teddy-automocion/ | https://autojam.es/directorio/ficha/teddy-automocion-alicante-1479/"
+    },
+    {
+      "slug": "wolf-mecanic-s-l-alicante-d8a3ffd9",
+      "nombre": "Wolf Mecanic S.L.",
+      "horario": "Lunes a viernes: 09:00–17:00; cita previa",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.wolfmecanicsl.es/contacto | https://plavallonga.es/empresas/wolf-mecanic-s-l/ | https://www.wolfmecanicsl.es/"
+    }
+  ]
+}
