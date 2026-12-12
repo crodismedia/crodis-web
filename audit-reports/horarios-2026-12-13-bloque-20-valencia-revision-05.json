@@ -1,0 +1,93 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 7,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4205,
+    "pendientes": 550
+  },
+  "actualizaciones": [
+    {
+      "id": "4da7463c-8dc7-46c6-aaf1-a861f23e1f84",
+      "nombre": "Autocuarl",
+      "horario": "Lunes a viernes: 08:00–14:00 y 15:30–19:00. Sábado y domingo: cerrado.",
+      "fuentes": [
+        "https://saboritcb.es/taller-mecanico-en-guadassuar-autocuarl-spg-talleres/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-mecanico-en-guadassuar-autocuarl-spg-talleres-59405"
+      ]
+    },
+    {
+      "id": "195b323e-c58c-4a1e-8135-07889b8ec193",
+      "nombre": "Bersan",
+      "horario": "Lunes a jueves: 08:30–13:30 y 15:30–19:00. Viernes: 08:30–13:30. Sábado y domingo: cerrado.",
+      "fuentes": [
+        "https://saboritcb.es/taller-reparacion-automoviles-bersan/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-reparacion-automoviles-bersan-58702"
+      ]
+    },
+    {
+      "id": "0986bad7-feba-407f-bc77-f18a3d191c17",
+      "nombre": "Gavilà Motors",
+      "horario": "Lunes a jueves: 08:00–13:30 y 15:00–18:30. Viernes: 07:00–15:00. Sábado y domingo: cerrado.",
+      "fuentes": [
+        "https://saboritcb.es/gavila-motors/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/gavila-motors-4732"
+      ],
+      "nota": "Teléfono discrepante; no se modifica. Coinciden nombre y dirección en ficha principal."
+    },
+    {
+      "id": "4b04f514-b561-4af7-838a-ce376d24156b",
+      "nombre": "David López",
+      "horario": "Lunes a viernes: 08:30–14:00. Turno de tarde publicado en Páginas Amarillas: 15:30–19:30 (confirmar con el taller). Sábado y domingo: cerrado.",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/guadassuar/planxa-i-pintura-david-lopez-s-l-_221518137_000000001.html",
+        "https://bricolajeydecoracion.es/planxa-i-pintura-david-lopez-sl/"
+      ]
+    },
+    {
+      "id": "004dda6c-d538-4b0d-b187-eb093f30954b",
+      "nombre": "Motos Ramón Barón",
+      "horario": "Lunes a viernes: 08:30–13:30. Horario de tarde variable según directorios; consultar con el taller. Sábado y domingo: cerrado según Cylex.",
+      "fuentes": [
+        "https://www.cylex.es/gandia/motos-ramon-baron-14452922.html",
+        "https://local.one/es/motos-ramon-46701-303211/"
+      ]
+    },
+    {
+      "id": "122174b3-5ace-46bb-9a4b-c8b48fe4c4bc",
+      "nombre": "Germans Escrivà",
+      "horario": "Lunes a viernes: horario publicado 08:00–13:30 y 15:30–19:00 (otras fuentes indican variaciones el viernes y cierre a las 19:30; confirmar). Sábado y domingo: cerrado.",
+      "fuentes": [
+        "https://tallerguia.es/tallers-germans-escriva-el-real-de-gandia/",
+        "https://saboritcb.es/tallers-germans-escriva/",
+        "https://www.autoyas.com/ES/Real-de-Gand%C3%ADa/911013432339538/Tallers-Germans-Escriva"
+      ]
+    },
+    {
+      "id": "9b539237-540f-4909-a69c-411b22029a8d",
+      "nombre": "Restacar",
+      "horario": "Lunes a viernes: 08:00–14:00 y 15:30–19:00 (franjas coincidentes en directorios; confirmar posibles ampliaciones). Fin de semana: consultar.",
+      "fuentes": [
+        "https://www.cylex.es/guadassuar/restacar-14076805.html",
+        "https://saboritcb.es/restacar-sl/"
+      ]
+    }
+  ],
+  "pendientes": [
+    "Premium Auto Mediterrania (teléfono discrepante)",
+    "Trans-Grua Bocha",
+    "Eurorepar Mauricio Patón Tárrega",
+    "José Perales Vila",
+    "Talleres Pesoal (discrepancias de horario)",
+    "Antonio León Selma (dirección discrepante)",
+    "Tres Joses",
+    "Auto Sport Camilo",
+    "Ronaki",
+    "Talleres José Ramón Hernández",
+    "L'Alcúdia Motors",
+    "Neumáticos Baati (horario completo no corroborado)",
+    "Planxa i Pintura Alcar (sociedad extinguida; comprobar actividad física)"
+  ],
+  "nota": "Fuentes secundarias pueden compartir origen. Se conservan las incertidumbres en los horarios parciales. Sin modificación directa en Vercel ni comprobación de publicación pública."
+}
