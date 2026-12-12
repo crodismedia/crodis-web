@@ -1,0 +1,243 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 1,
+  "talleres": [
+    {
+      "id": "25d92b91-6996-4ab0-925a-c937b678b12e",
+      "nombre": "Carrocerías Arenal S.L.",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "carrocerias-arenal-s-l-castello-de-la-plana-25d92b91",
+      "resultado": "pendiente",
+      "nota": "Carfy no publica horario; Google antiguo pendiente de coincidencia."
+    },
+    {
+      "id": "eefad1ad-4d1f-4375-aa76-17ee0753c039",
+      "nombre": "Renault Juan Sempere Blanes e Hijos - Castalla",
+      "ciudad": "Castalla",
+      "slug": "renault-juan-sempere-blanes-e-hijos-castalla-castalla-eefad1ad",
+      "resultado": "pendiente",
+      "nota": "Directorios de concesionario con horario parcial; no distingue posventa."
+    },
+    {
+      "id": "7a274958-c0ea-4db1-8e89-cc9c50e77fac",
+      "nombre": "Talleres KS Motor",
+      "ciudad": "Carcaixent",
+      "slug": "talleres-ks-motor-carcaixent-7a274958",
+      "resultado": "pendiente",
+      "nota": "Guía Talleres muestra lunes y viernes distintos; falta semana completa y segunda confirmación."
+    },
+    {
+      "id": "0d1d9169-6d9a-452d-92c8-3fe9f37e26da",
+      "nombre": "Bernardo José Puig Llopis",
+      "ciudad": "Carcaixent",
+      "slug": "bernardo-jose-puig-llopis-carcaixent-0d1d9169",
+      "resultado": "pendiente",
+      "nota": "Cylex identifica negocio, sin horas confirmadas."
+    },
+    {
+      "id": "30401672-3bc3-4ae8-86dc-9821f2cb0ccd",
+      "nombre": "Taller de Chapa y Pintura Paco Cortell",
+      "ciudad": "Carcaixent",
+      "slug": "taller-de-chapa-y-pintura-paco-cortell-carcaixent-30401672",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas identifica dirección; Espainfo horario genérico de sector no utilizable."
+    },
+    {
+      "id": "b1de3972-f1ee-45f8-a214-7abcda429be5",
+      "nombre": "Tallers Pérez Vidal S.L.",
+      "ciudad": "Castalla",
+      "slug": "tallers-perez-vidal-s-l-castalla-b1de3972",
+      "resultado": "pendiente",
+      "nota": "Cylex y Axesor identifican sede, sin semana contrastada."
+    },
+    {
+      "id": "ee029744-7e0d-4845-a766-a05a39d27b6f",
+      "nombre": "Talleres Climent Estrada",
+      "ciudad": "Carcaixent",
+      "slug": "talleres-climent-estrada-carcaixent-ee029744",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "07:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "07:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "07:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "07:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tallerjoancarles.es/talleres-climent-estrada-c-b-taller-de-automoviles-en-carcaixent-valencia/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-climent-estrada-c-b-58820"
+      ],
+      "nota": "Coinciden dos fichas de Escrivà Maseres 10; Páginas Amarillas indica horario distinto y La Guía indica otra sede (Sebastián Hernández 7). Horario publicado no confirmado por llamada.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "bd4a52b0-a5fd-4f9b-9aaa-be2d0fdba578",
+      "nombre": "Talleres Juan Castillo S.L.",
+      "ciudad": "Canals",
+      "slug": "talleres-juan-castillo-s-l-canals-bd4a52b0",
+      "resultado": "pendiente",
+      "nota": "Autingo indica viernes 09–19, sin segunda fuente semanal."
+    },
+    {
+      "id": "504bc773-ac34-4470-a3ae-c1c7adf57c8b",
+      "nombre": "Hermanos Sebastián Hervás S.L.",
+      "ciudad": "Carlet",
+      "slug": "hermanos-sebastian-hervas-s-l-carlet-504bc773",
+      "resultado": "pendiente",
+      "nota": "Iberinform califica sociedad inactiva; verificar actividad antes de desactivar."
+    },
+    {
+      "id": "7ec9bc57-c624-4b43-b154-5c4edec3a16d",
+      "nombre": "Muñoz Oliver E.",
+      "ciudad": "Carlet",
+      "slug": "munoz-oliver-e-carlet-7ec9bc57",
+      "resultado": "pendiente",
+      "nota": "QDQ y Cylex identifican dirección, sin horario semanal."
+    },
+    {
+      "id": "17a73308-8cb1-4c93-9784-31b41630a11d",
+      "nombre": "Federico Ibáñez Ibáñez S.L.",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "federico-ibanez-ibanez-s-l-castello-de-la-plana-17a73308",
+      "resultado": "pendiente",
+      "nota": "Cylex identifica empresa, sin horario completo confirmado."
+    },
+    {
+      "id": "1d00eefd-08d6-4c89-8f48-70f235f1f10a",
+      "nombre": "Vicente Sanchis Barberá S.L.",
+      "ciudad": "Canals",
+      "slug": "vicente-sanchis-barbera-s-l-canals-1d00eefd",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas identifica teléfono; otras fichas de horario inaccesibles."
+    },
+    {
+      "id": "af221bb2-de70-4d3d-ba4a-20e615c80d80",
+      "nombre": "Castellonense de Reparaciones",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "castellonense-de-reparaciones-castello-de-la-plana-af221bb2",
+      "resultado": "pendiente",
+      "nota": "Carfy sin horario; Páginas Amarillas indica otra dirección."
+    },
+    {
+      "id": "4ebc38d8-6e4b-4a46-b38a-21c82b981129",
+      "nombre": "José Miguel Viciano Ortiz",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "jose-miguel-viciano-ortiz-castello-de-la-plana-4ebc38d8",
+      "resultado": "pendiente",
+      "nota": "Sin resultado inequívoco en búsqueda."
+    },
+    {
+      "id": "bc1412ef-618e-4cd4-afd2-ffd76a3c762f",
+      "nombre": "Automóvil San José",
+      "ciudad": "Castellar-Oliveral",
+      "slug": "automovil-san-jose-castellar-oliveral-bc1412ef",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas identifica dirección, sin horas confirmadas."
+    },
+    {
+      "id": "6de18f25-4439-4dc3-a193-c01e1b55b474",
+      "nombre": "Auto Mecánica Clemente",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "auto-mecanica-clemente-castello-de-la-plana-6de18f25",
+      "resultado": "pendiente",
+      "nota": "Firmania y Map24 indican teléfono 964207710 distinto del registro; sin horas contrastadas."
+    },
+    {
+      "id": "0987eaac-c003-40b1-be6f-828e00e16e8b",
+      "nombre": "Guzmán Albiol L.",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "guzman-albiol-l-castello-de-la-plana-0987eaac",
+      "resultado": "pendiente",
+      "nota": "Cylex muestra actividad naval/marítima y dirección distinta; revisar."
+    },
+    {
+      "id": "19338445-4226-4698-9144-56b318d16705",
+      "nombre": "José Miguel Luna Tello",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "jose-miguel-luna-tello-castello-de-la-plana-19338445",
+      "resultado": "pendiente",
+      "nota": "Cylex identifica negocio; sin horario confirmado."
+    },
+    {
+      "id": "074420fd-5abf-45c6-a644-493aba53527b",
+      "nombre": "Juan Miguel Polo Taller Eléctrico",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "juan-miguel-polo-taller-electrico-castello-de-la-plana-074420fd",
+      "resultado": "pendiente",
+      "nota": "Carfy no facilita horario; Páginas Amarillas identifica dirección."
+    },
+    {
+      "id": "052d2839-d822-4f33-b180-52803520825f",
+      "nombre": "Dijosa Azahar S.L.",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "dijosa-azahar-s-l-castello-de-la-plana-052d2839",
+      "resultado": "pendiente",
+      "nota": "Carfy sin horario; Firmania identifica dirección."
+    }
+  ]
+}
