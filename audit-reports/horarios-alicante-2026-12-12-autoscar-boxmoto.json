@@ -1,0 +1,151 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "autoscar-alicante-alacant-6b3015ec",
+      "nombre": "AutosCar Alicante",
+      "horario": "Lunes a viernes: 09:00–18:00; sábado: 10:30–16:00; domingo cerrado (horario general)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "10:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://autoscar.es/ | https://hola-pro.es/es/p/autoscar-alicante-s-l-alicante/ | https://alicantetop.com/autoscar-alicante-s-l/ | https://encuentre-abierto.es/alicante-alicante-comunidad-valenciana/autoscar-alicante-sl-1243385",
+      "observaciones": "Contacto actualizado según web propia y directorio. Actividad de venta y reparación. | Horario general del establecimiento según fuentes fechadas 06/11/2026 y 24/06/2026; no confirmado por separado para taller."
+    },
+    {
+      "slug": "box-moto-alacant-81816da1",
+      "nombre": "Box Moto",
+      "horario": "Lunes a jueves: 08:00–13:30 / 16:30–19:00; viernes: 08:00–13:30; sábado cerrado; domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://boxmoto.es/ | https://www.cylex.es/alicante-alicante-comunidad-valenciana/box-moto-sl-11484636.html | https://www.cylex.es/alicante-alicante-comunidad-valenciana/box-moto-sl-11484636.html | https://firmania.es/alicante-alicante-comunidad-valenciana/box-moto-sl-708310",
+      "observaciones": "Web oficial y directorio corroboran actividad y dirección; teléfono del directorio. | Horario orientativo actualizado 19/06/2026 según Cylex y Firmania (misma red); Páginas Amarillas muestra un horario distinto. Confirmar por teléfono."
+    }
+  ]
+}
