@@ -1,0 +1,379 @@
+{
+  "fecha": "2026-12-12",
+  "alcance": "35 fichas seleccionadas inicialmente: 10 Torrevieja y 25 Castellón. Revisión externa de resultados y consultas previas; no todos los resultados permiten confirmar horario. Datos parciales no equivalen a horario íntegro.",
+  "actualizados": [
+    {
+      "nombre": "Moto Activa",
+      "slug": "moto-activa-castello-de-la-plana-74b51713",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "horario": "Horario general orientativo: lunes, martes, jueves y viernes 10:00–14:00 / 16:00–19:00; miércoles consultar; sábado y domingo cerrado. Confirmar horario específico de taller.",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://motoactiva.com/contacto/ | https://mototaller.es/taller/moto-activa-s-c-castellon-12006 | https://concesionariosdemotos.com/tienda-moto-activa | https://todoconcesionarios.es/concesionarios/castellon/castello-de-la-plana/moto-activa-voge-castello/ | https://comparayrepara.com/comunidad-valenciana/castellon/castellon-de-la-plana/moto-activa/ | https://motoactiva.com/contacto/",
+      "observaciones": "Concesionario VOGE con taller; teléfono y dirección de web oficial. | Dos directorios coinciden salvo miércoles. Web oficial confirma dirección y teléfono, no horario. Horario general del establecimiento, no específico de taller."
+    },
+    {
+      "nombre": "Motor Shop",
+      "slug": "motor-shop-torrevieja-fdb8c726",
+      "ciudad": "Torrevieja",
+      "horario": "Lunes a sábado: 09:30–14:00 (franja coincidente). Tardes y domingo: consultar.",
+      "horarios": null,
+      "fuente": "https://www.torreviejactual.com/vehiculos-3 | https://motor-rent.es/es/the-shop/ | https://concesionario.directoriogratis.es/motor-shop/ | https://motostaller.es/comunidad-valenciana/torrevieja/ | https://www.xavimotos.es/comercio-moto/motor-shop/ | https://motor-rent.es/es/the-shop/",
+      "observaciones": "Identidad, actividad y dirección contrastadas en fuentes públicas; contacto sin llamada directa. | Dos directorios coinciden en la mañana de lunes a sábado, discrepan sobre tardes y domingo. Web oficial confirma teléfono y actividad; indica número 8 en vez de 7. No se asigna cierre definitivo."
+    },
+    {
+      "nombre": "Taller Auto Expert Torrevieja",
+      "slug": "taller-auto-expert-torrevieja-torrevieja-f98b0582",
+      "ciudad": "Torrevieja",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:00–19:00 según Vfix; confirmar pausa de mediodía. Sábado y domingo cerrado.",
+      "horarios": {
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        }
+      },
+      "fuente": "https://vfix.es/shop/auto-expert-torrevieja/ | https://guiatalleres.com/talleres/taller-auto-expert-taller-mecanico-reparacion-y-diagnostico-torrevieja/ | https://vfix.es/shop/auto-expert-torrevieja/ | https://guiatalleres.com/talleres/taller-auto-expert-taller-mecanico-reparacion-y-diagnostico-torrevieja/",
+      "observaciones": "Ambas fuentes coinciden en dirección, teléfono, apertura a las 09:00 y cierre a las 19:00, así como cierre de fin de semana. Vfix, rastreado recientemente, especifica pausa de mediodía; Guía Talleres indica jornada continua. No se registra una pausa como dato estructurado definitivo."
+    },
+    {
+      "nombre": "Taller La Mata",
+      "slug": "taller-la-mata-torrevieja-03b66c89",
+      "ciudad": "Torrevieja",
+      "horario": "Lunes a viernes: 10:00–14:00 / 16:00–19:00 (franjas coincidentes). Posible apertura a las 09:00; sábado consultar. Domingo cerrado.",
+      "horarios": {
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        }
+      },
+      "fuente": "https://saboritcb.es/taller-la-mata/ | https://pickagarage.com/auto-shops/es/torrevieja | https://saboritcb.es/taller-la-mata/ | https://guiatalleres.com/talleres/taller-la-mata/ | https://tallerguia.es/taller-la-mata-torrevieja/",
+      "observaciones": "Saborit coincide con el teléfono de la ficha y publica 09:00–14:00 / 16:00–19:00 más sábado; otras fuentes con la misma dirección indican 10:00 y sábado cerrado. Una publica otro teléfono. Solo franjas comunes y domingo se consignan, sin presumir cierre fuera de estas."
+    },
+    {
+      "nombre": "Taller Mecánico y Tapicería Torrevieja",
+      "slug": "taller-mecanico-y-tapiceria-torrevieja-03531263",
+      "ciudad": "Torrevieja",
+      "horario": "Lunes a viernes: 09:30–18:00 (franja coincidente). Apertura y cierre exactos y sábado: consultar. Domingo cerrado.",
+      "horarios": {
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        }
+      },
+      "fuente": "https://bizoo.es/es/listings/taller-mecanico-y-tapiceria-torrevieja | https://guiatalleres.com/talleres/taller-mecanico-y-tapiceria-servicio-automotriz-torrevieja/ | https://torrevieja.com.es/directorio/talleres/ | https://tallerguia.es/taller-mecanico-y-tapiceria-servicio-automotriz-torrevieja-torrevieja/ | https://www.espainfo.com/taller-mecanico-y-tapiceria-servicio-automotriz-torrevieja-F100FC70E18D044 | https://bizoo.es/es/listings/taller-mecanico-y-tapiceria-torrevieja",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Dos directorios indican 09:30–19:00, ficha comercial Bizoo 08:00–18:00. Coincidencia de nombre, teléfono y dirección; sábado discrepante. Solo franja común, no cierre definitivo."
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Auto Mecánica Clemente",
+      "slug": "auto-mecanica-clemente-castello-de-la-plana-6de18f25",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964207101",
+      "direccion": "Carrer de Benitandús, 3",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "C2P Bike - Con Dos Pistones",
+      "slug": "c2p-bike-con-dos-pistones-castello-de-la-plana-5d5efccb",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964340271",
+      "direccion": "Calle Panderola, 1 (acceso taller por calle Río Ebro, 24)",
+      "resultado": "https://www.partoomaps.co/es/espana/provincia/castello-castellon/taller-de-reparacion-de-motos indica 08:00–16:30 en nombre sin días; Cylex y Shoei horarios generales distintos. No se asigna al taller."
+    },
+    {
+      "nombre": "Carrocerías Arenal S.L.",
+      "slug": "carrocerias-arenal-s-l-castello-de-la-plana-25d92b91",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964212876",
+      "direccion": "Carrer de Concepción Arenal, 5",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Castellonense de Reparaciones",
+      "slug": "castellonense-de-reparaciones-castello-de-la-plana-af221bb2",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964240046",
+      "direccion": "Pasaje Bulevar Vicente Blasco Ibáñez, 1, bajo",
+      "resultado": "Carfy publica otra dirección y no tiene horario."
+    },
+    {
+      "nombre": "Dijosa Azahar S.L.",
+      "slug": "dijosa-azahar-s-l-castello-de-la-plana-052d2839",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964219874",
+      "direccion": "Polígono Industrial Los Cipreses, nave 98",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Erjoma S.L.",
+      "slug": "erjoma-s-l-castello-de-la-plana-17a38a1a",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964212346",
+      "direccion": "Carretera de València, km 64,1",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Federico Ibáñez Ibáñez S.L.",
+      "slug": "federico-ibanez-ibanez-s-l-castello-de-la-plana-17a73308",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964219983",
+      "direccion": "Carrer del Cronista Muntaner, 14",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Guzmán Albiol L.",
+      "slug": "guzman-albiol-l-castello-de-la-plana-0987eaac",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964284440",
+      "direccion": "Calle Alcossebre, 27",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "José Miguel Luna Tello",
+      "slug": "jose-miguel-luna-tello-castello-de-la-plana-19338445",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964237718",
+      "direccion": "Camí de la Plana, 65",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "José Miguel Viciano Ortiz",
+      "slug": "jose-miguel-viciano-ortiz-castello-de-la-plana-4ebc38d8",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964261118",
+      "direccion": "Carrer de Puig Roda, 14",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Juan Miguel Polo Taller Eléctrico",
+      "slug": "juan-miguel-polo-taller-electrico-castello-de-la-plana-074420fd",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964214184",
+      "direccion": "Carrer de Sidro Vilarroig, 28",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Maestro Taller Mecánico de Automóviles",
+      "slug": "maestro-taller-mecanico-de-automoviles-castello-de-la-plana-fd042dfe",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "610899410",
+      "direccion": "Carrer del Mestre Llorens, 2",
+      "resultado": "Saborit publica martes a jueves y sábado; una fuente sin corroboración independiente."
+    },
+    {
+      "nombre": "Martos Simarro J.E.",
+      "slug": "martos-simarro-j-e-castello-de-la-plana-4708ae4e",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964207382",
+      "direccion": "Polígono Pullman, 286",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Mecánica Andrés",
+      "slug": "mecanica-andres-castello-de-la-plana-e979cd6f",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964210540",
+      "direccion": "Avenida de l’Alcora, 298",
+      "resultado": "Tallerguia confirma identidad sin horario visible."
+    },
+    {
+      "nombre": "MG Taller Auto",
+      "slug": "mg-taller-auto-castello-de-la-plana-e2b2ad6b",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "642946107",
+      "direccion": "Polígono Industrial Fadrell, nave 36",
+      "resultado": "Cylex confirma identidad sin horario."
+    },
+    {
+      "nombre": "Moto Motor Molina",
+      "slug": "moto-motor-molina-castello-de-la-plana-6faba358",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964295712",
+      "direccion": "Polígono Industrial Estadio, nave 35",
+      "resultado": "Compara y Repara publica horario para dirección distinta, no se asigna al taller registrado."
+    },
+    {
+      "nombre": "Neumáticos Aba",
+      "slug": "neumaticos-aba-castello-de-la-plana-6cdf267d",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964235766",
+      "direccion": "Avenida de Lairón, 34",
+      "resultado": "AutoJam publica horario; actividad actual aún pendiente de confirmar según auditoría anterior."
+    },
+    {
+      "nombre": "Paint Car S.L.",
+      "slug": "paint-car-s-l-castello-de-la-plana-9356286d",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964255641",
+      "direccion": "Camí Pi Gros, 48",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "PAINTCAR",
+      "slug": "paintcar-castello-de-la-plana-1e47b502",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "625039619",
+      "direccion": "POLIG. FADRELL, C. MONTANJEOS NAVE 42",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Salzur C.B.",
+      "slug": "salzur-c-b-castello-de-la-plana-d33f7da0",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964216234",
+      "direccion": "Carretera de Ribesalbes, 168",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Talleres Briki Motors 43",
+      "slug": "talleres-briki-motors-43-castello-de-la-plana-227bdfc2",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "697593484",
+      "direccion": "Avenida Tombatossals, 28",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Talleres Mónaco",
+      "slug": "talleres-monaco-castello-de-la-plana-c0b90b35",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "631240653",
+      "direccion": "Camí Quadra del Borriolenc, 14",
+      "resultado": "Saborit publica horario en dirección coincidente con teléfono distinto, no confirmado."
+    },
+    {
+      "nombre": "Talleres Padilla",
+      "slug": "talleres-padilla-castello-de-la-plana-c93fb6da",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964216583",
+      "direccion": "Calle Pintor Ribera, 7",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Talleres Salvador Castelló",
+      "slug": "talleres-salvador-castello-castello-de-la-plana-5de01a76",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964223014",
+      "direccion": "Carrer de l'Alcalde Tàrrega, 27",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Asensio Hernández Campillo",
+      "slug": "asensio-hernandez-campillo-torrevieja-b24f2d44",
+      "ciudad": "Torrevieja",
+      "telefono": "965711487",
+      "direccion": "Calle Apolo, 101",
+      "resultado": "Sin horario suficientemente corroborado en esta revisión; conservar pendiente."
+    },
+    {
+      "nombre": "Auto Cristal Ralarsa Torrevieja",
+      "slug": "auto-cristal-ralarsa-torrevieja-torrevieja-61252334",
+      "ciudad": "Torrevieja",
+      "telefono": "965710525",
+      "direccion": "Calle Orihuela, 43",
+      "resultado": "Posible cierre: https://www.autoyas.com/ES/Torrevieja/222675611692730/Auto-Cristal-Ralarsa indica cerrado permanentemente, https://www.ralarsa.com/es/taller-lunas-coche/ no lista Torrevieja; Páginas Amarillas publica horario contradictorio. Sin baja hasta confirmar."
+    },
+    {
+      "nombre": "EDS Auto",
+      "slug": "eds-auto-torrevieja-d7e3f11c",
+      "ciudad": "Torrevieja",
+      "telefono": "965708717",
+      "direccion": "Calle Joven Pura, 18",
+      "resultado": "Cylex confirma identidad sin horario."
+    },
+    {
+      "nombre": "Eugenio Motor",
+      "slug": "eugenio-motor-torrevieja-2eecedc2",
+      "ciudad": "Torrevieja",
+      "telefono": "635861303",
+      "direccion": "Calle María Humildad Jiménez García, 55",
+      "resultado": "Cylex confirma identidad sin horario."
+    },
+    {
+      "nombre": "OC Garage Services",
+      "slug": "oc-garage-services-torrevieja-665c1c91",
+      "ciudad": "Torrevieja",
+      "telefono": "626335498",
+      "direccion": "Calle Bañolas, 2",
+      "resultado": "Artemek indica horario no publicado."
+    },
+    {
+      "nombre": "Talleres Torre Luz",
+      "slug": "talleres-torre-luz-torrevieja-4c548679",
+      "ciudad": "Torrevieja",
+      "telefono": "965714131",
+      "direccion": "Avenida Cortes Valencianas, 38",
+      "resultado": "Directorios confirman contacto, sin horario respaldado."
+    }
+  ],
+  "recuento": {
+    "alicante_ciudad": 14,
+    "castellon_ciudad": 24,
+    "torrevieja": 6,
+    "total": 737
+  }
+}
