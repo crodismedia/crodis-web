@@ -1,0 +1,55 @@
+import fs from "node:fs";
+import path from "node:path";
+function transform(html,file){
+ const site="https://www.tallermap.es";
+ const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+ const dec=s=>String(s).replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){let n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
+ const attr=(s,k)=>{let a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?dec(a[2]??a[3]??a[4]):""};
+ const tag= [...html.matchAll(/<div\b[^>]*>/gi)].map(m=>m[0]).find(s=>attr(s,"id")==="lista-talleres");
+ if(!tag)throw Error(file+": missing workshop list");
+ const name=attr(tag,"data-municipio").trim(),code=attr(tag,"data-codigo-municipal");
+ if(!name||!/^\d{5}$/.test(code)||!file.endsWith("-"+code+".html"))throw Error(file+": invalid municipality");
+ const province=({"03":"Alicante","12":"Castellón","46":"Valencia"})[code.slice(0,2)];
+ if(!province)throw Error(file+": invalid province");
+ const cards=[...html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article\s*>/gi)].map(m=>m[0]).filter(s=>attr(s.match(/^<article\b[^>]*>/i)[0],"class").split(/\s+/).includes("taller-card"));
+ const items=cards.map((card,i)=>{const a=[...card.matchAll(/<a\b[^>]*>/gi)].map(m=>m[0]).find(s=>/^\/talleres\/[^/?#]+\/?$/.test(attr(s,"href")));if(!a)throw Error(file+": workshop without link");return {"@type":"ListItem",position:i+1,url:site+attr(a,"href")}});
+ const count=items.length;
+ if(new Set(items.map(x=>x.url)).size!==count)throw Error(file+": duplicate workshops");
+ const counter=[...html.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].find(m=>attr(m[0].match(/^<span\b[^>]*>/i)[0],"class").split(/\s+/).includes("mapa-estado"));
+ if(!counter||Number(counter[1].trim().match(/^\d+/)?.[0])!==count)throw Error(file+": count mismatch");
+ const quantity=count===1?"1 taller mecánico":`${count} talleres mecánicos`;
+ const label=count===1?"1 taller":`${count} talleres`;
+ const titleChoices=count?[`${quantity} en ${name} | TallerMap`,`${label} en ${name} | TallerMap`,`Talleres en ${name} | TallerMap`]:[`Talleres mecánicos en ${name} | TallerMap`,`Talleres en ${name} | TallerMap`];
+ const title=titleChoices.find(s=>s.length<=65)??titleChoices.at(-1);
+ const where=name.toLowerCase()===province.toLowerCase()?name:`${name}, ${province}`;
+ const descChoices=count?[`Encuentra ${label} en ${where}. Consulta servicios, teléfonos, horarios y direcciones disponibles. Contacta directamente desde TallerMap.`,`Encuentra ${label} en ${name}. Consulta servicios, teléfonos, horarios y ubicación disponibles. Contacta desde TallerMap.`,`${label} en ${name}. Consulta los servicios y datos de contacto disponibles en TallerMap.`]:[`Talleres en ${where}. Aún no hay talleres publicados en este municipio. Consulta el directorio de TallerMap o registra tu negocio.`,`Talleres en ${name}. Aún no hay talleres publicados. Consulta el directorio o registra tu negocio en TallerMap.`];
+ const desc=descChoices.find(s=>s.length<=155)??descChoices.at(-1);
+ const canonical=site+"/municipios/"+file;
+ const intro=count?`En TallerMap encontrarás <strong>${esc(label)} en ${esc(name)}</strong>. Filtra por servicio y consulta las direcciones, teléfonos y horarios disponibles de cada establecimiento antes de contactar o desplazarte.`:`Todavía no hay talleres publicados en <strong>${esc(name)}</strong>. Consulta el directorio de ${esc(province)} o registra gratuitamente un taller de este municipio en TallerMap.`;
+ const h1=`Talleres mecánicos en ${name}`;
+ const heads=[...html.matchAll(/<head\b[^>]*>[\s\S]*?<\/head\s*>/gi)];
+ if(heads.length!==1)throw Error(file+": invalid head");
+ const head=heads[0][0];let t=0;
+ let h=head.replace(/<title\b[^>]*>[\s\S]*?<\/title\s*>/gi,()=>++t===1?`<title>${esc(title)}</title>`:"");if(!t)throw Error(file+": missing title");
+ let d=0,k=0; h=h.replace(/<meta\b[^>]*>/gi,m=>{const n=attr(m,"name").toLowerCase(),p=attr(m,"property").toLowerCase();if(n==="description"){d++;return d===1?`<meta name="description" content="${esc(desc)}">`:""}if(["og:title","og:description","og:url"].includes(p))return `<meta property="${p}" content="${esc(p==="og:title"?title:p==="og:description"?desc:canonical)}">`;return m});
+ if(!d)h=h.replace(/<\/head\s*>/i,`<meta name="description" content="${esc(desc)}">\n</head>`);
+ h=h.replace(/<link\b[^>]*>/gi,m=>{if(!attr(m,"rel").toLowerCase().split(/\s+/).includes("canonical"))return m;k++;return k===1?`<link rel="canonical" href="${canonical}">`:""});
+ if(!k)h=h.replace(/<\/head\s*>/i,`<link rel="canonical" href="${canonical}">\n</head>`);
+ h=h.replace(/<script id="municipio-seo-itemlist" type="application\/ld\+json">[\s\S]*?<\/script>\r?\n?/g,"");
+ h=h.replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi,m=>{const op=m.match(/^<script\b[^>]*>/i)[0];if(attr(op,"type").toLowerCase()!=="application/ld+json")return m;try{const data=JSON.parse(m.slice(op.length,m.lastIndexOf("</")));let changed=false;function visit(n){if(Array.isArray(n)){n.forEach(visit);return}if(!n||typeof n!=="object")return;if([n["@type"]].flat().some(t=>["WebPage","CollectionPage","SearchResultsPage"].includes(t))){n.name=h1;n.description=desc;n.url=canonical;changed=true}if(n["@graph"])visit(n["@graph"])}visit(data);return changed?op+"\n"+JSON.stringify(data,null,2).replace(/</g,"\\u003c")+"\n</script>":m}catch{return m}});
+ if(count){const schema={"@context":"https://schema.org","@type":"ItemList","name":h1,"url":canonical,"numberOfItems":count,"itemListElement":items};h=h.replace(/<\/head\s*>/i,()=>`<script id="municipio-seo-itemlist" type="application/ld+json">\n${JSON.stringify(schema).replace(/</g,"\\u003c")}\n</script>\n</head>`)}
+ let out=html.replace(head,()=>h);
+ let h1s=0;out=out.replace(/(<h1\b[^>]*>)[\s\S]*?(<\/h1\s*>)/gi,(_,a,b)=>{h1s++;return a+esc(h1)+b});if(h1s!==1)throw Error(file+": invalid H1 count");
+ let intros=0;out=out.replace(/<p\b[^>]*>[\s\S]*?<\/p\s*>/gi,m=>{const op=m.match(/^<p\b[^>]*>/i)[0];if(!attr(op,"class").split(/\s+/).includes("municipio-intro"))return m;intros++;return op+intro+"</p>"});if(intros!==1)throw Error(file+": invalid intro count");
+ return {html:out,count,code,name,title,desc};
+}
+const dir=path.join(process.cwd(),"municipios");
+const files=fs.readdirSync(dir).filter(f=>/^[a-z0-9-]+-\d{5}\.html$/i.test(f)).sort();
+if(files.length!==542)throw Error("Expected 542 municipalities, got "+files.length);
+const results=files.map(file=>({file,...transform(fs.readFileSync(path.join(dir,file),"utf8"),file)}));
+if(new Set(results.map(r=>r.code)).size!==files.length)throw Error("Duplicate municipal code");
+if(new Set(results.map(r=>r.title)).size!==files.length)throw Error("Duplicate municipal title");
+if(!results.some(r=>r.count))throw Error("No workshops found");
+for(const r of results){if(transform(r.html,r.file).html!==r.html)throw Error(r.file+": not idempotent");}
+if(!process.argv.includes("--dry-run"))for(const r of results)fs.writeFileSync(path.join(dir,r.file),r.html,"utf8");
+console.log("Municipal SEO validated: "+results.length+" pages, "+results.reduce((a,r)=>a+r.count,0)+" workshop cards, "+results.filter(r=>!r.count).length+" empty municipalities.");
