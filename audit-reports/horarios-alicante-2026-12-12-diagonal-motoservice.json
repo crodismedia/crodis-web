@@ -1,0 +1,147 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "estado": "orientativo, pendiente de confirmación directa",
+  "talleres": [
+    {
+      "slug": "diagonal-electromecanica-alacant-841333d6",
+      "nombre": "Diagonal Electromecánica",
+      "horario": "Lunes a jueves: 08:30–14:30 / 16:00–19:00; viernes: 08:30–14:30; fin de semana cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://guiatalleres.com/talleres/diagonal-electromecanica/ | https://comparayrepara.com/comunidad-valenciana/alicante/alicante/sector/talleres-de-reparacion/?page=2 | https://localitybiz.es/comunidad-valenciana/repuestos-car-en-alacant | https://autospezial.es/diagonal-electromecanica/ | https://saboritcb.es/diagonal-electromecanica/ | https://techmotor.es/diagonal-electromecanica/",
+      "observaciones": "Teléfono actualizado según directorios, distinto del antiguo en Pistonify. Sin llamada. | Tablas semanales coincidentes en tres directorios, posiblemente misma fuente original. Texto descriptivo de Techmotor contradictorio; horario orientativo, confirmar por teléfono."
+    },
+    {
+      "slug": "moto-service-alicante-alacant-2cae23ae",
+      "nombre": "Moto Service Alicante",
+      "horario": "Lunes a jueves: 07:00–16:00; viernes: 07:00–14:00; fin de semana cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://firmania.es/alicante-alicante-comunidad-valenciana/moto-service-alicante-2426847 | https://serviciosalicante.net/taller-de-motos/alicante/ | https://www.iberinform.es/empresa/10489940/moto-service-alicante | https://firmania.es/alicante-alicante-comunidad-valenciana/moto-service-alicante-2426847 | https://encuentre-abierto.es/alicante-alicante-comunidad-valenciana/moto-service-alicante-1661522",
+      "observaciones": "Dirección comercial y teléfono coinciden en directorios recientes; el teléfono difiere del listado inicial. Sin llamada. | Horario fechado 19/06/2026 en directorios de la misma red; no corroborado independientemente y existen discrepancias previas. Confirmar por teléfono."
+    }
+  ]
+}
