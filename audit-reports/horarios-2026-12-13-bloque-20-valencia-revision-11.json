@@ -1,0 +1,112 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 2,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4241,
+    "pendientes": 514
+  },
+  "actualizaciones": [
+    {
+      "id": "ca9bf95c-5656-45b8-b1b9-f4286fd3b4e7",
+      "nombre": "Taller de Chapa y Pintura El Francés",
+      "horario": "L-V 08:00–13:30 y 15:00–19:00; fin de semana consultar",
+      "fuentes": [
+        "https://www.simat.org/index.php/ciutadania/guia-comercial",
+        "https://www.paginasamarillas.es/f/simat-de-la-valldigna/taller-de-chapa-y-pintura-el-frances_004974895_000000001.html"
+      ],
+      "nota": "Fuente municipal publica horario; segunda fuente corrobora identidad, no horario."
+    },
+    {
+      "id": "42bebf2b-1bae-41b3-a941-b75df3d90de7",
+      "nombre": "Carkeepers",
+      "horario": "L-S 09:00–19:00; D 09:00–17:00; confirmar con taller",
+      "fuentes": [
+        "https://saboritcb.es/carkeepers/",
+        "https://comparayrepara.com/comunidad-valenciana/valencia/sueca/carkeepers/"
+      ],
+      "nota": "Segundo directorio confirma franja general y teléfono, no días. Dominio carkeepers.es en venta; vigencia requiere confirmación."
+    }
+  ],
+  "pendientes": [
+    [
+      "TF Trucks",
+      "Sin horario localizado"
+    ],
+    [
+      "Mecánica Motor Talleres Sollana",
+      "Sociedad inactiva y dirección distinta"
+    ],
+    [
+      "Auto Electricidad Camvi",
+      "Falta corroboración de horario"
+    ],
+    [
+      "Javauto",
+      "Horario desconocido en fichas consultadas"
+    ],
+    [
+      "Manolo Chapa y Pintura",
+      "Sin horario publicado"
+    ],
+    [
+      "Taller Soriano Simó José Luis",
+      "Sin evidencia suficiente"
+    ],
+    [
+      "Talleres Piera",
+      "Sin horario semanal corroborado"
+    ],
+    [
+      "Talleres Uso Maxcolor",
+      "Dirección discrepante"
+    ],
+    [
+      "Ángel José Colomar Vercher",
+      "Sin evidencia suficiente"
+    ],
+    [
+      "José Martínez Sala",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Antonio Herrera",
+      "Sin horario corroborado"
+    ],
+    [
+      "Viuda de Ismael Plancha",
+      "Horario de directorios coincide, pero sociedad figura en liquidación; verificar actividad física"
+    ],
+    [
+      "Xermans Tormos",
+      "Sin horario corroborado"
+    ],
+    [
+      "Automoción Guemar",
+      "Posible cambio de nombre Talleres Toni; no corroborado horario actual"
+    ],
+    [
+      "Autos Rapid Torrent A.6",
+      "Varios establecimientos y direcciones distintas; no copiar horarios"
+    ],
+    [
+      "Group Alma",
+      "Sin horario corroborado"
+    ],
+    [
+      "Inversiones y Distribuciones Eyin 2021",
+      "Sin horario publicado en Páginas Amarillas"
+    ],
+    [
+      "Alfa y Fiat Utiel",
+      "Sin horario corroborado"
+    ]
+  ],
+  "fuentes_alertas": [
+    "https://www.axesor.es/Informes-Empresas/345821/VIUDA_DE_ISMAEL_PLANCHA_SL_EN_LIQUIDACION.html",
+    "https://www.iberinform.es/empresa/1366867/mecanica-motor-talleres-sollana",
+    "https://carkeepers.es/"
+  ],
+  "nota": "No se modifican estados ni Vercel. No se comprobó publicación web; incremento global incluye actualizaciones ajenas al bloque. No se confirma actividad física por teléfono."
+}
