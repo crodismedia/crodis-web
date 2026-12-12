@@ -1,0 +1,29 @@
+{
+  "fecha": "2026-12-12",
+  "actualizados": [
+    {
+      "nombre": "Polar Cube Carlet",
+      "id": "e633cef6-9c8f-4966-8c96-92aa78996cc7",
+      "horario": "L-V 08:30–14:00 y 15:30–19:00; S-D cerrado",
+      "fuente_horario": "https://saboritcb.es/polar-cube-carlet/",
+      "fuente_identidad": "https://localitybiz.es/comunidad-valenciana/talleres-en-carlet"
+    },
+    {
+      "nombre": "Talleres Nadal Xàtiva",
+      "id": "ae2311bc-8a18-49b8-bc9e-51d2b07441ca",
+      "horario": "L-V 07:00–15:30; S-D cerrado",
+      "fuente_horario": "https://tallerjoancarles.es/talleres-nadal-taller-de-reparacion-de-automoviles-en-jativa-valencia/",
+      "fuente_identidad": "https://garantiashad.es/talleres"
+    }
+  ],
+  "limitacion": "Segunda fuente corrobora identidad, no horario; vigencia pendiente de confirmación independiente.",
+  "pendientes": [
+    "Autoagro: discrepancia de horarios y dirección",
+    "Hertoar: discrepancia en tardes",
+    "Climent Estrada: discrepancia entre fuentes",
+    "Graval: discrepancia entre fuentes",
+    "Aram: horarios contradictorios en su sitio oficial",
+    "Auto Reparaciones Benifaió: semana incompleta"
+  ],
+  "vercel": "sin cambios directos"
+}
