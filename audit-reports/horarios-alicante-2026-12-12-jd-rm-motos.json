@@ -1,0 +1,153 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "centro-tapizado-detailing-jd-alacant-alicante-b52d3edf",
+      "nombre": "Centro de Tapizado y Detailing JD",
+      "horario": "Lunes a viernes: 09:30–18:30; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://autojam.es/directorio/ficha/centro-de-tapizado-y-detailing-jd-alicante-34295/ | https://alicante10.es/b/centro-de-tapizado-y-detailing-jd/ | https://autojam.es/directorio/ficha/centro-de-tapizado-y-detailing-jd-alicante-34295/ | https://alicante10.es/b/centro-de-tapizado-y-detailing-jd/"
+    },
+    {
+      "slug": "rm-motos-alacant-6b9a7d7e",
+      "nombre": "RM Motos",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:30–20:00; sábado: 10:00–14:00; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://tienda.rm-motos.com/contactenos | https://www.cylex.es/alicante-alicante-comunidad-valenciana/rm-motos---moto-servicios-360-premium--s-l-13771186.html | https://concesionariosdemotos.com/tienda-rm-motos-alacant | https://www.cylex.es/alicante-alicante-comunidad-valenciana/rm-motos---moto-servicios-360-premium--s-l-13771186.html | https://www.autoyas.com/ES/Alicante/673828636126981/RM--Motos"
+    }
+  ]
+}
