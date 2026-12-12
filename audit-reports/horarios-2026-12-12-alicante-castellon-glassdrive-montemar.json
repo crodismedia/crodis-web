@@ -1,0 +1,202 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "garage-tune-auto-alicante-alacant-2308a73f",
+      "nombre": "Garage Tune Auto Alicante",
+      "horario": null,
+      "horarios": null,
+      "whatsapp": "680715093",
+      "nombres_alternativos": [],
+      "fuente": "https://www.garagetuneauto.com/ | https://tugarajevirtual.com/talleres/alicante/alicante/gta-alicante | https://firmania.es/alicante-alicante-comunidad-valenciana/gta-alicante-2637684 | https://alicantetop.com/auto-taller-gta-alicante/",
+      "observaciones": "Datos de la web oficial y ficha comercial; teléfono y móvil oficiales. | WhatsApp alternativo oficial: 604875889. Horario externo discrepante; consultar antes de acudir."
+    },
+    {
+      "slug": "glassdrive-castellon-poligono-castello-de-la-plana-38228a20",
+      "nombre": "Glassdrive Castellón Polígono",
+      "horario": "Lunes a viernes: 08:30–13:30 / 16:00–18:45; sábado: 08:30–13:30; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "nombres_alternativos": [],
+      "fuente": "https://locator.glassdrive.es/valencia/castellon/castellon/glassdrive-castellon-poligono | https://www.cylex.es/castellon-de-la-plana/glassdrive-castell%C3%B3n-pol%C3%ADgono-12863005.html | https://locator.glassdrive.es/valencia/castellon/castellon/glassdrive-castellon-poligono",
+      "observaciones": "Dirección actual del localizador oficial, distinta de registros antiguos. Teléfono central compartido por la red. | Horario oficial del centro."
+    },
+    {
+      "slug": "jose-esquer-cases-alicante-7346db8c",
+      "nombre": "José Esquer Cases",
+      "horario": null,
+      "horarios": null,
+      "whatsapp": null,
+      "nombres_alternativos": [
+        "Talleres Esquer"
+      ],
+      "fuente": "https://www.paginasamarillas.es/f/alacant-alicante/talleres-esquer_005092556_000000001.html | https://carfy.es/talleres/alicante/alicante-alacant/talleres-esquer-1140",
+      "observaciones": "Horario revisado 2026-08-22: no localizado con fuente fiable; dejar pendiente. Sin horario semanal fiable/localizable; revisión global 2026-08-22."
+    },
+    {
+      "slug": "montemar-motor-castello-de-la-plana-19d71247",
+      "nombre": "Montemar Motor",
+      "horario": "Lunes a viernes: 08:30–13:30 / 16:00–19:00; sábado con cita previa",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "nombres_alternativos": [],
+      "fuente": "https://www.montemarmotor.es/contacto/ | https://www.montemarmotor.es/conocenos/ | https://www.cylex.es/castellon-de-la-plana/montemar-motor-12310227.html | https://www.montemarmotor.es/contacto/",
+      "observaciones": "Taller de ATV, quads y vehículos recreativos BRP; dirección y contacto de web propia, no los antiguos de Pistonify. | Horario oficial de concesionario y taller. Horario de verano 2026 ya finalizado. Domingo no confirmado."
+    },
+    {
+      "slug": "talleres-aldebaran-alicante-e365dfe9",
+      "nombre": "Talleres Aldebarán",
+      "horario": null,
+      "horarios": null,
+      "whatsapp": null,
+      "nombres_alternativos": [],
+      "fuente": "https://www.paginasamarillas.es/f/alacant-alicante/talleres-aldebaran_083269456_000000001.html | https://carfy.es/talleres/alicante/alicante-alacant/talleres-aldebaran-1134",
+      "observaciones": "Horario no localizado en fuentes públicas fiables. Revisado 2026-08-22. Sin horario semanal fiable/localizable; revisión global 2026-08-22."
+    }
+  ]
+}
