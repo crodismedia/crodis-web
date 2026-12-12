@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "6984acfc-c57c-4006-93c2-f1bada69f017",
+      "nombre": "Motos Ruta 22 Jávea",
+      "slug": "motos-ruta-22-javea-xabia-javea-6984acfc",
+      "horario": "Atención con cita previa; confirmar día y hora con la central.",
+      "fuentes": [
+        "https://ruta22motor.com/",
+        "https://www.waze.com/es/live-map/directions/es/vc/xabia/motos-ruta-22-javea?to=place.ChIJI1UbenoPnhIR7ZZWuAs0eLA",
+        "https://www.cylex.es/p?f=motos-ruta-22-j%C3%A1vea&id=13910874"
+      ],
+      "nota": "Fuente oficial indica cita previa, no horario fijo de taller; directorios discrepan, no se incorporan sus franjas."
+    }
+  ]
+}
