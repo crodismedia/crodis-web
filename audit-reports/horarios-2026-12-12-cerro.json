@@ -1,0 +1,78 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "9c1638fb-83fc-4cee-acbb-499cd77ee25e",
+      "nombre": "Talleres Cerro",
+      "slug": "talleres-cerro-villena-9c1638fb",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/villena/talleres-cerro_001517226_000000002.html",
+        "Google Places: ChIJDeHg2kDfYw0RyxfsdByYQac"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "LucAutos Garage: horario de tarde discordante",
+    "Talleres Route 46: horarios discordantes",
+    "Autolavado y Mecánica Xirivella: horarios y teléfonos diferentes",
+    "QR Automoción: cierre temporal en ficha pública",
+    "Talleres Nadal: una sola fuente completa",
+    "Talleres Medina: web oficial sin horario"
+  ],
+  "despliegue": "no verificado"
+}
