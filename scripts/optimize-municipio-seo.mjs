@@ -291,6 +291,31 @@ function normalizeWorkshopStructuredData(){
    }
    if(fixed.length)b.openingHoursSpecification=fixed;else delete b.openingHoursSpecification;
   }else if(b.openingHoursSpecification!==undefined){bump("hoursNeedsReview",route);}
+
+  // Compare structured hours with the visible weekly table when it can be
+  // parsed unambiguously. Never invent hours or interpret free-form schedules.
+  const dayMap={"lunes":"Monday","martes":"Tuesday","miercoles":"Wednesday","jueves":"Thursday","viernes":"Friday","sabado":"Saturday","domingo":"Sunday"};
+  const schedule=[...html.matchAll(/<dl\b[^>]*>[\s\S]*?<\/dl\s*>/gi)].map(m=>m[0]).find(s=>attr(s.match(/^<dl\b[^>]*>/i)[0],"class").split(/\s+/).includes("taller-horario-visible"));
+  if(schedule){
+   let complete=true;const entries=[],present=new Set();
+   for(const m of schedule.matchAll(/<dt\b[^>]*>([\s\S]*?)<\/dt>\s*<dd\b[^>]*>([\s\S]*?)<\/dd>/gi)){
+    const day=dayMap[fold(strip(m[1]))],value=strip(m[2]);
+    if(!day||present.has(day)){complete=false;continue;}present.add(day);
+    if(/^cerrado$/i.test(value))continue;
+    const intervals=value.split(/\s+y\s+/i);
+    for(const interval of intervals){const pair=interval.match(/^(\d{2}:\d{2})\s*[–—-]\s*(\d{2}:\d{2})$/);if(!pair){complete=false;continue;}let opens=pair[1],closes=pair[2]==="24:00"?"00:00":pair[2];if(!time.test(opens)||!time.test(closes)){complete=false;continue;}entries.push({"@type":"OpeningHoursSpecification",dayOfWeek:day,opens,closes});}
+   }
+   if(complete&&present.size===7){
+    const normalized=x=>[x.dayOfWeek].flat().map(d=>[String(d).replace(/^https?:\/\/schema\.org\//,""),x.opens,x.closes].join("|"));
+    const existing=(b.openingHoursSpecification||[]).flatMap(normalized).sort();
+    const expected=entries.flatMap(normalized).sort();
+    if(JSON.stringify(existing)!==JSON.stringify(expected)){
+      if(entries.length)b.openingHoursSpecification=entries;else delete b.openingHoursSpecification;
+      bump("hoursAlignedToVisible",route);
+    }else bump("visibleHoursConfirmed");
+   }else bump("visibleHoursNeedsReview",route);
+  }else if(b.openingHoursSpecification)bump("schemaHoursWithoutWeeklyTable",route);
+
   if(!b.openingHoursSpecification)bump("hoursNotPublished",route);
   if(!Array.isArray(c.itemListElement)||c.itemListElement.length<2||c.itemListElement.some((x,i)=>x["@type"]!=="ListItem"||x.position!==i+1||!norm(x.name)||typeof x.item!=="string"))throw Error(route+": invalid breadcrumbs");
   if(c.itemListElement.at(-1).item!==url){c.itemListElement.at(-1).item=url;bump("breadcrumbURLFixed");}
