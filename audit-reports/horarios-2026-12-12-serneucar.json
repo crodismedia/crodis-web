@@ -1,0 +1,98 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "26aa85c9-0f0d-475d-ba88-424fd84ecc19",
+      "nombre": "Serneucar S.L.",
+      "slug": "serneucar-s-l-banyeres-de-mariola-26aa85c9",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/banyeres-de-mariola/serneucar-s-l-_236966156_000000001.html",
+        "https://encuentre-abierto.es/banyeres-de-mariola/serneucar-sl-1833904",
+        "https://www.busqueda-local.es/banyeres-de-mariola/serneucar-sl-aYEbcR.html"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "Talleres Albir Auto: tres horarios incompatibles entre directorios",
+    "Taller Meca: divergencia tardes",
+    "Auto Sirvent: divergencia apertura",
+    "Talleres Comur: discrepancia tardes y teléfono",
+    "AGmotor y Talleres Turell: solo una fuente con horario completo"
+  ],
+  "despliegue": "no verificado"
+}
