@@ -1,0 +1,400 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 3,
+  "talleres": [
+    {
+      "id": "1d987aea-246f-4101-8378-11fea62acf10",
+      "nombre": "Servi-Trans Ayora S.L.",
+      "ciudad": "Ayora",
+      "slug": "servi-trans-ayora-s-l-ayora-1d987aea",
+      "resultado": "pendiente",
+      "nota": "Fixcar sin horario"
+    },
+    {
+      "id": "f9560a41-2f10-4ede-a53b-5401f7cc940a",
+      "nombre": "Crispem",
+      "ciudad": "Alginet",
+      "slug": "crispem-alginet-f9560a41",
+      "resultado": "pendiente",
+      "nota": "Nexo indica no disponible"
+    },
+    {
+      "id": "57b46724-ab8f-45ef-8610-9d01353d0c5b",
+      "nombre": "Electroinyección Garbi S.L.",
+      "ciudad": "Altura",
+      "slug": "electroinyeccion-garbi-s-l-altura-57b46724",
+      "resultado": "pendiente",
+      "nota": "Carfy sin horario"
+    },
+    {
+      "id": "5d2c510c-e9fe-4264-8ecb-f6bc8f839993",
+      "nombre": "Taller La Ribera",
+      "ciudad": "Algemesí",
+      "slug": "taller-la-ribera-algemesi-5d2c510c",
+      "resultado": "pendiente",
+      "nota": "Directorios sin horas recuperadas"
+    },
+    {
+      "id": "87a1b36d-e665-4d65-b5c0-36999766198d",
+      "nombre": "Juan Francisco Avellaneda Palau",
+      "ciudad": "Alginet",
+      "slug": "juan-francisco-avellaneda-palau-alginet-5e4b2841",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas sin horas"
+    },
+    {
+      "id": "5f49540c-bdf3-45ce-91c6-8d1e71497a12",
+      "nombre": "Tren 21",
+      "ciudad": "Almassora",
+      "slug": "tren-21-almassora-5f49540c",
+      "resultado": "pendiente",
+      "nota": "Muchoneumatico contradictorio y sin días"
+    },
+    {
+      "id": "c75a815b-a19d-494d-8b78-d8be682fc82d",
+      "nombre": "Talleres Domínguez",
+      "ciudad": "Almenara",
+      "slug": "talleres-dominguez-almenara-c75a815b",
+      "resultado": "pendiente",
+      "nota": "Dirección discrepante"
+    },
+    {
+      "id": "4794a02a-433d-4258-9d3d-5dbcb59a71a0",
+      "nombre": "Salvador Olivares Talleres",
+      "ciudad": "Aspe",
+      "slug": "salvador-olivares-talleres-aspe-4794a02a",
+      "resultado": "pendiente",
+      "nota": "Carfy sin horario"
+    },
+    {
+      "id": "279690a5-d30d-4bba-99c8-72d0e16a5194",
+      "nombre": "Valdivino e Hijos",
+      "ciudad": "Aspe",
+      "slug": "valdivino-e-hijos-aspe-279690a5",
+      "resultado": "pendiente",
+      "nota": "GetPits y Guía Talleres discrepan"
+    },
+    {
+      "id": "c3118584-4df5-4e06-b123-c1eb5f3e83e4",
+      "nombre": "Auto Leader",
+      "ciudad": "Altea",
+      "slug": "auto-leader-altea-c3118584",
+      "resultado": "pendiente",
+      "nota": "Fuente inaccesible"
+    },
+    {
+      "id": "a4fd3204-0650-40ba-bac7-e7283ca25b6c",
+      "nombre": "Pitstop Almoradí",
+      "ciudad": "Almoradí",
+      "slug": "pitstop-almoradi-a4fd3204",
+      "resultado": "pendiente",
+      "nota": "GetPits con otro número de calle"
+    },
+    {
+      "id": "0c87b3d8-cd33-4d8a-bccd-cc1688f04dbc",
+      "nombre": "Taller Meca",
+      "ciudad": "Alzira",
+      "slug": "taller-meca-alzira-0c87b3d8",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/taller-meca/",
+        "https://www.autoyas.com/ES/Alzira/115954394437306/Taller-Meca"
+      ],
+      "nota": "Coinciden franjas y contacto; domingo cerrado según Saborit.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "fd141131-7ec7-46bd-9681-8dd1b4b9d51b",
+      "nombre": "Alfonso Bo Garrido",
+      "ciudad": "Benaguasil",
+      "slug": "alfonso-bo-garrido-benaguasil-fd141131",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas sin horas"
+    },
+    {
+      "id": "04da1778-fe78-415d-bd1e-b3a084a73092",
+      "nombre": "Auto Sirvent Plancha y Pintura",
+      "ciudad": "Alzira",
+      "slug": "auto-sirvent-alzira-04da1778",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://firmania.es/alzira/auto-sirvent-sl-1800516",
+        "https://nexomecanico.es/valencia/alzira/auto-sirvent-plancha-y-pintura/"
+      ],
+      "nota": "Dos fuentes recientes coinciden; Autoyas discrepa.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "18a24e3c-8c1f-4f23-a751-e152a9be190f",
+      "nombre": "FS Motors",
+      "ciudad": "Alzira",
+      "slug": "fs-motors-alzira-18a24e3c",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tallerjoancarles.es/fs-motors-c-b-taller-de-reparacion-de-automoviles-en-alzira-valencia/",
+        "https://coparking.ch/en/Spain/car-repair-shop/fs-motors-c-b-58471"
+      ],
+      "nota": "Coinciden horario, dirección y teléfono.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "01cdea29-1879-4999-bf39-c540181109ec",
+      "nombre": "Domingo Martínez Company",
+      "ciudad": "Barxeta",
+      "slug": "domingo-martinez-company-barxeta-01cdea29",
+      "resultado": "pendiente",
+      "nota": "Sin resultados utilizables"
+    },
+    {
+      "id": "92e98053-806d-44db-b074-e8f26de229df",
+      "nombre": "Talleres El Italiano",
+      "ciudad": "Anna",
+      "slug": "talleres-el-italiano-anna-92e98053",
+      "resultado": "pendiente",
+      "nota": "Autingo sin horas recuperadas"
+    },
+    {
+      "id": "756b3b92-6851-4e7b-b12b-2afdc533f663",
+      "nombre": "Talleres Montañana S.L.",
+      "ciudad": "Almassora",
+      "slug": "talleres-montanana-s-l-almassora-756b3b92",
+      "resultado": "pendiente",
+      "nota": "Cylex sin horas y dirección discrepante"
+    },
+    {
+      "id": "ef7f2542-ff52-4c58-bc96-b780a8938482",
+      "nombre": "José Ramón Montagut Montagut",
+      "ciudad": "Barx",
+      "slug": "jose-ramon-montagut-montagut-barx-ef7f2542",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas sin horas"
+    },
+    {
+      "id": "21d89e7d-f15d-40b1-8b8b-cd891bcb003b",
+      "nombre": "Manuel Martínez Bruña",
+      "ciudad": "Algorfa",
+      "slug": "manuel-martinez-bruna-algorfa-21d89e7d",
+      "resultado": "pendiente",
+      "nota": "Carfy sin horario"
+    }
+  ]
+}
