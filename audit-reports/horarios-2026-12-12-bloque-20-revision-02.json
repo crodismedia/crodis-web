@@ -1,0 +1,297 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 1,
+  "talleres": [
+    {
+      "id": "440ce0cd-fa27-4a60-8562-d84b76f76c0c",
+      "nombre": "Hijos de Tomás Hernández S.L.",
+      "ciudad": "Alcàsser",
+      "slug": "hijos-de-tomas-hernandez-s-l-alcasser-440ce0cd",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.autingo.es/taller-mecanico/valencia/alcasser/hijos-de-tomas-hernandez-sl"
+      ],
+      "nota": "Horario no confirmado."
+    },
+    {
+      "id": "30afa053-2020-457e-9242-41ec6c04accb",
+      "nombre": "Servicio Taller Valencia S.L.",
+      "ciudad": "Aldaia",
+      "slug": "servicio-taller-valencia-s-l-aldaia-30afa053",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/aldaia/servicio-taller-valencia-sociedad-limitada_230297095_000000001.html"
+      ],
+      "nota": "Sin horario confirmado."
+    },
+    {
+      "id": "a8bf2ca5-6c0d-4881-8492-dc19cfd290a7",
+      "nombre": "Repris Talleres",
+      "ciudad": "Alcossebre",
+      "slug": "repris-talleres-alcossebre-b7c774f3",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.alcocebre.biz/guia/comercios-y-oficios/"
+      ],
+      "nota": "Directorio local identifica taller sin horas."
+    },
+    {
+      "id": "c09a485c-223b-45cd-8138-e7339cca2f4e",
+      "nombre": "Diego Manuel Cañete Ruiz",
+      "ciudad": "Algemesí",
+      "slug": "diego-manuel-canete-ruiz-algemesi-97188c6f",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.cylex.es/algemesi/diego-manuel-ca%C3%B1ete-ruiz-12975781.html"
+      ],
+      "nota": "Sin horario semanal confirmado."
+    },
+    {
+      "id": "8a705578-d0b6-4152-bbfb-a52b341f2afe",
+      "nombre": "Manzaneda Herrera",
+      "ciudad": "Alboraia/Alboraya",
+      "slug": "manzaneda-herrera-alboraya-8a705578",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.cylex.es/alboraya/taller%2Bde%2Breparaci%C3%B3n%2Bde%2Bautom%C3%B3viles-2.html"
+      ],
+      "nota": "Horario antiguo de Google marcado revisión de coincidencia; no validado."
+    },
+    {
+      "id": "0e9749cd-6b11-4758-85dd-318f55058ff8",
+      "nombre": "Spark Premium Cars",
+      "ciudad": "Albatera",
+      "slug": "spark-premium-cars-albatera-0e9749cd",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://sparkpremiumcars.com/"
+      ],
+      "nota": "Web propia sin horas."
+    },
+    {
+      "id": "1cc2ca16-9f0b-484d-b6a6-6f5f3b5246ec",
+      "nombre": "RPM Motor",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "rpm-motor-alcoi-alcoy-1cc2ca16",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://tallerguia.es/rpm-motor-alcoi/"
+      ],
+      "nota": "Horario partido de directorio contradice ficha cartográfica."
+    },
+    {
+      "id": "72d58593-180c-4711-806b-e7efcb62f3cb",
+      "nombre": "SDM Tapizados",
+      "ciudad": "Aldaia",
+      "slug": "sdm-tapizados-aldaia-72d58593",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://tuspueblos.com/sdm-tapizados"
+      ],
+      "nota": "Sin horario verificable."
+    },
+    {
+      "id": "c8555037-f198-49b9-90ee-d30b5a61bf89",
+      "nombre": "Cristalbox Aldaia",
+      "ciudad": "Aldaia",
+      "slug": "cristalbox-aldaia-c8555037",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://guiatalleres.com/talleres/cristalbox-aldaia/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/cristalbox-aldaia-58189",
+        "https://rusticar.es/servicio-coches/cristalbox-aldaia-aldaia/"
+      ],
+      "nota": "Tres directorios coinciden en horario partido, dirección y/o teléfono. Firmania muestra horario continuo y sábado abierto; confirmar por teléfono si es necesario.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "542dd496-9d31-447b-9cf1-b13a167be6f4",
+      "nombre": "Talleres Graval",
+      "ciudad": "Alfafar",
+      "slug": "talleres-graval-alfafar-542dd496",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-graval-58108"
+      ],
+      "nota": "Horario de directorio difiere de ficha cartográfica, incluido viernes."
+    },
+    {
+      "id": "192fef45-8148-4867-87c8-ddac1a6fd3de",
+      "nombre": "AHR Motorsport",
+      "ciudad": "Alfafar",
+      "slug": "ahr-motorsport-alfafar-192fef45",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.muchoneumatico.com/talleres-neumaticos/valencia/alfafar/ahr-2107"
+      ],
+      "nota": "Horario del montador y ficha cartográfica discrepan; falta confirmación."
+    },
+    {
+      "id": "134e78f4-92e0-4be3-8407-709600f63a5b",
+      "nombre": "Chapa y Pintura San Isidro",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "chapa-y-pintura-san-isidro-alcoi-134e78f4",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://carfy.es/talleres/alicante/alcoy-alcoi/san-isidro-1023"
+      ],
+      "nota": "Otro taller homónimo con otra dirección; no trasladar horario."
+    },
+    {
+      "id": "cc434a22-b980-40e5-96bf-e98be7a85b41",
+      "nombre": "Carrocerías Alcoy S.L.",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "carrocerias-alcoy-s-l-alcoy-cc434a22",
+      "resultado": "pendiente",
+      "fuentes": [],
+      "nota": "Sin coincidencia inequívoca de horario y dirección."
+    },
+    {
+      "id": "12ea2969-d5fb-4c15-bd5d-2a2a0d9c879d",
+      "nombre": "Talleres Jordá Alcoy",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "talleres-jorda-alcoy-alcoy-12ea2969",
+      "resultado": "pendiente",
+      "fuentes": [],
+      "nota": "Sin horario verificable."
+    },
+    {
+      "id": "770fbc68-b692-4816-b66a-383238bfe8c0",
+      "nombre": "Talleres Batoi",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "talleres-batoi-alcoy-770fbc68",
+      "resultado": "pendiente",
+      "fuentes": [],
+      "nota": "Sin horario verificable."
+    },
+    {
+      "id": "58dc4dd8-da97-4b2d-ac82-1a44ba584ab8",
+      "nombre": "Motorsport El Chicharrero S.L.",
+      "ciudad": "Alcàsser",
+      "slug": "motorsport-el-chicharrero-s-l-alcasser-58dc4dd8",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://www.flexfuel-company.es/encuentra-un-taller/centro-autorizado-flexfuel-14/"
+      ],
+      "nota": "Red oficial identifica taller sin horario semanal confirmado."
+    },
+    {
+      "id": "8a09480f-6f7d-49c7-8e4d-60435daaba7f",
+      "nombre": "Talleres Opel Ferreres Gimena",
+      "ciudad": "Alcalà de Xivert",
+      "slug": "talleres-opel-ferreres-gimena-alcala-de-xivert-8a09480f",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://saboritcb.es/talleres-opel-ferreres-gimena/"
+      ],
+      "nota": "Horario no recuperado."
+    },
+    {
+      "id": "619e1208-1de8-4b71-993a-d52f00161544",
+      "nombre": "Electromecánica Serpis",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "electromecanica-serpis-alcoy-619e1208",
+      "resultado": "pendiente",
+      "fuentes": [],
+      "nota": "Resultados de empresas de nombre parecido; sin horario confirmado."
+    },
+    {
+      "id": "99711f02-85fc-41b1-8b2c-73f373554a2c",
+      "nombre": "Hermanos Rubio Segura S.L.",
+      "ciudad": "Albatera",
+      "slug": "hermanos-rubio-segura-s-l-albatera-99711f02",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://carfy.es/talleres/alicante/albatera/hermanos-rubio-segura-s-l-1002"
+      ],
+      "nota": "Sin horario publicado."
+    },
+    {
+      "id": "cfa8e98a-113b-418f-b667-f8401dfd63bc",
+      "nombre": "Talleres Reconquista",
+      "ciudad": "Alcoi/Alcoy",
+      "slug": "talleres-reconquista-alcoi-cfa8e98a",
+      "resultado": "pendiente",
+      "fuentes": [
+        "https://carfy.es/talleres/alicante/alcoy-alcoi/talleres-reconquista-1027"
+      ],
+      "nota": "Sin horario disponible."
+    }
+  ]
+}
