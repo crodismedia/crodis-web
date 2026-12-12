@@ -1,0 +1,247 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 1,
+  "talleres": [
+    {
+      "id": "1063fd07-50c8-45c1-a58c-1aca8b4fee92",
+      "nombre": "Egocentric Sportline",
+      "ciudad": "Beniarjó",
+      "slug": "egocentric-sportline-beniarjo-1063fd07",
+      "resultado": "pendiente",
+      "nota": "Cylex y Espainfo discrepan en cierre del sábado."
+    },
+    {
+      "id": "e8262c92-c186-4493-b2ea-748a44798901",
+      "nombre": "Felip Motors",
+      "ciudad": "Benidorm",
+      "slug": "felip-motors-benidorm-e8262c92",
+      "resultado": "pendiente",
+      "nota": "Múltiples directorios discrepan en franjas y fin de semana."
+    },
+    {
+      "id": "aef4fa5f-6f44-40d7-baa0-8ece89d132b2",
+      "nombre": "Luan Auto Sport",
+      "ciudad": "Benidorm",
+      "slug": "luan-auto-sport-benidorm-aef4fa5f",
+      "resultado": "pendiente",
+      "nota": "Sin horario semanal confirmado."
+    },
+    {
+      "id": "ded1cac7-974a-4ce9-850e-7d260aa1aebc",
+      "nombre": "Dynamic Motor",
+      "ciudad": "Benidorm",
+      "slug": "dynamic-motor-benidorm-ded1cac7",
+      "resultado": "pendiente",
+      "nota": "Horario parcial de Nomas900 sin semana completa verificada."
+    },
+    {
+      "id": "08c5e709-41c7-4df7-8d8e-27887fe91b63",
+      "nombre": "Talleres Beviauto",
+      "ciudad": "Benejúzar",
+      "slug": "talleres-beviauto-benejuzar-08c5e709",
+      "resultado": "pendiente",
+      "nota": "Web oficial y directorio local identifican teléfono; discrepancias en número de calle, horario no contrastado."
+    },
+    {
+      "id": "52aae0dd-ce1b-4dd3-af68-f65837744105",
+      "nombre": "Talleres Comur",
+      "ciudad": "Benejúzar",
+      "slug": "talleres-comur-benejuzar-52aae0dd",
+      "resultado": "pendiente",
+      "nota": "Dos directorios coinciden, otro discrepa en tardes y dirección comercial difiere de registro."
+    },
+    {
+      "id": "12d665a3-30cf-4d89-8efa-bf5aaf01c84e",
+      "nombre": "Talleres Cosme",
+      "ciudad": "Benejúzar",
+      "slug": "talleres-cosme-benejuzar-12d665a3",
+      "resultado": "pendiente",
+      "nota": "Dos horarios difieren en cierre de mañana."
+    },
+    {
+      "id": "2813eb56-d87f-44cc-9245-23e200035c57",
+      "nombre": "Maci-Vega",
+      "ciudad": "Benejúzar",
+      "slug": "maci-vega-benejuzar-2813eb56",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/maci-vega-2765",
+        "https://saboritcb.es/macivega/"
+      ],
+      "nota": "Dos fuentes coinciden en dirección, teléfono y semana.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "1faa024d-433c-4077-9c65-c8e86c06b2c9",
+      "nombre": "AGmotor",
+      "ciudad": "Benejúzar",
+      "slug": "agmotor-benejuzar-1faa024d",
+      "resultado": "pendiente",
+      "nota": "Firmania indica horario completo; no segunda confirmación independiente recuperada."
+    },
+    {
+      "id": "c96de0af-2017-49ee-ae05-4aca8b3421c3",
+      "nombre": "Automóviles Loren",
+      "ciudad": "Benetússer",
+      "slug": "automoviles-loren-benetusser-c96de0af",
+      "resultado": "pendiente",
+      "nota": "Sin resultado inequívoco."
+    },
+    {
+      "id": "c51c0a57-ee6e-4593-a55b-cfab583512f5",
+      "nombre": "José Álvaro García Valero",
+      "ciudad": "Benejúzar",
+      "slug": "jose-alvaro-garcia-valero-benejuzar-c51c0a57",
+      "resultado": "pendiente",
+      "nota": "Cylex identificado, página no accesible."
+    },
+    {
+      "id": "e51fb727-5ddf-4cdb-b4b0-2dbbb34f5830",
+      "nombre": "Eurorepar Talleres Hertoar S.L.",
+      "ciudad": "Benetússer",
+      "slug": "eurorepar-talleres-hertoar-s-l-benetusser-e51fb727",
+      "resultado": "pendiente",
+      "nota": "Firmania indica última actualización hace más de dos años; segunda fuente sin confirmar."
+    },
+    {
+      "id": "6dbd9eb4-2aa4-42ac-9b52-6c3b09e57a2a",
+      "nombre": "Juan Borrallo Gómez",
+      "ciudad": "Benetússer",
+      "slug": "juan-borrallo-gomez-benetusser-6dbd9eb4",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas identifica dirección y teléfono, sin horario."
+    },
+    {
+      "id": "40d8ab0e-c5b2-4abb-809d-17a0e3a7305a",
+      "nombre": "Jesús Córdoba Sánchez",
+      "ciudad": "Benetússer",
+      "slug": "jesus-cordoba-sanchez-benetusser-40d8ab0e",
+      "resultado": "pendiente",
+      "nota": "Directorio muestra diferente número de calle; sin horario confirmado."
+    },
+    {
+      "id": "12225bc5-0e69-4df6-9ea8-4d2317cc35ad",
+      "nombre": "Talleres Cervantes",
+      "ciudad": "Benetússer",
+      "slug": "talleres-cervantes-benetusser-12225bc5",
+      "resultado": "pendiente",
+      "nota": "Sin horario verificable recuperado."
+    },
+    {
+      "id": "d803248d-109c-4455-953a-c87e9751510f",
+      "nombre": "Soliva Talleres",
+      "ciudad": "Benicàssim/Benicasim",
+      "slug": "soliva-talleres-benicassim-d803248d",
+      "resultado": "pendiente",
+      "nota": "Carfy sin horario; otras páginas inaccesibles o sin horario recuperado."
+    },
+    {
+      "id": "01c1ff63-b314-4195-b727-27552498bcb0",
+      "nombre": "Auto Albalate",
+      "ciudad": "Benicarló",
+      "slug": "auto-albalate-benicarlo-01c1ff63",
+      "resultado": "pendiente",
+      "nota": "Carfy no publica horario."
+    },
+    {
+      "id": "fa0aedcc-22d8-4884-9ee4-dae03d3895b9",
+      "nombre": "José Manuel Bueno Lores",
+      "ciudad": "Benicarló",
+      "slug": "jose-manuel-bueno-lores-benicarlo-fa0aedcc",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas identifica dirección y teléfono, sin horario."
+    },
+    {
+      "id": "a75e78c4-1130-42bf-bed5-cf0cf780122d",
+      "nombre": "Talleres Carlos Salinas",
+      "ciudad": "Benicarló",
+      "slug": "talleres-carlos-salinas-benicarlo-a75e78c4",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas y QDQ difieren en número de calle; sin horario confirmado."
+    },
+    {
+      "id": "60d04817-057e-463a-8cea-483524256367",
+      "nombre": "Manuel Fernández Robledo",
+      "ciudad": "Benicarló",
+      "slug": "manuel-fernandez-robledo-benicarlo-60d04817",
+      "resultado": "pendiente",
+      "nota": "Sin horario verificable recuperado."
+    }
+  ]
+}
