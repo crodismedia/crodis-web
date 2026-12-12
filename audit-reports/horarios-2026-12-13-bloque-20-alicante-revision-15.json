@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 3,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4258,
+    "pendientes": 497
+  },
+  "actualizaciones": [
+    {
+      "id": "37ae3ee3-c476-488e-8b75-7b7f9c0f373e",
+      "nombre": "Motos Saoro",
+      "horario": "L-J 08:30–14:00 y 16:00–20:00; V 08:30–14:00 y 16:30–20:30; S 10:00–13:00; D cerrado",
+      "fuentes": [
+        "https://www.cylex.es/benidorm/motos-saoro--s-l--11484169.html",
+        "https://encuentre-abierto.es/benidorm/motos-saoro-sl-347628"
+      ],
+      "nota": "Coinciden horarios, aunque los directorios pueden compartir origen."
+    },
+    {
+      "id": "52aae0dd-ce1b-4dd3-af68-f65837744105",
+      "nombre": "Talleres Comur",
+      "horario": "L-V 09:00–14:00 y 16:00–20:00; S-D cerrado; confirmar",
+      "fuentes": [
+        "https://saboritcb.es/talleres-comur/",
+        "https://tallerjoancarles.es/talleres-comur-taller-mecanico-en-benejuzar-alicante/",
+        "https://www.paginasamarillas.es/f/benejuzar/talleres-comur-s-l-_165701830_000000001.html"
+      ],
+      "nota": "Dos directorios muestran mismo horario y móvil distinto del fijo de Supabase; Páginas Amarillas vincula dirección industrial con fijo existente. No se modifica teléfono."
+    },
+    {
+      "id": "279690a5-d30d-4bba-99c8-72d0e16a5194",
+      "nombre": "Valdivino e Hijos",
+      "horario": "L-V 08:30–13:30 y 16:00–19:00 según Guía Talleres; otras fuentes indican cierre 20:00; S-D consultar",
+      "fuentes": [
+        "https://guiatalleres.com/talleres/valdivino-e-hijos-s-l/",
+        "https://es.gowork.com/valdivino-e-hijos-aspe/",
+        "https://getpits.com/es/listing/valdivino-e-hijos-s-l/"
+      ],
+      "nota": "Se conserva discrepancia; no se afirma horario completo confirmado."
+    }
+  ],
+  "pendientes": [
+    [
+      "RPM Motor",
+      "Horario publicado por TallerGuia, falta segundo horario"
+    ],
+    [
+      "Talleres Batoi",
+      "Sin horario localizado"
+    ],
+    [
+      "Talleres Jordá Alcoy",
+      "Sin horario localizado"
+    ],
+    [
+      "Talleres Reconquista",
+      "Sin horario corroborado"
+    ],
+    [
+      "Manuel Martínez Bruña",
+      "Sin horario corroborado"
+    ],
+    [
+      "Pitstop Almoradí",
+      "GetPits muestra horario aparentemente genérico; falta corroboración"
+    ],
+    [
+      "Auto Leader",
+      "Actividad de detailing; no se corroboró horario"
+    ],
+    [
+      "Salvador Olivares Talleres",
+      "Fuentes con horario inaccesibles"
+    ],
+    [
+      "José Álvaro García Valero",
+      "Horario no recuperado"
+    ],
+    [
+      "Dynamic Motor",
+      "Solo franja de un día"
+    ],
+    [
+      "Felip Motors",
+      "No se corroboró horario completo"
+    ],
+    [
+      "Luan Auto Sport",
+      "No se corroboró horario"
+    ],
+    [
+      "Rafa's Garage",
+      "Una ficha con horario completo; falta corroboración"
+    ],
+    [
+      "Benissa Car Company",
+      "Coparking y GetPits discrepan"
+    ],
+    [
+      "LH Autobodies",
+      "No se recuperó horario corroborado"
+    ],
+    [
+      "Talleres Garauto",
+      "Sin horario corroborado"
+    ],
+    [
+      "Jorge Baello Automoción",
+      "Saborit y GetPits discrepan; falta confirmación"
+    ]
+  ],
+  "nota": "Sin modificación directa en Vercel ni comprobación pública. Las fuentes secundarias pueden compartir origen. Se conserva incertidumbre en horarios discrepantes."
+}
