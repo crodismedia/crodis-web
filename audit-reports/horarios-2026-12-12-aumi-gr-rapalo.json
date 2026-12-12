@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "aa600971-a746-4e29-a3a3-00dc77621f01",
+      "nombre": "Autos Aumi S.L.",
+      "slug": "autos-aumi-s-l-aldaia-aa600971",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/autos-aumi-sl/",
+        "https://comparayrepara.com/comunidad-valenciana/valencia/aldaia/autos-aumi-sl/"
+      ],
+      "nota": "Dos directorios coinciden; AutoJam indica apertura de tarde distinta."
+    }
+  ]
+}
