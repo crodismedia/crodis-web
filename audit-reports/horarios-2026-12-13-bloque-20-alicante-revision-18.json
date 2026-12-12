@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4275,
+    "pendientes": 480
+  },
+  "actualizaciones": [
+    {
+      "id": "f7848376-c04c-463a-824f-7b4acb32c581",
+      "nombre": "Taller Auto Levante",
+      "horario": "L-V 09:00–18:00; S-D cerrado",
+      "fuentes": [
+        "https://tallerautolevante.tilda.ws/",
+        "https://saboritcb.es/taller-auto-levante/",
+        "https://afishka.es/m/taller-auto-levante-finestrat"
+      ],
+      "nota": "Web propia confirma horario laboral, teléfono y dirección; directorio indica fin de semana cerrado."
+    }
+  ],
+  "pendientes": [
+    [
+      "Maciá Chinchilla L.",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Reinón Martínez Ulpiano",
+      "Firmania inaccesible; horario no corroborado"
+    ],
+    [
+      "Santiago Comino",
+      "Carfy sin horario"
+    ],
+    [
+      "Taller Mecánico Auto Elche",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Taller Pedro José",
+      "Registro mercantil confirma teléfono, no horario"
+    ],
+    [
+      "Talleres Gómez Gálvez",
+      "Sin horario corroborado"
+    ],
+    [
+      "Automecanizados 2014",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Taller Davip Auto",
+      "Un directorio indica 09–19:30; falta contraste y número de calle discrepa"
+    ],
+    [
+      "Martínez Vera",
+      "Tres directorios con horarios discrepantes; sábado abierto o cerrado según fuente"
+    ],
+    [
+      "Neumáticos Top Cox",
+      "Alicantetop publica horario completo, falta segunda fuente de horario"
+    ],
+    [
+      "Talleres Anta",
+      "Coparking inaccesible"
+    ],
+    [
+      "Vicente Hurtado Zaragoza",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Sola Quesada A.",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Automoción 2000",
+      "Carfy sin horario, otra dirección en Páginas Amarillas"
+    ],
+    [
+      "Esquivias Molina",
+      "Sin horario corroborado"
+    ],
+    [
+      "García y Pardo López",
+      "Carfy sin horario"
+    ],
+    [
+      "Neumáticos Masegosa",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Juguete Ibi",
+      "Sin fuente externa suficiente"
+    ],
+    [
+      "Talleres Sanjuan Gómez",
+      "Fuentes inaccesibles y número de calle discrepante"
+    ]
+  ],
+  "fuentes_pendientes": [
+    "https://alicantetop.com/neumaticos-top-cox/",
+    "https://localitybiz.es/24350853/neumaticos-top-cox-granja-de-rocamora",
+    "https://coparking.ch/es/Spain/taller-reparacion-coches/martinez-vera-s-l-4549",
+    "https://techmotor.es/martinez-vera-sl/",
+    "https://www.paginasamarillas.es/f/formentera-del-segura/martinez-vera-s-l-_019737550_000000001.html",
+    "https://www.todosbiz.es/taller-davip-auto-675-94-30-60"
+  ],
+  "nota": "El incremento global incluye actualizaciones concurrentes. No se modificó ni verificó Vercel. Algunos candidatos no devolvieron resultados útiles."
+}
