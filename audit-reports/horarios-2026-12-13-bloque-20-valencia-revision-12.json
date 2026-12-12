@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4245,
+    "pendientes": 510
+  },
+  "actualizacion": {
+    "id": "74e79741-a50a-43f5-868e-2da315f3522d",
+    "nombre": "Talleres Rufo",
+    "horario": "Lunes a viernes: 09:00–13:30 y 16:00–19:30 (franjas coincidentes en dos directorios; el horario completo difiere entre fuentes). Sábado y domingo: cerrado. Confirmar con el taller.",
+    "fuentes": [
+      {
+        "url": "https://talleraqui.com/p/talleres-rufo-1359",
+        "horario": "L-V 09:00–14:00 y 16:00–20:00; S-D cerrado"
+      },
+      {
+        "url": "https://encuentre-abierto.es/valencia/talleres-rufo-709999",
+        "horario": "L-V 09:00–13:30 y 14:00–19:30; S-D cerrado"
+      }
+    ],
+    "nota": "Datos recuperados de resultados indexados; las páginas directas no cargaron."
+  },
+  "pendientes": [
+    [
+      "Electricidad Utiel",
+      "Clasificación electricistas; revisar actividad"
+    ],
+    [
+      "Electroauto Utiel",
+      "Sin horario en Nexo Mecánico y Cylex"
+    ],
+    [
+      "Rafael Alfredo Pons López",
+      "Coinciden identidad y dirección; no horario"
+    ],
+    [
+      "Talleres Alejandro López Utiel",
+      "No se localizó fuente externa suficiente"
+    ],
+    [
+      "Talleres Vigo Mayordomo",
+      "Direcciones distintas entre fuentes y horario no corroborado"
+    ],
+    [
+      "Fernando Ribeiro",
+      "Directorio confirma dirección, sin horario"
+    ],
+    [
+      "Hermanos Mata",
+      "Sin horario corroborado"
+    ],
+    [
+      "HG Talleres Sportauto",
+      "Sin horario corroborado"
+    ],
+    [
+      "José María Febrer Rovira",
+      "Sin evidencia suficiente"
+    ],
+    [
+      "José María Hernández Carpio",
+      "Sin horario corroborado"
+    ],
+    [
+      "José Román Muñoz",
+      "Directorio confirma identidad y dirección, sin horario"
+    ],
+    [
+      "Luis Vega Ramos",
+      "Directorio confirma dirección, sin horario"
+    ],
+    [
+      "Mecánico Omar",
+      "Sin evidencia suficiente"
+    ],
+    [
+      "Miguel Ramón Chiralt y Otro Cdad.",
+      "Solo horario de hoy y mañana en una fuente; no extrapolar"
+    ],
+    [
+      "Otein",
+      "Sin horario corroborado"
+    ],
+    [
+      "Patraix Motor",
+      "Dos directorios sin horario publicado, teléfono discrepante"
+    ],
+    [
+      "Segura Castelló R. y Otro Cdad.",
+      "Otro establecimiento Eurorepar con dirección y teléfono distintos"
+    ],
+    [
+      "Taller Antonio Ros",
+      "Sin horario publicado en fuentes consultadas"
+    ],
+    [
+      "Talleres Abastos",
+      "Horario mostrado en listado pertenece a otro negocio"
+    ]
+  ],
+  "nota": "No todos los candidatos tienen fuentes accesibles. Se mantienen pendientes sin inventar horarios. No se modificó ni comprobó Vercel. El aumento global incluye cambios ajenos al bloque."
+}
