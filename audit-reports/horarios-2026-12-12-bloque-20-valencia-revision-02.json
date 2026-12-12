@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-12",
+  "consultados": 20,
+  "actualizados": 2,
+  "recuento_verificado": {
+    "activos": 4755,
+    "con_horario": 4186,
+    "pendientes": 569
+  },
+  "talleres": [
+    {
+      "id": "1063fd07-50c8-45c1-a58c-1aca8b4fee92",
+      "nombre": "Egocentric Sportline",
+      "horario": "Lunes a viernes: 08:00–19:00. Sábado: consultar horario de cierre. Domingo: cerrado.",
+      "fuentes": [
+        "https://www.cylex.es/beniarjo/egocentric-sportline-13288724.html",
+        "https://www.espainfo.com/egocentric-sportline-F110DC60212D541"
+      ],
+      "nota": "Coinciden horario laboral y domingo; cierre sábado discrepante."
+    },
+    {
+      "id": "e51fb727-5ddf-4cdb-b4b0-2dbbb34f5830",
+      "nombre": "Eurorepar Talleres Hertoar S.L.",
+      "horario": "Lunes a viernes: 08:00–14:00. Turno de tarde publicado: 15:30–20:00 (consultar disponibilidad). Sábado: 09:00–13:00. Domingo: cerrado.",
+      "fuentes": [
+        "https://firmania.es/benetusser/eurorepar-talleres-hertoar-sl-977188",
+        "https://www.autingo.es/taller-mecanico/valencia/benetusser/talleres-hertoar-sl?locale=es",
+        "https://map24.es/taller-de-reparacion-de-automoviles/valencian-community/359928"
+      ],
+      "nota": "Map24 omite turno de tarde; Firmania lo publica toda la semana y Autingo lo muestra para miércoles."
+    }
+  ],
+  "pendientes": [
+    "Diego Manuel Cañete Ruiz (indicio de jubilación, no confirmado)",
+    "Taller La Ribera (horario antiguo y posible cambio de nombre)",
+    "Crispem",
+    "Juan Francisco Avellaneda Palau",
+    "Talleres El Italiano",
+    "Servi-Trans Ayora",
+    "José Ramón Montagut Montagut",
+    "Domingo Martínez Company",
+    "Alfonso Bo Garrido",
+    "Automóviles Loren",
+    "Jesús Córdoba Sánchez",
+    "Juan Borrallo Gómez",
+    "Talleres Cervantes",
+    "Auto Reparaciones Benifaió (una sola fuente con horario)",
+    "César Epifanio Blasco Blasco",
+    "Roig y Soler C.B.",
+    "Taller Miquel",
+    "Juan Antonio Verdú Álvarez"
+  ],
+  "nota": "Los 18 restantes no tienen corroboración suficiente en resultados consultados. Sin cambios directos en Vercel."
+}
