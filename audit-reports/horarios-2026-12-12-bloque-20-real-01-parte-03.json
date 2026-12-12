@@ -1,0 +1,431 @@
+{
+  "fecha": "2026-12-12",
+  "objetivo": 20,
+  "actualizados_en_esta_revision": 7,
+  "acumulado_directo": 20,
+  "estado": "completo",
+  "recuento": [
+    {
+      "activos": 4755,
+      "pendientes": 571
+    }
+  ],
+  "talleres": [
+    {
+      "id": "29da8642-24ed-401d-ad3a-17d9188eafbf",
+      "nombre": "Moto-Mas",
+      "ciudad": "Pilar de la Horadada",
+      "slug": "moto-mas-pilar-de-la-horadada-29da8642",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Moto-Mas&query_place_id=ChIJ6eQSih0PYw0RYCbkg3s8KCE",
+        "https://www.moto-mas.com/es/contacto",
+        "https://www.moto-mas.com/es/empresa"
+      ],
+      "nota": "Horario general del establecimiento según ficha cartográfica; web oficial confirma taller y dirección, no las horas. Directorio antiguo discrepa en lunes, viernes y sábado. Priorizar ficha cartográfica actual, consultar antes de acudir.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "381a5025-e089-4fc7-b91d-1fd3ee2b3b7e",
+      "nombre": "Domingo Mecánica del Automóvil",
+      "ciudad": "Aldaia",
+      "slug": "domingo-mecanica-automovil-aldaia-381a5025",
+      "horario": "Lunes a viernes: 08:00–14:00 y 15:30–19:30. Sábado: consultar. Domingo: cerrado según directorios.",
+      "horarios": null,
+      "fuentes": [
+        "https://mecanicaautomovil.es/",
+        "https://saboritcb.es/domingo-car-service/",
+        "https://guiatalleres.com/talleres/domingo-car-service/",
+        "https://valenciarunner.com/lugar/domingo-car-service-aldaia"
+      ],
+      "nota": "Horario laborable de web del taller coincide con Saborit y Guía Talleres; otra guía indica cierre 18:30. Sábado discrepante, no se asigna franja; confirmar antes de acudir.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "5b9fda11-22b1-47c8-a1c8-80eb9c5299fa",
+      "nombre": "Montí Cars",
+      "ciudad": "Onda",
+      "slug": "monti-cars-onda-5b9fda11",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Mont%C3%AD%20Cars%20Onda&query_place_id=ChIJr0_w02gKYA0R-okxu0DBz_U",
+        "https://monticars.es/"
+      ],
+      "nota": "Horario regular publicado en ficha cartográfica con dirección y teléfono coincidentes con web oficial. Web oficial no publica horario; una fuente horaria, sin segunda confirmación.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "67948451-2497-4209-b70a-3e7a59aba00b",
+      "nombre": "ECI Reparaciones",
+      "ciudad": "San Miguel de Salinas",
+      "slug": "eci-reparaciones-san-miguel-de-salinas-67948451",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=ECI%20Reparaciones&query_place_id=ChIJhZN-zJCnYw0RZTXQbb8fWBY",
+        "https://www.cylex.es/san-miguel-de-salinas/eci-reparaciones-s-l--14108264.html",
+        "https://www.eci-reparaciones.es/contacto"
+      ],
+      "nota": "Ficha cartográfica y Cylex actualizado 26/06/2026 coinciden; Todosbiz discrepa una hora. Web oficial confirma identidad.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "89a55863-e4ad-46e1-ba77-a4607f6ffc69",
+      "nombre": "Ibertrans Castellón",
+      "ciudad": "Almassora",
+      "slug": "ibertrans-castellon-almassora-89a55863",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/taller-motos-ibertrans-castellon/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-motos-ibertrans-castellon-21215"
+      ],
+      "nota": "Coinciden las dos publicaciones en horario completo, dirección y teléfono.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "ab7591b0-c142-42c0-b2ac-edb9d309d0c8",
+      "nombre": "Motos Artur",
+      "ciudad": "la Nucia",
+      "slug": "motos-artur-la-nucia-ab7591b0",
+      "horario": "Horario publicado del taller: 08:00–13:30 y 16:00–19:00. Consultar días de apertura.",
+      "horarios": null,
+      "fuentes": [
+        "https://webnoticiaspn.com/motos-artur-regresa-en-la-nucia-con-una-nueva-etapa-dedicada-al-mundo-de-las-dos-ruedas/"
+      ],
+      "nota": "Noticia local del 14/09/2026 sobre reapertura, con dirección y teléfono exactos; distingue horario de taller de tienda, sin especificar días.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "ff292e36-c13a-4418-9769-c87ef9c7ba15",
+      "nombre": "Talleres Mundomotor",
+      "ciudad": "Sedaví",
+      "slug": "talleres-mundomotor-sedavi-ff292e36",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/talleresmundomotor/",
+        "https://coparking.ch/en/Spain/car-repair-shop/talleres-mundomotor-60737"
+      ],
+      "nota": "Coinciden las dos publicaciones en horario completo, dirección y teléfono.",
+      "resultado": "actualizado"
+    }
+  ]
+}
