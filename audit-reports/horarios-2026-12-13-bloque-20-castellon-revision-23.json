@@ -1,0 +1,104 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4294,
+    "pendientes": 461
+  },
+  "actualizacion": {
+    "id": "fd042dfe-886e-4355-84be-7575b0e0c14d",
+    "nombre": "Maestro Taller Mecánico de Automóviles",
+    "horario": "M-J 08:00–13:30 y 15:30–18:30; S 08:00–14:00; D cerrado; L y V consultar",
+    "fuentes": [
+      "https://saboritcb.es/maestro-taller-mecanico-de-automoviles/",
+      "https://coparking.ch/es/Spain/taller-reparacion-coches/maestro-taller-mecanico-de-automoviles-21489"
+    ],
+    "nota": "Coinciden dirección y teléfono y cinco días. Coparking menciona Chóvar en encabezado pero dirección exacta de Castellón. L y V discrepan; posibles datos de origen común."
+  },
+  "pendientes": [
+    [
+      "Talleres Pagi",
+      "Identidad localizada; sin horario"
+    ],
+    [
+      "Talleres Vilauto",
+      "Homónimos en otras localidades; sin horario corroborado"
+    ],
+    [
+      "Autowerk",
+      "Identidad confirmada; sin horario recuperado"
+    ],
+    [
+      "José López Martínez",
+      "Sin horario específico confirmado"
+    ],
+    [
+      "Sermoto Sergio García",
+      "Saborit confirma identidad, sin horario"
+    ],
+    [
+      "Talleres Juan Domínguez",
+      "Dos directorios sin horario"
+    ],
+    [
+      "Talleres J. Beltran",
+      "Web propia confirma teléfono, sin horario en portada"
+    ],
+    [
+      "Joaquín Pruñonosa Antolí",
+      "Sin resultado externo suficiente"
+    ],
+    [
+      "Taller Crisanto Sanz",
+      "Cylex bloqueado; QDQ no ofrece horario semanal en resultados"
+    ],
+    [
+      "Auto Mecánica Clemente",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Carrocerías Arenal",
+      "Carfy sin horario"
+    ],
+    [
+      "Castellonense de Reparaciones",
+      "Carfy sin horario"
+    ],
+    [
+      "Dijosa Azahar",
+      "Cylex inaccesible"
+    ],
+    [
+      "Erjoma",
+      "Fuentes muestran horarios nocturnos incoherentes; no registrar sin aclarar"
+    ],
+    [
+      "Federico Ibáñez Ibáñez",
+      "Sin resultado externo suficiente"
+    ],
+    [
+      "Guzmán Albiol",
+      "Sin resultado suficiente"
+    ],
+    [
+      "José Miguel Luna Tello",
+      "Sin resultado suficiente"
+    ],
+    [
+      "José Miguel Viciano Ortiz",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Juan Miguel Polo Taller Eléctrico",
+      "Carfy sin horario"
+    ]
+  ],
+  "cursor_siguiente": {
+    "provincia": "Castellón/Castelló",
+    "ciudad": "Castelló de la Plana/Castellón de la Plana",
+    "nombre": "Maestro Taller Mecánico de Automóviles"
+  },
+  "nota": "Búsquedas preliminares de 20 candidatos; 19 sin información suficientemente corroborada. Cobertura incluye horarios parciales. Incremento global incluye otros procesos. No se modificó ni verificó Vercel."
+}
