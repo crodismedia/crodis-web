@@ -1,0 +1,163 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "f2097a1a-9bc3-48c2-b815-119feeb0bb8d",
+      "nombre": "DC Motocorse",
+      "slug": "dc-motocorse-el-verger-f2097a1a",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://dc-motocorse.com/",
+        "https://encuentre-abierto.es/el-verger/dc-motocorse-1920520",
+        "https://javeaconnectdutchies.nl/bedrijven/dc-motocorse-287ac1ab?category=Auto+%26+Vervoer&group=1&sort=name"
+      ],
+      "nota": "Horario ordinario; web oficial anuncia también horario de verano 08:00–15:00, fechas exactas no publicadas."
+    },
+    {
+      "id": "4acdb57b-92d5-4c23-86b1-2dde16dcffcb",
+      "nombre": "Taller Multimarca MM Sport",
+      "slug": "mm-sport-elda-4acdb57b",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tucomerciolocal.com/elda/talleres/taller-multimarca-mm-sport",
+        "https://tallerguia.es/taller-multimarca-mm-sport-elda/"
+      ],
+      "nota": "Coincidencia entre directorios públicos; sin confirmación directa."
+    }
+  ],
+  "pendientes_revision": [
+    "Rives Auto: discrepancia sábado y tardes",
+    "Mula Motor: discrepancia horario tardes",
+    "Garaje Autocross: jornada partida o continua",
+    "Talleres Maz: fin de semana sin información"
+  ],
+  "despliegue": "no verificado"
+}
