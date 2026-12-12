@@ -1,0 +1,187 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "3a5c6c54-b258-45cb-b900-934dc7c19af5",
+      "nombre": "Cid Automoción",
+      "slug": "cid-automocion-benissa-3a5c6c54",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://talleraqui.com/p/cid-automocion-5220",
+        "https://saboritcb.es/cid-automocion/"
+      ]
+    },
+    {
+      "id": "ea61e369-aaf1-40aa-b2d4-26d938047a03",
+      "nombre": "Motoraju",
+      "slug": "motoraju-calp-ea61e369",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/calp/motoraju-s-l--11686286.html",
+        "https://guiatalleres.com/talleres/motoraju-s-l/",
+        "https://calp.directorio-empresa.es/empresas/automocion-industria-auxiliar_13"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "LH Autobodies: discrepancia sábado 13:00/14:00",
+    "KS Motor: discrepancias en semana",
+    "Felip Motors: discrepancias",
+    "Senén Automoción: discrepancia tardes",
+    "El Taller de Migue: teléfono y horario diferentes",
+    "Neumáticos Aba: solo una fuente de horario, reseña de posible cierre",
+    "Jorge Baello: solo una fuente de horario",
+    "Egocentric: falta segunda fuente de semana completa",
+    "Motos Saoro: falta segunda fuente de semana completa",
+    "Rafa's Garage: discrepancias"
+  ],
+  "despliegue": "no verificado"
+}
