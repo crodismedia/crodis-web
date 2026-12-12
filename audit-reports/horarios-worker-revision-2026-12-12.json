@@ -1,0 +1,167 @@
+{
+  "fecha": "2026-12-12",
+  "ejecucion": 49032498391,
+  "revisados": 68,
+  "candidatos_estructurados": 3,
+  "aplicados": [
+    {
+      "id": "73ac68b7-0e45-4317-8b7a-c27476519e02",
+      "slug": "renault-dacia-japemasa-finestrat-finestrat-73ac68b7",
+      "nombre": "Renault Dacia Japemasa Finestrat",
+      "ciudad": "Finestrat",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "web": "https://www.renaultjapemasa.com/concesionarios/finestrat/"
+    },
+    {
+      "id": "ae9b3623-5ec3-401c-adb7-d0b562353848",
+      "slug": "aureba-auto-s-l-oliva-ae9b3623",
+      "nombre": "Aureba Auto S.L.",
+      "ciudad": "Oliva",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "web": "https://talleraurebaauto.es/"
+    }
+  ],
+  "revision_pendiente": [
+    {
+      "nombre": "Talleres Aram",
+      "motivo": "Cabecera y apartado horario de la web oficial discrepan"
+    },
+    {
+      "nombre": "ECI Reparaciones",
+      "motivo": "Horario estructurado discrepa de directorios públicos; página de contacto sin horario visible"
+    },
+    {
+      "nombre": "Japemasa Cocentaina y San Vicente",
+      "motivo": "Horarios de taller contradictorios dentro de las páginas oficiales"
+    }
+  ],
+  "nota": "Japemasa Finestrat: horario de verano julio/agosto 07:00–15:30; se aplica el horario ordinario."
+}
