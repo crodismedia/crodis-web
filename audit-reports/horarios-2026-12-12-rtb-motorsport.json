@@ -1,0 +1,74 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "303d72de-671b-4d74-9f91-1809425966f2",
+      "nombre": "RTB Motorsport",
+      "slug": "rtb-motorsport-xirivella-303d72de",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://rtb-motorsport.ueniweb.com/"
+      ],
+      "nota": "Web propia con dirección coincidente; segunda fuente no accesible."
+    }
+  ]
+}
