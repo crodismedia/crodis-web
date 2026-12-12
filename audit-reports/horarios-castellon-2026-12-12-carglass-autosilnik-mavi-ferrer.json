@@ -1,0 +1,253 @@
+{
+  "municipio": "Castellón de la Plana",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "autosilnik-castello-de-la-plana-9aa744d1",
+      "nombre": "Autosilnik",
+      "horario": "Lunes a viernes: 08:30–15:00; sábado cerrado; domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "movil": null,
+      "fuente": "https://autosilnik.com/pages/contacto | https://autosilnik.com/pages/quienes-somos | https://www.artemek.com/castello-de-la-plana-castellon-de-la-plana/talleres/autosilnik-27513a | https://www.cylex.es/castellon-de-la-plana/autosilnik-13886197.html | https://autosilnik.com/pages/contacto",
+      "observaciones": "Especialista en reparación de componentes electrónicos; teléfono oficial, no el de Pistonify. | Horario orientativo según Cylex actualizado 21/11/2025; web propia confirma identidad, no horario verificado."
+    },
+    {
+      "slug": "carglass-castellon-pi-gros-castello-de-la-plana-6c7693a2",
+      "nombre": "Carglass Castellón Pi Gros",
+      "horario": "Lunes a viernes: 09:00–14:00 / 15:30–19:00; sábado: 09:00–14:00; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "movil": null,
+      "fuente": "https://www.carglass.es/localizaciones/castellon-pi-gros | https://www.paginasamarillas.es/f/castello-de-la-plana/carglass-castellon_200242550_000000105.html | https://www.carglass.es/localizaciones/castellon-pi-gros | https://www.waze.com/es/live-map/directions/es/vc/castellon-de-la-plana/carglass?to=place.ChIJFT7W_ZcAYA0RfddQ4dpcFyg",
+      "observaciones": "Teléfono de atención de la red, no necesariamente directo. Una única ficha para nave 9. | Horario web oficial y Waze coincidente; directorios antiguos indican sábado desde 10:00. Se prioriza web oficial."
+    },
+    {
+      "slug": "carrocerias-ferrer-selma-castello-de-la-plana-1afba452",
+      "nombre": "Carrocerías Ferrer Selma",
+      "horario": null,
+      "horarios": null,
+      "whatsapp": "687762510",
+      "movil": "687762510",
+      "fuente": "https://www.ferrerselma.es/ | https://www.discapnet.es/talleres-para-adaptar-vehiculos | https://www.ferrerselma.es/",
+      "observaciones": "Dos entradas de Pistonify corresponden a un único negocio. Se usa el contacto de la web oficial."
+    },
+    {
+      "slug": "mavi-motos-castello-de-la-plana-1e8d8074",
+      "nombre": "Mavi Motos",
+      "horario": "Lunes a viernes: 08:30–13:30 / 15:30–19:30; sábado cerrado; domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "movil": "664327705",
+      "fuente": "https://www.mavimotos.com/ | https://www.peris.es/particulares/seguro-de-motos/talleres-oficiales-kymco/ | https://www.cylex.es/castellon-de-la-plana/mavi-motos-s-l--12308608.html | https://www.nomas900.org/mavi-motos-s-l--1121300",
+      "observaciones": "Dirección y teléfono de web oficial, prevalecen frente al número de nave de otros directorios. | Horario general orientativo según directorios, Cylex actualizado 04/04/2024; no confirmado específicamente para taller."
+    }
+  ]
+}
