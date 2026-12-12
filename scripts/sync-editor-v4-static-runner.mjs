@@ -11,3 +11,5 @@ try{
 } finally {
   fs.rmSync(target,{force:true});
 }
+
+// Regeneración del lote pendiente mediante el cursor existente de sincronización.
