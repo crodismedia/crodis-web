@@ -1,0 +1,79 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "a15fb6dc-5e85-464f-a19f-3ad4b6cbc6c6",
+      "nombre": "Coches Modern Clasico",
+      "slug": "coches-modern-clasico-benissa-a15fb6dc",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://modernclasico.es/contact-us",
+        "https://coparking.ch/en/Spain/car-repair-shop/coches-modern-clasico-s-l-58763"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "Geo Motors: dos horarios en web oficial",
+    "Talleres Aram: horarios incompatibles en web oficial",
+    "Tec-Niko: fuentes discrepantes",
+    "Ibertrans: discrepancia tarde y sábado",
+    "Leivi: dos grupos de fuentes con horarios distintos",
+    "Mundomotor: fuentes discrepantes",
+    "Ecological Drive: dirección no coincidente"
+  ],
+  "despliegue": "no verificado"
+}
