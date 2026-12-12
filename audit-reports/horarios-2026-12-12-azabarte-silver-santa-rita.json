@@ -1,0 +1,272 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "94e2a57e-3b41-4688-a3c8-46e9731cd323",
+      "nombre": "Talleres Azabarte",
+      "slug": "talleres-azabarte-paterna-94e2a57e",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://firmania.es/paterna/talleres-azabarte-c-b-2100356",
+        "https://saboritcb.es/talleres-azabarte-c-b/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-azabarte-c-b-60259"
+      ]
+    },
+    {
+      "id": "d1a0f870-9747-4b79-9150-02aef801c587",
+      "nombre": "Silver-auto",
+      "slug": "silver-auto-pego-d1a0f870",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/silverauto/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/silver-auto-4224",
+        "https://javeaconnectdutchies.nl/bedrijven/silver-auto-04e8ffaf?category=Auto+%26+Vervoer&group=1&sort=name"
+      ]
+    },
+    {
+      "id": "d700cc44-0276-4d97-afcf-8227f2b1790a",
+      "nombre": "Talleres Santa Rita",
+      "slug": "talleres-santa-rita-pilar-de-la-horadada-d700cc44",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tallerjoancarles.es/talleres-santa-rita-s-l-taller-de-automoviles-en-pilar-de-la-horadada-alicante/",
+        "https://saboritcb.es/talleres-santa-rita-sl/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-santa-rita-s-l-4282"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "Mocholí: horario no facilitado",
+    "Neugomez: dirección distinta",
+    "FAZ Auto: una sola fuente con horario completo",
+    "TJ British Auto Repair: número de calle distinto"
+  ],
+  "despliegue": "no verificado"
+}
