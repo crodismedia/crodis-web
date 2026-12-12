@@ -23,3 +23,5 @@ try{
 // Regeneración del lote final de 21 altas de Valencia.
 
 // Regenerar las fichas con servicios completados durante la auditoría global.
+
+// Regeneración de cuatro fichas corregidas en auditoría de direcciones coincidentes.
