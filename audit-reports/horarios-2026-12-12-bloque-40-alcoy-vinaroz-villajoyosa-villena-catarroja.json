@@ -1,0 +1,860 @@
+{
+  "fecha": "2026-12-12",
+  "alcance": "40 candidatos seleccionados. Búsquedas públicas en bloque; algunos resultados inaccesibles, incompletos o discrepantes; no se afirma comprobación individual concluyente de todos los candidatos.",
+  "actualizados": [
+    {
+      "nombre": "KV Motor",
+      "slug": "kv-motor-alcoi-alcoy-5e1dfbcd",
+      "ciudad": "Alcoi/Alcoy",
+      "horario": "Lunes a viernes: 07:00–15:00; sábado y domingo cerrado (según directorios; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://autojam.es/directorio/ficha/kv-motor-alcoy-276/ | https://localitybiz.es/24353905/kv-motor-alcoi | https://tallerjoancarles.es/kv-motor-taller-mecanico-en-alcoy-alicante/ | https://autojam.es/directorio/ficha/kv-motor-alcoy-276/ | https://tallerguia.es/kv-motor-alcoi/",
+      "observaciones": "Identidad y ubicación contrastadas en fuentes públicas; contacto publicado, no comprobado mediante llamada. | AutoJam publica semana completa; TallerGuia coincide en lunes, jueves y viernes recuperados. Posible origen común."
+    },
+    {
+      "nombre": "Taller Casauto",
+      "slug": "taller-casauto-alcoi-faf6c822",
+      "ciudad": "Alcoi/Alcoy",
+      "horario": "Lunes a viernes: 08:00–15:00; sábado y domingo cerrado (según directorios; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://autojam.es/directorio/ficha/taller-casauto-alcoy-277/ | https://coparking.ch/es/Spain/taller-reparacion-coches/taller-casauto-2820 | https://autojam.es/directorio/ficha/taller-casauto-alcoy-277/ | https://coparking.ch/es/Spain/taller-reparacion-coches/taller-casauto-2820",
+      "observaciones": "Dirección y teléfono contrastados, sin llamada. | Dos directorios coinciden en semana completa, teléfono y dirección. Posible origen común."
+    },
+    {
+      "nombre": "Shanmao Motorcycles",
+      "slug": "shanmao-motorcycles-catarroja-fa6e3046",
+      "ciudad": "Catarroja",
+      "horario": "Martes a sábado: 10:00–14:00 / 15:00–19:00; lunes cerrado; domingo consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "10:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://shanmaomotorcycles.com/contacto/ | https://destaco.es/empresa/shanmao-motorcycles-catarroja | https://shanmaomotorcycles.com/contacto/ | https://shanmaomotorcycles.com/taller-multimarca/",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Resultados recientes de dos páginas oficiales indican martes a sábado; versión anterior indica también domingo. Domingo no confirmado."
+    },
+    {
+      "nombre": "Motos La Vila",
+      "slug": "motos-la-vila-la-vila-joiosa-villajoyosa-b316db08",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "horario": "Lunes a viernes: 08:00–16:00; sábado y domingo cerrado (según directorios; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.kymco.es/encuentranos/4475 | https://www.peris.es/particulares/seguro-de-motos/talleres-oficiales-kymco/ | https://alicantetop.com/motos-la-vila/ | https://saboritcb.es/motos-la-vila/ | https://www.kymco.es/encuentranos/4475",
+      "observaciones": "AlicanteTop publica semana completa, Saborit coincide en lunes; KYMCO confirma identidad sin horas. Posible origen común."
+    },
+    {
+      "nombre": "Taller de Chapa y Pintura Torres",
+      "slug": "chapa-y-pintura-torres-villena-d1be1a67",
+      "ciudad": "Villena",
+      "horario": "Lunes a viernes: 07:00–15:00; sábado y domingo cerrado (según directorios; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.paginasamarillas.es/f/villena/taller-de-chapa-y-pintura-torres_231276726_000000001.html | https://www.todosbiz.es/taller-de-chapa-y-pintura-torres-965-81-45-20 | https://talleraqui.com/p/taller-de-chapa-y-pintura-torres-3797 | https://coparking.ch/es/Spain/taller-reparacion-coches/taller-de-chapa-y-pintura-torres-5090",
+      "observaciones": "Actividad, dirección y teléfono publicados en al menos dos fuentes consultadas; no se ha realizado llamada directa. | Dos directorios coinciden en semana completa, teléfono y dirección. Posible origen común."
+    },
+    {
+      "nombre": "Talleres Domene García",
+      "slug": "talleres-domene-garcia-villena-6128e45e",
+      "ciudad": "Villena",
+      "horario": "Lunes a viernes: 09:30–13:30 / 15:30–20:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://domenegarcia.lawebdetutaller.com/ | https://www.artemek.com/villena/talleres | https://domenegarcia.lawebdetutaller.com/",
+      "observaciones": "Teléfono y dirección contrastados con web del taller. Sin llamada. | Horario oficial con teléfono y dirección coincidentes."
+    },
+    {
+      "nombre": "Adell Motos",
+      "slug": "adell-motos-vinaros-352682b6",
+      "ciudad": "Vinaròs",
+      "horario": "Lunes a viernes: 08:30–13:30 / 16:30–19:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.adellmotos.com/contacto/ | https://www.partoomaps.co/es/espana/provincia/castello-castellon/taller-de-reparacion-de-motos | https://www.adellmotos.com/contacto/ | https://www.adellmotos.com/",
+      "observaciones": "Dirección y teléfonos de web oficial; horario de taller de lunes a viernes 08:30–13:30 y 16:30–19:00. | Horario específico de taller publicado en contacto oficial; distinto de tienda."
+    },
+    {
+      "nombre": "Glassdrive Vinaroz",
+      "slug": "glassdrive-vinaroz-vinaros-00759682",
+      "ciudad": "Vinaròs",
+      "horario": "Lunes a viernes: 09:00–13:00 / 15:00–19:00; sábado y domingo cerrado (según web oficial; confirmar horarios excepcionales)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://locator.glassdrive.es/valencia/castellon/vinaros/glassdrive-vinaroz | https://www.paginasamarillas.es/f/vinaros/glassdrive_018673939_000000004.html | https://locator.glassdrive.es/valencia/castellon/vinaros/glassdrive-vinaroz | https://www.cylex.es/vinaros/glassdrive-13107618.html",
+      "observaciones": "Número central de la red. Dirección actual de localizador oficial. | Tabla oficial bajo apartado horarios excepcionales: se prioriza sobre Cylex, que indica jornada distinta y apertura sábado. Confirmar cambios estacionales."
+    }
+  ],
+  "pendientes_municipios": [
+    {
+      "nombre": "Carrocerías Alcoy S.L.",
+      "slug": "carrocerias-alcoy-s-l-alcoy-cc434a22",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "965331744",
+      "direccion": "Calle Mestre Espí, 22",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Chapa y Pintura San Isidro",
+      "slug": "chapa-y-pintura-san-isidro-alcoi-134e78f4",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "965525718",
+      "direccion": "Carrer Sant Isidre, 6",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Electromecánica Serpis",
+      "slug": "electromecanica-serpis-alcoy-619e1208",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "965331884",
+      "direccion": "Calle Serpis, 19",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "RPM Motor",
+      "slug": "rpm-motor-alcoi-alcoy-1cc2ca16",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "618732831",
+      "direccion": "Carrer el Camí, 91",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Batoi",
+      "slug": "talleres-batoi-alcoy-770fbc68",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "965332119",
+      "direccion": "Calle Montdúver, 8",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Jordá Alcoy",
+      "slug": "talleres-jorda-alcoy-alcoy-12ea2969",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "965331520",
+      "direccion": "Calle Perú, 14",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Reconquista",
+      "slug": "talleres-reconquista-alcoi-cfa8e98a",
+      "ciudad": "Alcoi/Alcoy",
+      "telefono": "965524860",
+      "direccion": "Calle Reconquesta, 54",
+      "resultado": "Carfy no facilita horario; otros resultados incompletos."
+    },
+    {
+      "nombre": "Calesa Plancha y Pintura",
+      "slug": "calesa-plancha-pintura-catarroja-5e2763e2",
+      "ciudad": "Catarroja",
+      "telefono": "618613915",
+      "direccion": "Carrer 25, 206A",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Riverocar",
+      "slug": "riverocar-catarroja-538e5100",
+      "ciudad": "Catarroja",
+      "telefono": "693030630",
+      "direccion": "Camí Vell de Russafa, 219",
+      "resultado": "Ficha localizada, pero página de horarios inaccesible."
+    },
+    {
+      "nombre": "Taller Automoción Polit",
+      "slug": "taller-automocion-polit-catarroja-56e44f70",
+      "ciudad": "Catarroja",
+      "telefono": "617203435",
+      "direccion": "Avenida Blasco Ibáñez, 32, bajo izquierda",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller JV Motors",
+      "slug": "taller-jv-motors-catarroja-2ba00543",
+      "ciudad": "Catarroja",
+      "telefono": "668503906",
+      "direccion": "Carrer 21, nave 28",
+      "resultado": "Saborit indica lunes y viernes 09:00–19:00; semana completa no recuperada."
+    },
+    {
+      "nombre": "Taller Mecánico Lucas",
+      "slug": "taller-mecanico-lucas-catarroja-2c825804",
+      "ciudad": "Catarroja",
+      "telefono": "961267700",
+      "direccion": "Plaça dels Furs, 14",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Autocapsa",
+      "slug": "talleres-autocapsa-catarroja-bc76b856",
+      "ciudad": "Catarroja",
+      "telefono": "680722975",
+      "direccion": "Carrer 31, 523",
+      "resultado": "Firmania y Tallerjoancarles confirman identidad, no se recuperó horario completo."
+    },
+    {
+      "nombre": "Treceauto Plancha y Pintura",
+      "slug": "treceauto-plancha-pintura-catarroja-0139ec1e",
+      "ciudad": "Catarroja",
+      "telefono": "622431745",
+      "direccion": "Carrer 32, 239",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "AutoCasa Taller Villajoyosa",
+      "slug": "autocasa-taller-villajoyosa-9740f2a8",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "604407610",
+      "direccion": "Carrer dels Menadors, 10",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Neumáticos S. Roca",
+      "slug": "neumaticos-s-roca-la-vila-joiosa-villajoyosa-b194a9c6",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "966889349",
+      "direccion": "Avenida de Finestrat, 24",
+      "resultado": "Páginas Amarillas asocia el teléfono a Benidorm; directorio de Villajoyosa indica otro teléfono. Identidad de sede pendiente."
+    },
+    {
+      "nombre": "RSI Taller de Motos",
+      "slug": "rsi-taller-de-motos-la-vila-joiosa-villajoyosa-b48da706",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "966850284",
+      "direccion": "Avenida Ensenyants de la Vila, 2, local 2",
+      "resultado": "Dos directorios muestran horario de tienda, no se recupera semana completa de taller."
+    },
+    {
+      "nombre": "Taller Báuti Sport",
+      "slug": "taller-bauti-sport-villajoyosa-77eeac5c",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "966850186",
+      "direccion": "Carrer Colón, 175",
+      "resultado": "Artemek indica horario no publicado; otros resultados incompletos."
+    },
+    {
+      "nombre": "Taller Electromecánica Poble Nou",
+      "slug": "taller-electromecanica-poble-nou-villajoyosa-91a31a16",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "633683704",
+      "direccion": "Travessia Maestro Pons, 2",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller La Torreta",
+      "slug": "taller-la-torreta-la-vila-joiosa-villajoyosa-501df1ca",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "622429587",
+      "direccion": "Partida Torres, sector norte, 35",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Relleu",
+      "slug": "taller-relleu-la-vila-joiosa-villajoyosa-b3c354c5",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "telefono": "687642633",
+      "direccion": "Calle Relleu, 8",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Gandiauto El Rubial",
+      "slug": "gandiauto-el-rubial-villena-72f9ef3b",
+      "ciudad": "Villena",
+      "telefono": "965802405",
+      "direccion": "Polígono Industrial El Rubial, calle 8, número 8",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Motos José Camus",
+      "slug": "motos-jose-camus-villena-08f59db2",
+      "ciudad": "Villena",
+      "telefono": "966151640",
+      "direccion": "Avenida de la Constitución, 170",
+      "resultado": "Cylex indica 07:00–17:00; AlicanteTop indica lunes 09:00–13:30. Discrepancia."
+    },
+    {
+      "nombre": "Móvil Amorós Renault Villena",
+      "slug": "movil-amoros-renault-villena-villena-f45a3a98",
+      "ciudad": "Villena",
+      "telefono": "965817081",
+      "direccion": "Polígono Industrial El Rubial, calle 5, 11",
+      "resultado": "Resultados generales del concesionario, no horario de taller confirmado."
+    },
+    {
+      "nombre": "Taller AutoRevert",
+      "slug": "auto-revert-villena-fea23fe3",
+      "ciudad": "Villena",
+      "telefono": "609168345",
+      "direccion": "Partida las Tiesas, 368",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Galeno S.L.",
+      "slug": "taller-galeno-s-l-villena-5223e81a",
+      "ciudad": "Villena",
+      "telefono": "966150468",
+      "direccion": "Calle Celada, 52",
+      "resultado": "Carfy y Tu Comercio Local no publican horario."
+    },
+    {
+      "nombre": "Talleres Cerro",
+      "slug": "talleres-cerro-villena-9c1638fb",
+      "ciudad": "Villena",
+      "telefono": "965805600",
+      "direccion": "Carretera CV-799 (Biar), km 0,8",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Cristalbox Vinaroz",
+      "slug": "cristalbox-vinaroz-vinaros-9a7a6be3",
+      "ciudad": "Vinaròs",
+      "telefono": "666521167",
+      "direccion": "Avinguda de Castelló",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "DYKRA YSMINA S.C.",
+      "slug": "dykra-ysmina-s-c-vinaros-2100156f",
+      "ciudad": "Vinaròs",
+      "telefono": "603620211",
+      "direccion": "CALLE DELS ESPARDENYERS Nº 31, (POL. IND. VINARÒS PARC. 5)",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Garcia Miralles M.",
+      "slug": "garcia-miralles-m-vinaros-a4bdd6a9",
+      "ciudad": "Vinaròs",
+      "telefono": "964455119",
+      "direccion": "Avinguda de Jaume I, 17",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Soluciones y Reparaciones Mecánicas",
+      "slug": "soluciones-y-reparaciones-mecanicas-vinaros-f9fcc998",
+      "ciudad": "Vinaròs",
+      "telefono": null,
+      "direccion": "Avenida Zaragoza, 15",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Auza S.L.",
+      "slug": "taller-auza-s-l-vinaros-b763c754",
+      "ciudad": "Vinaròs",
+      "telefono": "643259576",
+      "direccion": "Carrer de Leopoldo Querol, Partida San Gregorio, nave 3",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Fonollosa",
+      "slug": "taller-fonollosa-vinaros-7675fcde",
+      "ciudad": "Vinaròs",
+      "telefono": "964401212",
+      "direccion": "Avenida Saragossa, 11",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    }
+  ],
+  "recuento": {
+    "alcoy": 7,
+    "vinaroz": 6,
+    "villajoyosa": 7,
+    "villena": 6,
+    "catarroja": 7,
+    "total": 697
+  }
+}
