@@ -1,0 +1,262 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "ba7ab48b-3600-4f23-948e-02da9a49a268",
+      "nombre": "ARG Restauración",
+      "slug": "arg-restauracion-riba-roja-de-turia-ba7ab48b",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://argrestauracion.es/contacto/",
+        "https://valenciarunner.com/lugar/arg-restauracion-coches-motos-en-valencia-riba-roja-de-turia"
+      ],
+      "nota": "Necesario acudir con cita previa. La web oficial publica horario de lunes a viernes; fin de semana sin atención indicada."
+    },
+    {
+      "id": "7b163bf2-ff8d-4f55-a65a-6df5e420138b",
+      "nombre": "Taller Hermanos Navarro",
+      "slug": "taller-hermanos-navarro-pilar-de-la-horadada-7b163bf2",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/en/Spain/car-repair-shop/4292",
+        "https://tallerjoancarles.es/taller-hermanos-navarro-taller-mecanico-en-pilar-de-la-horadada-alicante/",
+        "https://esnavarro.es/taller-pilar-de-la-horadada/"
+      ],
+      "nota": ""
+    },
+    {
+      "id": "e8265296-f1c2-4c0f-ac3f-8d49c3c04fe2",
+      "nombre": "ReformCaravan",
+      "slug": "reformcaravan-mutxamel-e8265296",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/en/Spain/car-repair-shop/reformcaravan-4070",
+        "https://comparayrepara.com/comunidad-valenciana/alicante/mutxamel/reformcaravan/",
+        "https://www.reformcaravan.es/contacto/"
+      ],
+      "nota": "Una fuente menos reciente difiere; dos fuentes recientes coinciden. Confirmación directa no realizada."
+    }
+  ],
+  "pendientes_revision": [
+    "Burnout Garage: horarios incompatibles en Cylex y TalleresMecánicos",
+    "Ballestas JPE: sin semana completa verificada",
+    "Moto-Mas: falta segunda fuente de horario coincidente",
+    "Brian Neumáticos: discrepancias de horario",
+    "Montí Cars: web sin horario legible"
+  ],
+  "despliegue": "no verificado"
+}
