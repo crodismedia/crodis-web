@@ -1,0 +1,107 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 0,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4251,
+    "pendientes": 504
+  },
+  "pendientes": [
+    [
+      "Talleres Parodi Biar",
+      "Teléfono de Villena; ficha de Biar con otro teléfono y sin horario"
+    ],
+    [
+      "Taller CGA Gata",
+      "Identidad confirmada; no horario recuperable; homónimos descartados"
+    ],
+    [
+      "Ángel Cifuentes Martínez",
+      "Sin horario externo confirmado"
+    ],
+    [
+      "Antonio Sánchez Rodenas",
+      "Carfy sin horario"
+    ],
+    [
+      "Chapa y Pintura Agua Amarga",
+      "Carfy sin horario; Cylex inaccesible"
+    ],
+    [
+      "Frances Richard",
+      "Teléfono confirmado, sin horario"
+    ],
+    [
+      "Francisco Cantos Peral",
+      "Sin horario confirmado"
+    ],
+    [
+      "José & Tito",
+      "Sin horario confirmado"
+    ],
+    [
+      "José Esquer Cases",
+      "Sin resultado suficiente"
+    ],
+    [
+      "José Manuel Juárez Cámara",
+      "Carfy y Nexo Mecánico sin horario"
+    ],
+    [
+      "Juan Francisco Martínez Molina",
+      "Autingo muestra únicamente estado de un martes; no extrapolar"
+    ],
+    [
+      "La Talladora Mecánica",
+      "Sin horario recuperable"
+    ],
+    [
+      "Soler Chapa y Pintura",
+      "Nexo Mecánico y Cylex sin horario"
+    ],
+    [
+      "Talleres Aldebarán",
+      "Carfy y Páginas Amarillas sin horario confirmado"
+    ],
+    [
+      "Valcon Carrocería",
+      "Identidad mercantil confirmada; horario no recuperable"
+    ],
+    [
+      "Hermanos Rubio Segura",
+      "Carfy y Páginas Amarillas sin horario"
+    ],
+    [
+      "Spark Premium Cars",
+      "Web oficial confirma actividad y teléfono; no publica horario de atención"
+    ],
+    [
+      "Carrocerías Alcoy",
+      "Sin horario específico confirmado"
+    ],
+    [
+      "Chapa y Pintura San Isidro",
+      "Sin horario específico confirmado"
+    ],
+    [
+      "Electromecánica Serpis",
+      "No se corroboró identidad y horario; homónimos descartados"
+    ]
+  ],
+  "fuentes": [
+    "https://saboritcb.es/talleres-parodi/",
+    "https://www.talleresparodi.es/",
+    "https://alicantetop.com/taller-cga/",
+    "https://es.cybo.com/ES-biz/taller-cga_125r",
+    "https://carfy.es/talleres/alicante/alicante-alacant/chapa-y-pintura-agua-amarga-c-b-1065",
+    "https://carfy.es/talleres/alicante/alicante-alacant/antonio-sanchez-rodenas-1040",
+    "https://nexomecanico.es/alicante/alicante/jose-manuel-juarez-camara/",
+    "https://nexomecanico.es/alicante/alicante/lechler-soler-chapa-y-pintura/",
+    "https://www.autingo.es/taller-mecanico/alicante-alacant/alicante-alacant/juan-francisco-martinez-molina",
+    "https://www.iberinform.es/empresa/7260402/valcon-carroceria",
+    "https://sparkpremiumcars.com/",
+    "https://carfy.es/talleres/alicante/albatera/hermanos-rubio-segura-s-l-1002"
+  ],
+  "nota": "Sin escrituras en fichas ni Vercel. Algunas fuentes bloqueadas o inaccesibles. El incremento global de tres registros no corresponde a esta revisión."
+}
