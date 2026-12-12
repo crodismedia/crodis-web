@@ -27,7 +27,14 @@ const sitemapKeys=new Set([...urls].map(key));
 const incoming=new Map(), links=new Map(), sourceErrors=[];
 function csvParse(s){const rows=[];let row=[],cell='',quoted=false;for(let i=0;i<s.length;i++){const c=s[i];if(c==='"'){if(quoted&&s[i+1]==='"'){cell+='"';i++;}else quoted=!quoted;}else if(!quoted&&(c===','||c==='\n')){row.push(cell.replace(/\r$/,''));cell='';if(c==='\n'){rows.push(row);row=[];}}else cell+=c;}if(cell||row.length){row.push(cell);rows.push(row);}return rows;}
 const gsc=opt.gsc?csvParse((await fs.readFile(opt.gsc,'utf8')).replace(/^\uFEFF/,'' )).slice(1).filter(r=>r[0]?.startsWith('http')):[];
-// Clasificaciones históricas: solo se aplican a la URL exacta del CSV.
+// Las etiquetas del CSV documentan el historial de la URL exacta.
+// La resolución actual se calcula abajo a partir del destino comprobado.
+const historicalLabels = new Set([
+  '404_JUSTIFICADO_HISTORICO',
+  'PENDIENTE_VERIFICACION',
+  'REDIRECCION_VERIFICADA',
+  'PUBLICACION_VERIFICADA',
+]);
 const classifications=new Map();
 try {
   const records=csvParse((await fs.readFile(path.join(root,'scripts/audit-data/gsc-404-clasificacion.csv'),'utf8')).replace(/^\uFEFF/,''));
@@ -36,7 +43,7 @@ try {
   for(const [url,id,nombre,clasificacion,evidencia,fecha_revision] of records){
     if(!url)continue;
     const k=key(url);
-    if(!k||!evidencia?.trim()||!['404_JUSTIFICADO_HISTORICO','PENDIENTE_VERIFICACION'].includes(clasificacion))throw Error('Clasificación inválida: '+url);
+    if(!k||!evidencia?.trim()||!historicalLabels.has(clasificacion))throw Error('Clasificación inválida: '+url);
     if(classifications.has(k))throw Error('Clasificación duplicada: '+url);
     classifications.set(k,{clasificacion,evidencia,fecha_revision});
   }

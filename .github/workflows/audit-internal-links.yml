@@ -16,6 +16,7 @@ on:
       - '.github/workflows/audit-internal-links.yml'
       - 'scripts/audit-internal-links.mjs'
       - 'scripts/audit-data/gsc-404.csv'
+      - 'scripts/audit-data/gsc-404-clasificacion.csv'
   schedule:
     - cron: '45 6 * * 5'
 
