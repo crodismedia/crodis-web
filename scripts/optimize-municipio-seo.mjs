@@ -51,5 +51,173 @@ if(new Set(results.map(r=>r.code)).size!==files.length)throw Error("Duplicate mu
 if(new Set(results.map(r=>r.title)).size!==files.length)throw Error("Duplicate municipal title");
 if(!results.some(r=>r.count))throw Error("No workshops found");
 for(const r of results){if(transform(r.html,r.file).html!==r.html)throw Error(r.file+": not idempotent");}
-if(!process.argv.includes("--dry-run"))for(const r of results)fs.writeFileSync(path.join(dir,r.file),r.html,"utf8");
+
+/*
+Municipal centroid data: spanish-cities-info v2.4.2 (Manuel Cebreiro),
+src/data/cities.json, source blob e6dd1fb57a4d0309fe289295b19dbdfa82459bfe.
+Derived from Opendatasoft georef-spain-municipio / Instituto Geográfico Nacional (IGN),
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+https://public.opendatasoft.com/explore/dataset/georef-spain-municipio/
+Dataset reduced to the 542 municipalities in Alicante, Castellón and Valencia;
+distances are approximate straight-line distances between municipal centroids.
+ISC License
+
+Copyright (c) 2026 Manuel Cebreiro
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+*/
+const coords = {"12001":[40.2348,-0.1858],"12002":[39.8938,-0.3487],"12003":[40.3732,0.0171],"12004":[40.2958,0.2313],"12005":[40.0657,-0.2161],"12006":[39.9208,-0.3448],"12007":[39.8386,-0.2815],"12008":[39.9154,-0.4207],"12009":[39.9513,-0.068],"12010":[39.8723,-0.408],"12011":[39.7513,-0.2264],"12012":[39.8149,-0.5846],"12013":[40.0833,-0.4885],"12014":[40.4448,-0.1097],"12015":[40.0671,-0.341],"12016":[39.8953,-0.2465],"12017":[39.992,-0.385],"12018":[39.8507,-0.3664],"12020":[39.9989,-0.6961],"12021":[39.9213,-0.1961],"12022":[39.9009,-0.7364],"12024":[39.97,-0.6057],"12025":[40.2732,-0.1953],"12026":[40.3865,-0.1677],"12027":[40.4437,0.4026],"12028":[40.0565,0.0422],"12029":[40.2078,0.0576],"12031":[40.0506,-0.0702],"12032":[39.89,-0.0743],"12033":[40.1444,0.0938],"12034":[40.4678,0.3525],"12036":[40.5616,0.2336],"12037":[40.6698,0.0428],"12038":[40.5062,-0.1994],"12039":[39.8544,-0.4486],"12040":[39.9973,-0.043],"12041":[40.1459,-0.3671],"12042":[40.4745,0.02],"12043":[39.9871,-0.5721],"12044":[40.4434,0.2823],"12045":[40.5762,-0.2196],"12046":[40.0512,-0.4557],"12048":[40.1715,-0.5289],"12049":[40.1217,-0.1624],"12050":[40.3237,0.1184],"12051":[40.3082,-0.1235],"12052":[40.5339,0.1344],"12053":[39.7797,-0.1811],"12055":[40.2308,-0.2896],"12056":[39.8491,-0.324],"12057":[39.8869,-0.3049],"12058":[40.0208,-0.366],"12059":[40.0125,-0.3153],"12060":[40.1264,-0.2224],"12061":[40.6572,-0.2123],"12063":[40.0571,-0.6091],"12064":[40.0207,-0.4256],"12065":[39.9297,-0.4994],"12067":[39.836,-0.4656],"12068":[40.7087,-0.0148],"12069":[39.9918,-0.5085],"12070":[40.5023,0.2386],"12071":[39.8897,-0.5845],"12072":[40.1496,-0.281],"12073":[40.0956,-0.3773],"12074":[39.7672,-0.2024],"12075":[40.6115,-0.2777],"12076":[39.9437,-0.4564],"12077":[39.7988,-0.1529],"12078":[40.0293,-0.5504],"12079":[40.0694,-0.5351],"12080":[40.5979,-0.0755],"12081":[39.8814,-0.5005],"12082":[39.8528,-0.1593],"12083":[40.6415,-0.3393],"12084":[39.9797,-0.2278],"12085":[40.092,0.1231],"12087":[40.7099,-0.1902],"12088":[39.9701,-0.4817],"12089":[40.3569,0.3551],"12090":[40.0143,-0.6496],"12091":[40.5393,-0.2681],"12092":[40.1027,-0.5808],"12093":[40.6858,0.1653],"12094":[40.1035,-0.0012],"12095":[40.027,-0.2778],"12096":[40.6223,0.2246],"12097":[39.8525,-0.7345],"12098":[40.4174,0.1474],"12099":[40.5374,0.3596],"12100":[40.4659,0.1739],"12101":[40.5945,0.3393],"12102":[40.3747,0.2733],"12103":[40.3099,0.0376],"12104":[39.7878,-0.463],"12105":[40.2634,-0.0271],"12106":[39.8195,-0.3763],"12107":[39.8017,-0.4013],"12108":[39.9538,-0.3534],"12109":[39.9452,-0.3006],"12110":[39.8887,-0.6749],"12111":[40.433,0.0705],"12112":[40.6443,-0.2624],"12113":[40.0516,-0.3759],"12114":[39.9289,-0.6863],"12115":[39.9608,-0.7744],"12116":[39.9949,-0.4492],"12117":[40.2098,0.2015],"12118":[40.0491,-0.4041],"12119":[40.3204,-0.0803],"12120":[40.2682,0.0727],"12121":[40.5491,0.3182],"12122":[40.1783,-0.1338],"12123":[40.037,-0.3338],"12124":[40.1821,-0.0293],"12125":[39.8979,-0.4582],"12126":[39.8136,-0.235],"12127":[40.608,0.0886],"12128":[40.1218,-0.071],"12129":[40.4315,-0.2636],"12130":[40.2057,-0.423],"12131":[39.9589,-0.4069],"12132":[40.2394,0.0903],"12133":[40.0578,-0.6385],"12134":[40.3541,-0.0632],"12135":[39.9331,-0.1288],"12136":[39.8638,-0.1924],"12137":[40.6794,-0.2094],"12138":[40.5103,0.4352],"12139":[40.3064,-0.2976],"12140":[39.9322,-0.6301],"12141":[40.7417,-0.1648],"12142":[40.1316,-0.4472],"12901":[39.8895,-0.1298],"12902":[40.0688,-0.127],"46001":[40.0696,-1.2291],"46002":[38.9237,-0.2417],"46003":[38.8321,-0.4868],"46004":[38.8348,-0.5581],"46005":[39.4515,-0.4708],"46006":[38.8483,-0.5246],"46007":[39.3927,-0.4175],"46008":[39.2202,-0.3739],"46009":[39.55,-0.3509],"46010":[39.6769,-0.3575],"46011":[39.1183,-0.5372],"46012":[39.3776,-0.7554],"46013":[39.5004,-0.3371],"46014":[39.543,-0.3178],"46015":[39.3811,-0.4472],"46016":[39.0658,-0.5579],"46017":[39.137,-0.4508],"46018":[39.8038,-0.6787],"46019":[39.1928,-0.524],"46020":[38.9715,-0.6047],"46021":[39.4599,-0.4884],"46022":[39.403,-0.3616],"46023":[38.93,-0.2464],"46024":[39.7712,-0.3468],"46025":[39.539,-0.381],"46026":[39.2826,-0.5231],"46027":[38.9064,-0.5024],"46028":[39.7858,-0.3639],"46029":[39.2138,-0.4292],"46030":[39.7447,-0.3932],"46031":[39.2599,-0.4639],"46032":[39.5142,-0.3504],"46033":[38.9258,-0.2868],"46034":[38.9453,-0.1798],"46035":[39.297,-0.4115],"46036":[39.9075,-1.0274],"46037":[38.9341,-0.1534],"46038":[39.8125,-0.8022],"46039":[39.0149,-0.6555],"46040":[39.0969,-0.6012],"46041":[39.9288,-1.1481],"46042":[38.8841,-0.6068],"46043":[38.8786,-0.3425],"46044":[39.0189,-1.0743],"46045":[39.013,-0.422],"46046":[39.0113,-0.3134],"46047":[38.8642,-0.4636],"46048":[38.9531,-0.1525],"46049":[38.9459,-0.4979],"46050":[39.7228,-1.1246],"46051":[39.5941,-0.6166],"46052":[39.7342,-0.2368],"46053":[39.0705,-0.5488],"46054":[39.4222,-0.3979],"46055":[38.9344,-0.1915],"46056":[38.8513,-0.423],"46057":[38.9193,-0.3311],"46058":[39.7243,-0.2757],"46059":[39.0625,-0.302],"46060":[39.2848,-0.4448],"46061":[38.9268,-0.1901],"46062":[38.9547,-0.4458],"46063":[39.1961,-0.5505],"46064":[39.1383,-0.4941],"46065":[39.3829,-0.4143],"46066":[38.9617,-0.1955],"46067":[39.6157,-0.5723],"46068":[38.8264,-0.5321],"46069":[38.9084,-0.4814],"46070":[39.5998,-0.4631],"46071":[39.1132,-0.8485],"46072":[38.7421,-0.6089],"46073":[39.0502,-0.746],"46074":[39.5193,-0.3673],"46075":[38.867,-0.504],"46076":[39.6165,-0.771],"46077":[39.4291,-0.8485],"46078":[39.5081,-0.4112],"46079":[39.7408,-0.9503],"46080":[39.6366,-1.3782],"46081":[38.9499,-0.5859],"46082":[39.6807,-0.2164],"46083":[39.0984,-0.4276],"46084":[39.06,-0.5721],"46085":[39.2347,-0.5362],"46086":[38.8434,-0.4732],"46087":[40.0332,-1.2498],"46088":[40.0144,-1.2611],"46089":[39.7035,-0.7435],"46090":[38.8797,-0.3863],"46091":[38.9066,-0.2641],"46092":[40.1285,-1.3358],"46093":[39.2554,-0.6085],"46094":[39.3964,-0.3947],"46095":[39.5455,-1.2914],"46096":[38.9857,-0.5959],"46097":[39.2549,-1.0806],"46098":[39.159,-0.3525],"46099":[39.2493,-0.9387],"46100":[39.0585,-0.6009],"46101":[39.7447,-0.2888],"46102":[39.4723,-0.4956],"46103":[39.7286,-0.2385],"46104":[38.9693,-0.3852],"46105":[39.1629,-0.2594],"46106":[39.7426,-1.0172],"46107":[39.0393,-0.6996],"46108":[39.5844,-0.9634],"46109":[39.5084,-0.6777],"46110":[39.4592,-0.4302],"46111":[39.4877,-0.7423],"46112":[39.6518,-0.859],"46113":[38.972,-0.1505],"46114":[39.7009,-0.9249],"46115":[39.2871,-0.7743],"46116":[39.5624,-0.5259],"46117":[39.5538,-0.3392],"46118":[38.9639,-0.8104],"46119":[39.0426,-0.4649],"46120":[39.7145,-0.3688],"46121":[39.0172,-0.6169],"46122":[39.7279,-0.2582],"46123":[39.1184,-0.2995],"46124":[38.7799,-0.7852],"46125":[39.1773,-0.3166],"46126":[39.5452,-0.3606],"46127":[38.9146,-0.1631],"46128":[38.8257,-0.8924],"46129":[39.5782,-1.3681],"46130":[39.0932,-0.5602],"46131":[38.9843,-0.2154],"46132":[38.9859,-0.4651],"46133":[39.5818,-0.8425],"46134":[39.6701,-0.3366],"46135":[39.5356,-0.4266],"46136":[39.4261,-0.6663],"46137":[38.9911,-0.5585],"46138":[38.9272,-0.494],"46139":[39.182,-0.5309],"46140":[38.9632,-0.1462],"46141":[39.7725,-0.863],"46142":[39.1962,-1.0988],"46143":[39.0368,-0.2288],"46144":[39.1489,-1.1098],"46145":[39.0027,-0.5118],"46146":[39.0132,-0.2258],"46147":[39.6905,-0.6589],"46148":[39.6319,-0.9492],"46149":[39.6985,-0.8651],"46150":[38.9458,-0.3417],"46151":[39.0101,-0.4699],"46152":[39.4206,-0.382],"46153":[38.9026,-0.2899],"46154":[38.9998,-0.5926],"46155":[39.138,-0.3236],"46156":[39.2952,-0.5924],"46157":[39.028,-0.5372],"46158":[39.3479,-0.796],"46159":[39.4981,-0.4957],"46160":[39.0544,-0.4921],"46161":[39.7239,-0.5496],"46162":[39.1539,-0.5179],"46163":[39.5546,-0.3156],"46164":[39.5743,-0.3319],"46165":[39.3972,-0.3725],"46166":[39.525,-0.335],"46167":[39.2111,-0.7931],"46168":[38.9548,-0.1356],"46169":[39.476,-0.4215],"46170":[38.8645,-0.7977],"46171":[39.5629,-0.3965],"46172":[39.3633,-0.5842],"46173":[38.8856,-0.4908],"46174":[38.9413,-0.6413],"46175":[38.8926,-0.3355],"46176":[39.3327,-0.6523],"46177":[39.5744,-0.3593],"46178":[39.637,-0.4138],"46179":[39.0925,-0.7162],"46180":[38.9784,-0.5506],"46181":[38.8967,-0.1042],"46182":[39.6882,-0.5275],"46183":[38.9146,-0.545],"46184":[38.8127,-0.6552],"46185":[38.8689,-0.4478],"46186":[39.4259,-0.4123],"46187":[38.9456,-0.2377],"46188":[38.9426,-0.1517],"46189":[38.8533,-0.4908],"46190":[39.524,-0.4676],"46191":[39.5963,-0.7274],"46192":[39.6839,-0.3114],"46193":[39.4339,-0.4362],"46194":[39.3475,-0.4861],"46195":[38.9444,-0.1279],"46196":[38.9842,-0.3269],"46197":[39.1907,-0.3723],"46198":[38.9147,-0.1903],"46199":[39.5726,-0.31],"46200":[38.9052,-0.4237],"46201":[40.0558,-1.1322],"46202":[39.6019,-0.5424],"46203":[39.0816,-0.4724],"46204":[39.599,-0.3205],"46205":[39.618,-0.3058],"46206":[39.1044,-0.7784],"46207":[39.5952,-0.348],"46208":[38.934,-0.1693],"46209":[39.0499,-0.4387],"46210":[38.8647,-0.4088],"46211":[38.9479,-0.2031],"46212":[39.3135,-0.6225],"46213":[39.4368,-1.1361],"46214":[39.5203,-0.5604],"46215":[39.1897,-0.3374],"46216":[39.5361,-0.4133],"46217":[39.0116,-0.5636],"46218":[38.9394,-0.2686],"46219":[38.8814,-0.3616],"46220":[39.6901,-0.2782],"46221":[38.8491,-0.3823],"46222":[39.0719,-0.489],"46223":[39.4239,-0.3762],"46224":[39.6783,-0.3819],"46225":[39.0334,-0.5922],"46226":[38.9185,-0.4715],"46227":[39.0647,-0.5063],"46228":[39.6846,-0.4554],"46229":[39.4844,-0.9246],"46230":[39.3566,-0.4026],"46231":[39.0419,-0.3399],"46232":[39.7458,-1.2102],"46233":[39.2813,-0.3771],"46234":[39.6101,-0.9137],"46235":[39.2401,-0.3083],"46236":[39.0863,-0.633],"46237":[39.5073,-0.3644],"46238":[39.0803,-0.2547],"46239":[39.1117,-0.9824],"46240":[38.8981,-0.3133],"46241":[39.8707,-1.1119],"46242":[40.1017,-1.2598],"46243":[38.9873,-0.5737],"46244":[39.4176,-0.5223],"46245":[39.7317,-0.3833],"46246":[39.1879,-0.6614],"46247":[39.8043,-1.1134],"46248":[39.3736,-0.6868],"46249":[39.617,-1.2227],"46250":[39.4206,-0.3584],"46251":[38.8998,-0.6887],"46252":[40.0545,-1.3549],"46253":[38.9882,-0.557],"46254":[39.4554,-1.3915],"46255":[38.8811,-0.227],"46256":[39.5602,-0.6553],"46257":[39.0734,-0.5203],"46258":[39.7075,-0.8171],"46259":[39.5319,-1.4515],"46260":[39.5343,-0.369],"46261":[39.3611,-0.8917],"46262":[39.9022,-0.9446],"46263":[39.1001,-1.1177],"46902":[39.7617,-0.5302],"46903":[39.5622,-0.496],"46904":[39.1851,-0.3875],"03002":[38.4423,-0.6417],"03003":[38.7869,-0.5119],"03004":[38.5101,-0.3633],"03014":[38.3822,-0.5376],"03005":[38.2159,-0.8919],"03006":[38.7559,-0.031],"03009":[38.6823,-0.5166],"03008":[38.6649,-0.3275],"03007":[38.7951,-0.4006],"03010":[38.7809,-0.5637],"03012":[38.0641,-0.7867],"03013":[38.3436,-1.0041],"03015":[38.0721,-0.7915],"03016":[38.7642,-0.3578],"03018":[38.6253,-0.0472],"03019":[38.3297,-0.7855],"03020":[38.7441,-0.3332],"03021":[38.7055,-0.6779],"03022":[38.6957,-0.3379],"03023":[38.7222,-0.7606],"03024":[38.0737,-0.8319],"03025":[38.1518,-0.9831],"03026":[38.8176,-0.0116],"03027":[38.696,-0.2143],"03028":[38.8256,-0.3631],"03030":[38.7923,-0.027],"03031":[38.5549,-0.1289],"03032":[38.655,-0.4117],"03033":[38.6603,-0.2413],"03029":[38.7469,-0.1158],"03034":[38.0749,-0.7409],"03035":[38.7057,-0.3957],"03036":[38.7564,-0.38],"03037":[38.6456,-0.2026],"03038":[38.7753,-0.3916],"03039":[38.7538,-0.2988],"03040":[38.8292,-0.0358],"03041":[38.6923,0.0379],"03043":[38.6445,-0.7479],"03044":[38.0602,-0.8954],"03045":[38.6849,-0.1213],"03046":[38.5009,-0.4185],"03048":[38.6534,-0.1043],"03049":[38.1341,-0.8711],"03047":[38.6526,0.0442],"03053":[38.568,-0.6706],"03054":[38.735,-0.1871],"03055":[38.1523,-0.7976],"03052":[38.6856,-0.8217],"03056":[38.7375,-0.4469],"03057":[38.6792,-0.2766],"03058":[38.1438,-0.8999],"03059":[38.2346,-0.8143],"03061":[38.1098,-0.7629],"03062":[38.1057,-0.7351],"03064":[38.1389,-0.7549],"03063":[38.8243,0.0797],"03066":[38.4749,-0.8208],"03065":[38.2472,-0.6648],"03067":[38.7316,-0.2744],"03068":[38.7306,-0.2406],"03069":[38.5742,-0.2034],"03070":[38.0942,-0.7364],"03072":[38.8159,-0.4108],"03071":[38.7681,0.0698],"03073":[38.7222,-0.3738],"03074":[38.1547,-0.8946],"03076":[38.0803,-0.6684],"03078":[38.269,-0.9322],"03079":[38.6249,-0.563],"03080":[38.0479,-0.8517],"03085":[38.7295,0.0081],"03903":[38.0247,-0.7551],"03086":[38.7404,-0.3784],"03088":[38.385,-0.695],"03089":[38.4286,-0.9125],"03091":[38.7659,-0.077],"03092":[38.7887,-0.4461],"03090":[38.4344,-0.4749],"03093":[38.3943,-0.7861],"03095":[38.827,0.0151],"03096":[38.6334,-0.661],"03097":[38.7851,-0.0662],"03099":[38.0672,-0.9094],"03098":[38.5535,-0.2798],"03100":[38.7392,-0.0739],"03101":[38.7935,0.0315],"03102":[38.8437,-0.1],"03103":[38.6582,-0.3735],"03104":[38.4922,-0.7317],"03902":[37.8999,-0.8296],"03106":[38.7923,-0.3316],"03107":[38.6208,-0.1524],"03060":[38.7166,-0.3145],"03109":[38.1062,-0.85],"03111":[38.1223,-0.9215],"03112":[38.5713,-0.3395],"03113":[38.074,-0.7184],"03115":[38.8181,-0.0668],"03116":[38.5078,-0.9105],"03118":[38.1251,-0.6927],"03904":[38.1748,-0.8422],"03120":[37.9749,-0.8031],"03117":[38.8157,-0.0289],"03119":[38.4046,-0.4285],"03122":[38.4271,-0.5344],"03121":[38.2035,-0.5773],"03123":[38.5485,-0.8133],"03124":[38.6179,-0.2788],"03125":[38.7344,0.0443],"03128":[38.7119,0.1144],"03129":[38.5215,-0.5943],"03130":[38.7627,-0.2474],"03131":[38.8038,-0.0728],"03133":[38.0004,-0.7047],"03127":[38.7072,-0.0966],"03140":[38.634,-0.9139],"03081":[38.7125,-0.0311],"03083":[38.5511,-0.4896],"03082":[38.7674,0.163],"03051":[38.7037,-0.802],"03050":[38.4621,-0.3729],"03075":[38.67,-0.1685],"03077":[38.3078,-0.8951],"03105":[38.4123,-1.0291],"03042":[38.7246,0.1486],"03110":[38.8308,-0.0509],"03138":[38.8506,-0.0048],"03901":[38.8547,0.0178],"03011":[38.5783,-0.0887],"03017":[38.7702,-0.4188],"03001":[38.859,-0.1687],"03084":[38.8497,-0.3087],"03094":[38.6011,-0.1202],"03114":[38.3552,-0.9079],"03132":[38.6048,-0.4115],"03134":[38.7883,-0.2537],"03135":[38.8005,-0.1704],"03136":[38.8296,-0.2321],"03137":[38.7751,-0.1309],"03139":[38.5212,-0.2515]};
+function buildInternalLinks(results) {
+  const root=process.cwd();
+  const origin="https://www.tallermap.es";
+  const provinces={
+    "03":{name:"Alicante",url:"/provincias/alicante.html"},
+    "12":{name:"Castellón",url:"/provincias/castellon.html"},
+    "46":{name:"Valencia",url:"/provincias/valencia.html"}
+  };
+  const enc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  const dec=s=>String(s).replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){let n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
+  const attr=(s,k)=>{let a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?dec(a[2]??a[3]??a[4]):""};
+  const slug=s=>dec(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+  const textOnly=s=>dec(s.replace(/<[^>]*>/g,"")).trim();
+  const local=(href,base)=>{try{const u=new URL(href,origin+base);return u.hostname==="www.tallermap.es"||u.hostname==="tallermap.es"?u.pathname:""}catch{return ""}};
+  const anchors=(html,base)=>new Set([...html.matchAll(/<a\b[^>]*>/gi)].map(m=>local(attr(m[0],"href"),base)).filter(Boolean));
+  const read=p=>fs.readFileSync(path.join(root,p.replace(/^\//,"")),"utf8");
+  const physical=p=>path.join(root,p.replace(/^\//,""));
+  const fileExists=p=>fs.existsSync(physical(p))&&fs.statSync(physical(p)).isFile();
+  const routeOf=r=>"/municipios/"+r.file;
+  const byRoute=new Map(results.map(r=>[routeOf(r),r]));
+  if(byRoute.size!==542 || results.some(r=>!coords[r.code]||!coords[r.code].every(Number.isFinite)))throw Error("Missing municipality coordinate or route");
+  const active=results.filter(r=>r.count>0);
+  const alphabetic=(a,b)=>a.name.localeCompare(b.name,"es")||a.code.localeCompare(b.code);
+  const rad=x=>x*Math.PI/180;
+  const km=(a,b)=>{const [lat1,lon1]=coords[a.code].map(rad),[lat2,lon2]=coords[b.code].map(rad);const h=Math.sin((lat2-lat1)/2)**2+Math.cos(lat1)*Math.cos(lat2)*Math.sin((lon2-lon1)/2)**2;return 6371*2*Math.asin(Math.sqrt(Math.min(1,Math.max(0,h))))};
+  const servicePaths=[...read("/servicios/sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>local(m[1],"/servicios/")).filter(p=>/^\/servicios\/[a-z0-9-]+\.html$/.test(p));
+  if(!servicePaths.length||new Set(servicePaths).size!==servicePaths.length||servicePaths.some(p=>!fileExists(p)))throw Error("Invalid service sitemap");
+  const services=new Map(servicePaths.map(p=>[p.split("/").pop().slice(0,-5),{url:p,label:"",towns:[]}]));
+  const validRoutes=new Set([...byRoute.keys(),...servicePaths,...Object.values(provinces).map(p=>p.url),"/municipios/","/servicios/"]);
+  for(const p of [...Object.values(provinces).map(p=>p.url),"/municipios/index.html","/servicios/index.html"])if(!fileExists(p))throw Error("Missing linked page "+p);
+  const linked=new Map(), serviceLinks=new Map(), cardOwners=new Map();
+  for(const r of results){
+    const cards=[...r.html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article\s*>/gi)].map(m=>m[0]).filter(c=>attr(c.match(/^<article\b[^>]*>/i)[0],"class").split(/\s+/).includes("taller-card"));
+    if(cards.length!==r.count)throw Error(r.file+": card count changed");
+    const counts=new Map();
+    for(const card of cards){
+      const tags=[...card.matchAll(/<a\b[^>]*>/gi)].map(m=>m[0]);
+      const workshop=tags.map(a=>local(attr(a,"href"),routeOf(r))).find(u=>/^\/talleres\/[a-z0-9-]+\/?$/.test(u));
+      if(workshop){const key=workshop.replace(/\/$/,"");if(!cardOwners.has(key))cardOwners.set(key,new Set());cardOwners.get(key).add(r);}
+      const specialty=[...card.matchAll(/<div\b[^>]*>[\s\S]*?<\/div\s*>/gi)].map(m=>m[0]);
+      // Match the dedicated specialty container, not descriptions or global filter options.
+      const tagsBlock=card.match(/<div\b[^>]*\bclass=["'][^"']*\bespecialidades\b[^"']*["'][^>]*>([\s\S]*?)<\/div\s*>/i)?.[1]||"";
+      const available=new Set([...tagsBlock.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(m=>slug(textOnly(m[1]))).filter(s=>services.has(s)));
+      for(const s of available)counts.set(s,(counts.get(s)||0)+1);
+    }
+    const select=r.html.match(/<select\b[^>]*\bid=["']servicio["'][^>]*>([\s\S]*?)<\/select>/i)?.[1]||"";
+    for(const m of select.matchAll(/<option\b[^>]*>([\s\S]*?)<\/option>/gi)){let key=attr(m[0].match(/^<option\b[^>]*>/i)[0],"value");if(services.has(key)&&!services.get(key).label)services.get(key).label=textOnly(m[1]);}
+    serviceLinks.set(r,counts);
+    for(const [key,n] of counts)services.get(key).towns.push({r,n});
+  }
+  for(const [key,s] of services)if(!s.label)s.label=key.replace(/-/g," ");
+  let municipalCross=0,municipalService=0,provinceAdded=0,serviceBack=0,workshopAlready=0,workshopAdded=0,workshopSkipped=0,workshopAmbiguous=0,navLinks=0;
+  const generated=new Map();
+  const block=(html,id,body,file)=>{
+    const start="<!-- "+id+":start -->",end="<!-- "+id+":end -->";
+    const regex=new RegExp(start+"[\\s\\S]*?"+end+"\\r?\\n?","g");
+    const clean=html.replace(regex,"");
+    if((clean.match(/<\/main\s*>/gi)||[]).length!==1)throw Error(file+": invalid main");
+    const replacement=body?start+"\n"+body+"\n"+end+"\n":"";
+    const out=clean.replace(/<\/main\s*>/i,m=>replacement+m);
+    if(body&&(!out.includes(start)||!out.includes(end)))throw Error(file+": block missing");
+    return out;
+  };
+  const checkBlock=(body,base)=>{for(const p of anchors(body,base))if(!validRoutes.has(p))throw Error("Generated link target not validated: "+base+" -> "+p)};
+  const put=(url,html)=>{if(generated.has(url))throw Error("Duplicate generated file "+url);generated.set(url,html);};
+  const li=(r,extra)=>'<li><a href="'+routeOf(r)+'"><strong>'+enc(r.name)+'</strong><span>'+enc(extra)+'</span></a></li>';
+  const list=items=>'<ul class="lista-municipios">'+items.join("")+'</ul>';
+  const countLabel=n=>n===1?"1 taller":n+" talleres";
+  for(const r of results){
+    const url=routeOf(r),prov=provinces[r.code.slice(0,2)];
+    const nearest=active.filter(x=>x!==r).map(x=>({r:x,d:km(r,x)})).sort((a,b)=>a.d-b.d||alphabetic(a.r,b.r)).slice(0,6);
+    if(nearest.length!==6||nearest.some(x=>x.r===r||!x.r.count))throw Error(r.file+": invalid nearby municipalities");
+    linked.set(r,nearest.map(x=>x.r));municipalCross+=nearest.length;
+    const top=[...serviceLinks.get(r)].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8);
+    municipalService+=top.length;
+    const nearby=list(nearest.map(({r:x,d})=>li(x,countLabel(x.count)+" · "+(Math.round(d)<1?"<1":Math.round(d))+" km")));
+    const serviceBody=top.length?'<h3>Servicios publicados en '+enc(r.name)+'</h3><p>Consulta las guías regionales de los servicios que figuran en las fichas de este municipio. Para buscar solo en '+enc(r.name)+', utiliza el filtro de la parte superior.</p>'+list(top.map(([key,n])=>'<li><a href="'+services.get(key).url+'"><strong>'+enc(services.get(key).label)+'</strong><span>'+enc(countLabel(n))+'</span></a></li>')):"";
+    let body='<section class="seccion" id="municipio-enlaces-locales" aria-labelledby="municipio-enlaces-titulo"><div class="contenedor"><div class="titulo-seccion alineado-izquierda"><h2 id="municipio-enlaces-titulo">Otros municipios próximos con talleres</h2><p>'+(!r.count?'Todavía no hay talleres publicados en '+enc(r.name)+'. Puedes consultar estas alternativas de la Comunidad Valenciana.':'Amplía tu búsqueda desde '+enc(r.name)+' a otros municipios de la Comunidad Valenciana.')+'</p></div>'+nearby+'<p><small>Distancias aproximadas en línea recta entre centroides municipales (IGN / Opendatasoft); no son distancias por carretera.</small></p>'+serviceBody+'<p><a href="'+prov.url+'">Todos los municipios de '+enc(prov.name)+'</a> · <a href="/municipios/">Directorio de municipios</a> · <a href="/servicios/">Todos los servicios</a></p></div></section>';
+    navLinks+=3;
+    checkBlock(body,url);
+    const out=block(r.html,"tallermap-municipio-enlaces",body,url);
+    if(block(out,"tallermap-municipio-enlaces",body,url)!==out)throw Error(url+": non-idempotent links");
+    put(url,out);
+  }
+  // Existing provincial lists contain active towns. Supplement without duplicating
+  // existing links; empty towns are explicitly separated from workshop results.
+  for(const [prefix,prov] of Object.entries(provinces)){
+    const all=results.filter(r=>r.code.startsWith(prefix)).sort(alphabetic);
+    const html=read(prov.url);
+    const clean=block(html,"tallermap-provincia-enlaces","",prov.url);
+    const existing=anchors(clean,prov.url);
+    const missing=all.filter(r=>!existing.has(routeOf(r)));
+    const filled=missing.filter(r=>r.count),empty=missing.filter(r=>!r.count);
+    let body="";
+    if(missing.length){body='<section class="seccion" id="provincia-otros-municipios"><div class="contenedor"><div class="titulo-seccion"><h2>Otros municipios de '+enc(prov.name)+'</h2></div>'+ (filled.length?'<h3>Municipios con talleres publicados</h3>'+list(filled.map(r=>li(r,countLabel(r.count)))):"")+(empty.length?'<details><summary>'+empty.length+' municipios aún sin talleres publicados</summary><p>Estas poblaciones forman parte del directorio. Sus páginas incluyen alternativas próximas y el acceso al registro de nuevos negocios.</p>'+list(empty.map(r=>li(r,"Sin talleres")))+'</details>':"")+'</div></section>';}
+    checkBlock(body,prov.url);provinceAdded+=missing.length;
+    const out=block(clean,"tallermap-provincia-enlaces",body,prov.url);
+    if(all.some(r=>!anchors(out,prov.url).has(routeOf(r))))throw Error(prov.url+": missing town link");
+    put(prov.url,out);
+  }
+  // Service pages link back to each municipality where the service is actually
+  // listed in workshop cards. First eight per province visible; rest expandable.
+  for(const [key,s] of services){
+    const html=read(s.url);
+    const clean=block(html,"tallermap-servicio-enlaces","",s.url);
+    const existing=anchors(clean,s.url);
+    let groups="";
+    for(const [prefix,p] of Object.entries(provinces)){
+      const towns=s.towns.filter(x=>x.r.code.startsWith(prefix)&&!existing.has(routeOf(x.r))).sort((a,b)=>b.n-a.n||alphabetic(a.r,b.r));
+      if(!towns.length)continue;
+      serviceBack+=towns.length;
+      const first=towns.slice(0,8),rest=towns.slice(8);
+      groups+='<h3>'+enc(p.name)+'</h3>'+list(first.map(x=>li(x.r,countLabel(x.n))))+(rest.length?'<details><summary>Ver otros '+rest.length+' municipios de '+enc(p.name)+'</summary>'+list(rest.sort((a,b)=>alphabetic(a.r,b.r)).map(x=>li(x.r,countLabel(x.n))))+'</details>':"");
+    }
+    const body=groups?'<section class="seccion" id="servicio-municipios"><div class="contenedor"><div class="titulo-seccion alineado-izquierda"><h2>Municipios con talleres que ofrecen este servicio</h2><p>Selecciona una población para consultar sus fichas. El número indica talleres que publican '+enc(s.label.toLowerCase())+'; usa el filtro de servicios del municipio para encontrarlos.</p></div>'+groups+'</div></section>':"";
+    checkBlock(body,s.url);put(s.url,block(clean,"tallermap-servicio-enlaces",body,s.url));
+  }
+  // Add a contextual return link only for real static workshop files lacking one.
+  // Never guess a municipality for ambiguous workshop links or touch redirects.
+  const redirects=new Set((JSON.parse(read("/vercel.json")).redirects||[]).map(x=>x.source.replace(/\/$/,"")));
+  for(const [route,owners] of cardOwners){
+    if(owners.size!==1){workshopAmbiguous++;continue;}
+    const r=[...owners][0],target=routeOf(r);
+    const file=[route+"/index.html",route+".html"].find(p=>fileExists(p));
+    if(!file||redirects.has(route)){workshopSkipped++;continue;}
+    let html=read(file);
+    const clean=block(html,"tallermap-ficha-municipio","",file);
+    if(anchors(clean,route).has(target)){workshopAlready++;continue;}
+    const canonical=[...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).find(s=>attr(s,"rel").toLowerCase().split(/\s+/).includes("canonical"));
+    if(!canonical||local(attr(canonical,"href"),route).replace(/\/$/,"")!==route){workshopSkipped++;continue;}
+    const body='<section class="ficha-relacionados" aria-label="Directorio municipal"><h2>Más talleres en '+enc(r.name)+'</h2><p><a href="'+target+'">Consultar todos los talleres de '+enc(r.name)+' en TallerMap</a></p></section>';
+    checkBlock(body,route);put(file,block(clean,"tallermap-ficha-municipio",body,file));workshopAdded++;
+  }
+  // Credit the geographic data once in the municipal directory.
+  const directory="/municipios/index.html",dirHtml=read(directory);
+  const attribution='<section aria-label="Información geográfica"><div class="contenedor"><p><small>Enlaces a municipios próximos calculados con centroides municipales de <a href="https://github.com/ManuelCebreiro/spanish-cities-info">spanish-cities-info</a>, derivados de <a href="https://public.opendatasoft.com/explore/dataset/georef-spain-municipio/">Opendatasoft / IGN</a> (licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Datos reducidos a los municipios de la Comunidad Valenciana. Distancias en línea recta, no por carretera.</small></p></div></section>';
+  put(directory,block(dirHtml,"tallermap-geografia-fuente",attribution,directory));
+  if(municipalCross!==542*6||linked.size!==542)throw Error("Incomplete local linking");
+  if(!process.argv.includes("--dry-run"))for(const [file,html] of generated)fs.writeFileSync(physical(file),html,"utf8");
+  console.log("Internal links validated: "+results.length+" municipal pages; "+municipalCross+" nearby links; "+municipalService+" municipal-to-service links; "+serviceBack+" service-to-municipal links; "+provinceAdded+" new provincial directory links; "+navLinks+" municipal navigation links; "+workshopAlready+" workshop backlinks already present; "+workshopAdded+" workshop backlinks added; "+workshopSkipped+" workshop routes skipped; "+workshopAmbiguous+" ambiguous workshop routes; "+generated.size+" static files prepared.");
+}
+
+buildInternalLinks(results);
 console.log("Municipal SEO validated: "+results.length+" pages, "+results.reduce((a,r)=>a+r.count,0)+" workshop cards, "+results.filter(r=>!r.count).length+" empty municipalities.");
