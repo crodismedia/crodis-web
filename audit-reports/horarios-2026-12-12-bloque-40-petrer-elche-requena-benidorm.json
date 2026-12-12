@@ -1,0 +1,893 @@
+{
+  "fecha": "2026-12-12",
+  "alcance": "40 candidatos seleccionados: 11 Petrer, 13 Elche, 10 Requena y 6 Benidorm. Búsquedas públicas en bloque, varios resultados inaccesibles o incompletos; no se afirma comprobación concluyente de todas las fichas.",
+  "actualizados": [
+    {
+      "nombre": "Auto Banis",
+      "slug": "auto-banis-benidorm-76a56cdf",
+      "ciudad": "Benidorm",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:00–18:30; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://saboritcb.es/auto-banis/ | https://www.buscaentuciudad.com/benidorm/talleres/ | https://autojam.es/directorio/ficha/auto-banis-benidorm-101/ | https://tallerguia.es/auto-banis-benidorm/",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | AutoJam publica semana completa con identidad exacta; TallerGuia coincide al menos en viernes. Posible origen común."
+    },
+    {
+      "nombre": "Benidorm Motor Service 2026",
+      "slug": "benidorm-motor-service-2026-benidorm-d568c12e",
+      "ciudad": "Benidorm",
+      "horario": "Lunes a viernes: 09:00–17:00; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://comparayrepara.com/comunidad-valenciana/alicante/benidorm/benidorm-motor-service-2026-s-l/ | https://autojam.es/directorio/ficha/benidorm-motor-service-2026-s-l-106/ | https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-84-03&lang=es | https://autojam.es/directorio/ficha/benidorm-motor-service-2026-s-l-106/ | https://www.espainfo.com/benidorm-motor-service-2026-sl-F100FC7011DD641 | https://comparayrepara.com/comunidad-valenciana/alicante/benidorm/benidorm-motor-service-2026-s-l/",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | AutoJam y Espainfo coinciden en jornada laborable, Compara y Repara coincide viernes y teléfono. Cierre fin de semana según AutoJam."
+    },
+    {
+      "nombre": "De Groot Automotive",
+      "slug": "de-groot-automotive-petrer-10724aae",
+      "ciudad": "Petrer",
+      "horario": "Lunes a viernes: 07:30–15:00; sábado cerrado; domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://tucomerciolocal.com/petrer/talleres/de-groot-automotive | https://maxiservicios.es/talleres-mecanicos/provincia-de-alicante?page=29 | https://maxiservicios.es/talleres-mecanicos/petrer | https://tucomerciolocal.com/petrer/talleres/de-groot-automotive",
+      "observaciones": "Identidad y ubicación contrastadas en fuentes públicas; contacto publicado, no comprobado mediante llamada. | Ficha actualizada 26/10/2026 con dirección y teléfono coincidentes; una fuente de horario, pendiente de corroboración independiente."
+    },
+    {
+      "nombre": "EduSportCar",
+      "slug": "edusportcar-petrer-17303dba",
+      "ciudad": "Petrer",
+      "horario": "Lunes a viernes: 08:00–16:00; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.autojam.es/directorio/ficha/edusportcar-petrer-1028/ | https://tucomerciolocal.com/petrer/talleres/edusportcar | https://www.autojam.es/directorio/ficha/edusportcar-petrer-1028/ | https://coparking.ch/en/Spain/car-repair-shop/edusportcar-4462 | https://tucomerciolocal.com/petrer/talleres/edusportcar",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Dos directorios coinciden semana completa; tercero confirma identidad y horario. Posible origen común."
+    },
+    {
+      "nombre": "Elmóvil Audi Petrer",
+      "slug": "elmovil-audi-petrer-petrer-28bf0b46",
+      "ciudad": "Petrer",
+      "horario": "Lunes a viernes: 08:15–13:30 / 15:30–18:00; sábado cerrado; domingo consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:15"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:15"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:15"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:15"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:15"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://audi.gruposerranoautomocion.es/cita-previa-taller/ | https://buscadores.audi.es/itvgratuita/page/advancedprice | https://tucomerciolocal.com/petrer/talleres/taller-oficial-audi-elmovil-petrel | https://audi.gruposerranoautomocion.es/contacto-direcciones/ | https://www.gruposerranoautomocion.com/contacta-con-nosotros/",
+      "observaciones": "Horario específico de taller coincide en dos páginas oficiales; domingo no indicado."
+    },
+    {
+      "nombre": "Motos Lozano MX Center",
+      "slug": "motos-lozano-mx-center-petrer-c9044b8d",
+      "ciudad": "Petrer",
+      "horario": "Lunes a viernes: 09:00–13:30 / 16:00–20:00; sábado cerrado; domingo cerrado (horario general)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.alvarolozano.es/ | https://www.cylex.es/petrer/motos-lozano-mx-center-petrer-14309846.html | https://www.cylex.es/petrer/motos-lozano-mx-center-petrer-14309846.html | https://www.autoyas.com/ES/Petrel/495682137121951/Motos-Lozano-Mx-Center-Petrer",
+      "observaciones": "Dirección Calle Norte 15 en Cylex y Firmania; otro directorio indica Mestre Albéniz 6. | Horario general venta y taller; Cylex actualizado 24/02/2026, coincide con AutoYas en días laborables."
+    },
+    {
+      "nombre": "Renault Dacia Japemasa Petrer",
+      "slug": "renault-dacia-japemasa-petrer-petrer-f811d5b0",
+      "ciudad": "Petrer",
+      "horario": "Lunes a viernes: 08:00–13:30 / 15:30–18:30; sábado cerrado; domingo cerrado (tablas de taller; cabecera indica apertura 08:30; julio y agosto 07:00–15:30)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.renaultjapemasa.com/concesionarios/petrer/ | https://concesionario.renault.es/japemasa-solar-petrel.html | https://www.lineadirecta.com/LDAColaboradores/buscadortalleres.sharing.faces?codProvincia=03&tipoTaller=N | https://www.renaultjapemasa.com/concesionarios/petrer/ | https://www.daciajapemasa.com/concesionarios/petrer/",
+      "observaciones": "Tablas oficiales de mecánica y carrocería de ambas webs indican 08:00; cabeceras indican 08:30. Julio y agosto 07:00–15:30. Confirmar apertura matinal."
+    }
+  ],
+  "ya_no_elegible": [
+    {
+      "nombre": "Automoción CH Motor",
+      "slug": "automocion-ch-motor-petrer-c401aa77",
+      "ciudad": "Petrer",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://tucomerciolocal.com/petrer/talleres/automocion-ch-motor | https://www.buscaentuciudad.com/petrer/talleres/ | https://www.cylex.es/petrel/talleres%2Bauto.html",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa."
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Dynamic Motor",
+      "slug": "dynamic-motor-benidorm-ded1cac7",
+      "ciudad": "Benidorm",
+      "direccion": "Plaza de Sus Majestades los Reyes de España, 6",
+      "telefono": "966807945",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Felip Motors",
+      "slug": "felip-motors-benidorm-e8262c92",
+      "ciudad": "Benidorm",
+      "direccion": "Avenida Beniardà, 55",
+      "telefono": "966812401",
+      "resultado": "Páginas Amarillas, Saborit y Guía Talleres publican horarios distintos."
+    },
+    {
+      "nombre": "Luan Auto Sport",
+      "slug": "luan-auto-sport-benidorm-aef4fa5f",
+      "ciudad": "Benidorm",
+      "direccion": "Calle Otoño, 3",
+      "telefono": "965852730",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Motos Montmeló",
+      "slug": "motos-montmelo-benidorm-8b33b181",
+      "ciudad": "Benidorm",
+      "direccion": "Avenida Alfonso Puchades, local 5",
+      "telefono": "966807938",
+      "resultado": "Páginas Amarillas jornada partida frente a Saborit jornada continua; no se asigna."
+    },
+    {
+      "nombre": "Motos Pepe",
+      "slug": "motos-pepe-benidorm-a2aa06f2",
+      "ciudad": "Benidorm",
+      "direccion": "Paseo de las Acacias, 3",
+      "telefono": "965861439",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Motos Poniente",
+      "slug": "motos-poniente-benidorm-dfc2cdec",
+      "ciudad": "Benidorm",
+      "direccion": "Calle del Actor Luis Prendes, 4, local 37",
+      "telefono": "631514581",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Motos Saoro",
+      "slug": "motos-saoro-benidorm-37ae3ee3",
+      "ciudad": "Benidorm",
+      "direccion": "Calle Marte, 13",
+      "telefono": "965850260",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Automoción Antón Suzuki Elche",
+      "slug": "automocion-anton-suzuki-elche-elx-elche-7102599f",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Alcorcón, 3",
+      "telefono": "965436262",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Automoción Klimov",
+      "slug": "automocion-klimov-elx-elche-988230e0",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Maestro Román, 16",
+      "telefono": "966174518",
+      "resultado": "Tallerjoancarles muestra lunes y viernes, no recuperada semana completa."
+    },
+    {
+      "nombre": "Ecological Drive Elche",
+      "slug": "ecological-drive-elx-elche-069a2513",
+      "ciudad": "Elx/Elche",
+      "direccion": "Avenida de Alicante, 119",
+      "telefono": "966613253",
+      "resultado": "Web oficial indica Av Alicante 119; directorios de horarios indican 183. No trasladar horario sin verificar sede."
+    },
+    {
+      "nombre": "Electricidad de Automóvil Helike",
+      "slug": "electricidad-de-automovil-helike-elx-elche-fa4bf1eb",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Antonio Sansano Franco, 17",
+      "telefono": "966633233",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Euromecánica de Elche",
+      "slug": "euromecanica-de-elche-elche-8705913e",
+      "ciudad": "Elx/Elche",
+      "direccion": "Lugar Alzabares Bajo, 166",
+      "telefono": "965423352",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Grupo Automoción Torrents & Caballero",
+      "slug": "grupo-automocion-torrents-caballero-elx-elche-cfa05300",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Cerro de los Santos, 39",
+      "telefono": "965421645",
+      "resultado": "Carfy declara horario no facilitado."
+    },
+    {
+      "nombre": "Maciá Chinchilla L.",
+      "slug": "macia-chinchilla-l-elche-2320644b",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Capitán Baltasar Tristany, 137",
+      "telefono": "966635839",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Reinón Martínez Ulpiano",
+      "slug": "reinon-martinez-ulpiano-elche-7d6879cb",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Pedro Moreno Sastre, 22",
+      "telefono": "965460914",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Santiago Comino",
+      "slug": "santiago-comino-elche-fd6f0e47",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Andreu Perpinyà, 9",
+      "telefono": "965420058",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Mecánico Auto Elche",
+      "slug": "taller-mecanico-auto-elche-elche-8323c91c",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Gilberto Martínez, 42",
+      "telefono": "966631334",
+      "resultado": "Otra ficha comercial JG Automoción aparece en la misma dirección; verificar identidad."
+    },
+    {
+      "nombre": "Taller Pedro José",
+      "slug": "taller-pedro-jose-elche-c5789f67",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Olegario Domarco Seller, 52",
+      "telefono": "966664162",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Gómez Gálvez",
+      "slug": "talleres-gomez-galvez-elx-elche-3fd4a369",
+      "ciudad": "Elx/Elche",
+      "direccion": "Calle Torres Quevedo, 65",
+      "telefono": "966636016",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Toyota Medimotors Premium Elche",
+      "slug": "toyota-medimotors-premium-elche-elx-elche-22c170fe",
+      "ciudad": "Elx/Elche",
+      "direccion": "Carretera de Crevillente, 12",
+      "telefono": "965467940",
+      "resultado": "Web de sede confirma identidad; no se obtuvo horario semanal de taller."
+    },
+    {
+      "nombre": "Autoreparaciones Hernández S.L.",
+      "slug": "autoreparaciones-hernandez-s-l-petrer-304a4a73",
+      "ciudad": "Petrer",
+      "direccion": "Calle León, 10 bajo",
+      "telefono": "966950937",
+      "resultado": "Carfy declara horario no facilitado."
+    },
+    {
+      "nombre": "ERT Mototienda",
+      "slug": "ert-mototienda-petrer-8a60575f",
+      "ciudad": "Petrer",
+      "direccion": "Calle Cíes, 5B",
+      "telefono": "619023852",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Albamart",
+      "slug": "taller-albamart-petrer-8da2fbd2",
+      "ciudad": "Petrer",
+      "direccion": "Avenida de Madrid (sin número publicado)",
+      "telefono": "641551811",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Mecánico Huerta Torres",
+      "slug": "taller-mecanico-huerta-torres-petrer-4ff7bf04",
+      "ciudad": "Petrer",
+      "direccion": "Avinguda Felip V, 38",
+      "telefono": "966951572",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Hermanos Amat",
+      "slug": "talleres-hermanos-amat-petrer-1c575949",
+      "ciudad": "Petrer",
+      "direccion": "Calle Óscar Esplá, 11",
+      "telefono": "965371848",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Apacauto",
+      "slug": "apacauto-requena-b50d44ad",
+      "ciudad": "Requena",
+      "direccion": "Avenida de Valencia, 32",
+      "telefono": "+34 962 304 475",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Auto Permas",
+      "slug": "auto-permas-requena-e194c6ae",
+      "ciudad": "Requena",
+      "direccion": "Carretera N-III, km 281",
+      "telefono": "+34 962 301 113",
+      "resultado": "Direcciones km 279, 281 y 283; verificar sede exacta."
+    },
+    {
+      "nombre": "Automoción Spanomovil S.L.U.",
+      "slug": "automocion-spanomovil-s-l-u-requena-4505fc4e",
+      "ciudad": "Requena",
+      "direccion": "Avenida Estación, 4",
+      "telefono": null,
+      "resultado": "Iberinform la identifica como inactiva: https://www.iberinform.es/empresa/8231881/automocion-spanomovil. Confirmar actividad antes de baja."
+    },
+    {
+      "nombre": "Enrique Pérez Armero",
+      "slug": "enrique-perez-armero-requena-df695b03",
+      "ciudad": "Requena",
+      "direccion": "Calle Cronista Herrero y Moral, 3",
+      "telefono": "+34 962 304 444",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Jupauto S.L.",
+      "slug": "jupauto-s-l-requena-970203db",
+      "ciudad": "Requena",
+      "direccion": "Calle Romeral, 1",
+      "telefono": "+34 962 304 618",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Joaquín Lacruz Esteban - Rodri",
+      "slug": "taller-joaquin-lacruz-esteban-rodri-requena-4aa3bcd7",
+      "ciudad": "Requena",
+      "direccion": "Carretera Madrid-Valencia, km 274,21",
+      "telefono": "+34 657 698 636",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Taller Mecánico Requena N-III",
+      "slug": "taller-mecanico-requena-n-iii-requena-db0696ec",
+      "ciudad": "Requena",
+      "direccion": "N-III, s/n",
+      "telefono": null,
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres El Romeral Requena",
+      "slug": "talleres-el-romeral-requena-requena-0b542143",
+      "ciudad": "Requena",
+      "direccion": "Polígono Industrial El Romeral",
+      "telefono": null,
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    },
+    {
+      "nombre": "Talleres Fervi 2000",
+      "slug": "talleres-fervi-2000-requena-e3e6f2aa",
+      "ciudad": "Requena",
+      "direccion": "Calle del Textil, 11",
+      "telefono": null,
+      "resultado": "eInforma lista sociedad extinguida: https://www.einforma.com/informes-empresas/VALENCIA/Requena/Empresas-22.html. Verificar sucesor y local antes de baja."
+    },
+    {
+      "nombre": "Talleres Saus C.B.",
+      "slug": "talleres-saus-c-b-requena-5f5b8608",
+      "ciudad": "Requena",
+      "direccion": "Calle Constitución, 120",
+      "telefono": "+34 962 305 065",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere comprobación adicional."
+    }
+  ],
+  "recuento": {
+    "petrer": 5,
+    "elche": 13,
+    "requena": 10,
+    "benidorm": 7,
+    "total": 706
+  }
+}
