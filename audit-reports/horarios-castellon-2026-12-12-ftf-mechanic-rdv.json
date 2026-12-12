@@ -1,0 +1,214 @@
+{
+  "municipio": "Castellón de la Plana",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "ftf-motorcycles-castello-de-la-plana-046196ae",
+      "nombre": "FTF Motorcycles",
+      "horario": "Lunes a viernes: 09:00–13:30 / 15:30–19:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.cylex.es/castellon-de-la-plana/ftf-motorcycles-harley-davidson-service-castell%C3%B3n-12932599.html | https://firmania.es/castellon-de-la-plana/ftf-motorcycles-harley-davidson-service-castell%C3%B3n-958157 | https://www.cylex.es/castellon-de-la-plana/ftf-motorcycles-harley-davidson-service-castell%C3%B3n-12932599.html | https://beta.lahemerotecadelbuitre.com/concesionario/castellon/ftf-motorcycles-harley-davidson-specialized-workshop-castellon/",
+      "observaciones": "Especialista en Harley-Davidson; datos coincidentes en fuentes públicas, sin llamada. | Horario semanal coincidente en dos directorios; Cylex actualizado 02/05/2026."
+    },
+    {
+      "slug": "rdv-restauracion-de-vehiculos-castello-de-la-plana-0bc3d52b",
+      "nombre": "RDV Restauración de Vehículos",
+      "horario": "Lunes a miércoles: 07:00–16:00; jueves y viernes consultar; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://rdvrestauraciondevehiculos.com/ | https://www.cylex.es/castellon-de-la-plana/rdv-restauracion-de-vehiculos-castellon-cb-14262807.html | https://www.iberinform.es/empresa/7193745/restauracion-vehiculos-castellon | https://firmania.es/castellon-de-la-plana/rdv-restauracion-de-vehiculos-castellon-cb-2294808 | https://coparking.ch/es/Spain/taller-reparacion-coches/rdv-restauracion-de-vehiculos-castellon-cb-21492 | https://comparayrepara.com/comunidad-valenciana/castellon/castellon-de-la-plana/rdv-restauracion-de-vehiculos-castellon-cb/",
+      "observaciones": "Dirección comercial y teléfono contrastados; servicios según página propia. | Horario parcial: lunes a miércoles y cierre del fin de semana coincidentes. Jueves y viernes contradictorios, omitidos deliberadamente."
+    },
+    {
+      "slug": "the-mechanic-automocion-castello-de-la-plana-d6f40398",
+      "nombre": "The Mechanic Automoción",
+      "horario": "Lunes a viernes: 08:00–13:30 / 15:00–18:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://saboritcb.es/taller-the-mechanic-automocion/ | https://comparayrepara.com/comunidad-valenciana/castellon/grao-de-castellon/taller-the-mechanic-automocion/ | https://automedesindustrial.es/castello-de-la-plana-castellon-de-la-plana/taller-the-mechanic-automocion/ | https://automedesindustrial.es/castello-de-la-plana-castellon-de-la-plana/taller-the-mechanic-automocion/ | https://coparking.ch/es/Spain/taller-reparacion-coches/taller-the-mechanic-automocion-17287",
+      "observaciones": "Dirección y teléfono coincidentes en fuentes públicas; sin llamada. | Horario coincidente; dirección y teléfono coinciden con AutomedesIndustrial. Coparking contiene un error en la localidad del encabezado, pero dirección exacta correcta."
+    }
+  ]
+}
