@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "e546c9ee-62fe-4798-bc6d-080e6b9b620b",
+      "nombre": "Ballestas y Soldaduras JPE",
+      "slug": "ballestas-y-soldaduras-jpe-onda-e546c9ee",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/onda/ballestas-y-soldaduras-j-p-e-13249084.html",
+        "https://saboritcb.es/ballestas-y-soldaduras-j-p-e/"
+      ]
+    }
+  ]
+}
