@@ -1,0 +1,276 @@
+{
+  "fecha": "2026-12-12",
+  "objetivo": 20,
+  "actualizados_en_esta_revision": 5,
+  "acumulado_directo": 13,
+  "estado": "parcial",
+  "recuento": [
+    {
+      "activos": 4755,
+      "pendientes": 578
+    }
+  ],
+  "talleres": [
+    {
+      "id": "0139ec1e-27b0-4258-9dd0-8a2e289625d4",
+      "nombre": "Treceauto Plancha y Pintura",
+      "ciudad": "Catarroja",
+      "slug": "treceauto-plancha-pintura-catarroja-0139ec1e",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://guiatalleres.com/talleres/plancha-y-pintura-treceauto/",
+        "https://coparking.ch/en/Spain/car-repair-shop/plancha-y-pintura-treceauto-58958"
+      ],
+      "nota": "Coinciden horario semanal, contacto y dirección.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "0cae41ec-994e-475d-85d5-23ccf5207df0",
+      "nombre": "Ruta y Vida Motorcycles",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "slug": "ruta-y-vida-motorcycles-san-vicente-0cae41ec",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://alicantetop.com/ruta-vida-motorcycles/",
+        "https://rutayvida.com/contacto/"
+      ],
+      "nota": "Horario semanal publicado en un directorio; web oficial confirma dirección y teléfono, no horario.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "5e2763e2-56d3-45c6-ba59-7783188dbca9",
+      "nombre": "Calesa Plancha y Pintura",
+      "ciudad": "Catarroja",
+      "slug": "calesa-plancha-pintura-catarroja-5e2763e2",
+      "horario": "Lunes a viernes: 07:30–18:30. Fin de semana: consultar.",
+      "horarios": null,
+      "fuentes": [
+        "Ficha cartográfica pública consultada 2026-12-12",
+        "https://pickagarage.com/auto-shops/es/catarroja"
+      ],
+      "nota": "Ficha cartográfica publica horario laborable; segunda fuente confirma identidad y dirección, no las horas.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "6cdf267d-284d-4065-ab4f-16cb02351aa2",
+      "nombre": "Neumáticos Aba",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "slug": "neumaticos-aba-castello-de-la-plana-6cdf267d",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://autojam.es/directorio/ficha/neumaticos-aba-castellon-de-la-plana-31170/",
+        "https://www.google.com/maps/search/?api=1&query=Neumaticos+Aba&query_place_id=ChIJ68DpnrIAYA0RSqtABhUT-qs"
+      ],
+      "nota": "Horario publicado coincidente; existe una reseña antigua de 2017 que menciona cierre, sin confirmación actual; consultar antes de desplazarse.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "7102599f-80a9-4dcc-856e-4af8718ce835",
+      "nombre": "Automoción Antón Suzuki Elche",
+      "ciudad": "Elx/Elche",
+      "slug": "automocion-anton-suzuki-elche-elx-elche-7102599f",
+      "horario": "Taller: lunes a viernes de 09:00 a 14:00 y de 16:00 a 20:00. Fin de semana: consultar.",
+      "horarios": null,
+      "fuentes": [
+        "https://automocionanton.redsuzuki.es/"
+      ],
+      "nota": "Horario de taller oficial, distinto del horario de exposición; sin horario de taller de fin de semana confirmado.",
+      "resultado": "actualizado"
+    }
+  ]
+}
