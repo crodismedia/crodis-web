@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 2,
+  "completado_concurrentemente": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4264,
+    "pendientes": 491
+  },
+  "actualizaciones": [
+    {
+      "id": "0e72af3e-c119-4c22-b115-d0802f4ae3d1",
+      "nombre": "Chapa y Pintura Moya",
+      "horario": "L-J 08:00–14:00 y 15:30–19:00 (confirmar mañana); V 08:00–15:00; S-D cerrado",
+      "fuentes": [
+        "https://comparayrepara.com/comunidad-valenciana/alicante/callosa-de-segura/chapa-y-pintura-moya-recomendado/",
+        "https://localitybiz.es/24352153/chapa-y-pintura-moya-recomendado-san-jos%C3%A9",
+        "https://saboritcb.es/chapa-y-pintura-moya-recomendado/"
+      ],
+      "nota": "Localitybiz omite turno de mañana L-J."
+    },
+    {
+      "id": "8b261828-94af-45d7-b707-114e2103a064",
+      "nombre": "Senén Automoción",
+      "horario": "L-J 09:00–14:00 y 16:00–20:00; V 08:00–16:00; S-D cerrado; confirmar",
+      "fuentes": [
+        "https://techmotor.es/senen-automocion/",
+        "https://saboritcb.es/senen-automocion/",
+        "https://alicantetop.com/senen-automocion/",
+        "https://www.cylex.es/alicante-alicante-comunidad-valenciana/sen%C3%A9n-automoci%C3%B3n-12961509.html"
+      ],
+      "nota": "Coinciden dos fichas con posible origen común; Cylex discrepa; se advierte."
+    }
+  ],
+  "verificado_sin_sobrescribir": {
+    "id": "011064e4-7fa1-426e-8483-6d8bee0c8bd0",
+    "nombre": "Viguauto",
+    "horario": "L-V 08:00–16:00; S-D cerrado; otra ficha antigua 07:00–19:00",
+    "fuentes": [
+      "https://alicantetop.com/viguauto/",
+      "https://coparking.ch/en/Spain/car-repair-shop/viguauto-3057",
+      "https://callosa-d-en-sarria.empresasespanolas.net/car-repair/viguauto/"
+    ],
+    "nota": "Ya registrado por otro proceso entre selección y actualización."
+  },
+  "pendientes": [
+    [
+      "La Cosa",
+      "Posible nombre correcto La Costa; no horario"
+    ],
+    [
+      "Fortes Serrano A.",
+      "Sin evidencia suficiente"
+    ],
+    [
+      "Gaspar Francés Molina",
+      "Sin evidencia suficiente"
+    ],
+    [
+      "Renault Juan Sempere Blanes e Hijos - Castalla",
+      "No se distingue horario de taller frente a ventas"
+    ],
+    [
+      "Tallers Pérez Vidal",
+      "Sin horario detallado corroborado"
+    ],
+    [
+      "Eurocrystal",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres 600",
+      "Sin horario corroborado"
+    ],
+    [
+      "Taller Eléctrico José Manuel Climent Prats",
+      "Sin horario semanal corroborado"
+    ],
+    [
+      "Auto-Parabrisas Crevillente",
+      "Fuentes con horario no recuperadas"
+    ],
+    [
+      "Oliver Miralles L.",
+      "Solo horario de un día en una fuente; otra no publica"
+    ],
+    [
+      "Aarts Auto's",
+      "Sin horario recuperable"
+    ],
+    [
+      "Boxes Dénia",
+      "Identidad confirmada; sin horario"
+    ],
+    [
+      "Demona888 Automoción",
+      "Sin horario corroborado"
+    ],
+    [
+      "Juan Hilario Palacios García",
+      "Sin horario corroborado"
+    ],
+    [
+      "Moreno Taller y Lavadero Autos",
+      "Sin horario corroborado"
+    ],
+    [
+      "The Zone Car",
+      "Posible nombre comercial Taller F1; fuentes inaccesibles"
+    ],
+    [
+      "Elymar Auto Wagen",
+      "Coparking publica horario completo; Pits muestra horario distinto y otra dirección, falta corroboración"
+    ]
+  ],
+  "nota": "Sin cambios directos en Vercel. No se verificó despliegue. Fuentes con bloqueos y discrepancias. No se sobrescribió Viguauto."
+}
