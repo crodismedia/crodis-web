@@ -221,3 +221,80 @@ function buildInternalLinks(results) {
 
 buildInternalLinks(results);
 console.log("Municipal SEO validated: "+results.length+" pages, "+results.reduce((a,r)=>a+r.count,0)+" workshop cards, "+results.filter(r=>!r.count).length+" empty municipalities.");
+
+
+function inspectWorkshopSchema(){
+ const root=process.cwd(), origin="https://www.tallermap.es";
+ const paths=[...fs.readFileSync(path.join(root,"sitemap-talleres.xml"),"utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+ const stats={},examples={},types={},props={},addressProps={},otherSchema={},hist={};
+ const inc=(k,detail)=>{stats[k]=(stats[k]||0)+1;if(detail&&(examples[k]||=[]).length<4)examples[k].push(detail)};
+ const add=(o,k)=>o[k]=(o[k]||0)+1;
+ const attr=(s,k)=>{let a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?(a[2]??a[3]??a[4]):""};
+ const norm=s=>String(s??"").replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/\s+/g," ").trim();
+ const strip=s=>norm(String(s??"").replace(/<[^>]*>/g,""));
+ const time=/^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/;
+ const days=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+ const countS=new Set();
+ const redirect=new Set((JSON.parse(fs.readFileSync(path.join(root,"vercel.json"),"utf8")).redirects||[]).map(r=>r.source));
+ for(const url of paths){
+  const u=new URL(url),route=u.pathname.replace(/\/$/,""),file=[route+"/index.html",route+".html"].map(p=>path.join(root,p.slice(1))).find(p=>fs.existsSync(p));
+  if(!file){inc("missingFile",route);continue;}
+  if(redirect.has(route))inc("sitemapRedirect",route);
+  if(countS.has(route))inc("duplicateRoute",route);countS.add(route);
+  const html=fs.readFileSync(file,"utf8");
+  const blocks=[...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)].filter(m=>attr(m[0].match(/^<script\b[^>]*>/i)[0],"type").toLowerCase()==="application/ld+json");
+  const nodes=[];
+  for(const m of blocks){const opening=m[0].match(/^<script\b[^>]*>/i)[0];try{const n=JSON.parse(m[0].slice(opening.length,m[0].lastIndexOf("</")));const arr=Array.isArray(n)?n:n["@graph"]||[n];nodes.push(...arr);}catch(e){inc("invalidJSON",{route,id:attr(opening,"id"),error:e.message.slice(0,100)});}}
+  const business=nodes.filter(n=>["AutoRepair","AutomotiveBusiness","LocalBusiness","AutoDealer","AutoPartsStore","AutoBodyShop","TireShop","MotorcycleRepair","Store"].includes(n?.["@type"]));
+  const crumbs=nodes.filter(n=>n?.["@type"]==="BreadcrumbList");
+  for(const n of nodes){add(types,String(n?.["@type"]));if(!business.includes(n)&&!crumbs.includes(n))add(otherSchema,String(n?.["@type"]));}
+  if(business.length!==1)inc("businessCount",{route,n:business.length,types:nodes.map(n=>n?.["@type"])});
+  if(crumbs.length!==1)inc("breadcrumbCount",{route,n:crumbs.length});
+  const b=business[0];
+  const canonical=[...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).find(s=>attr(s,"rel").toLowerCase().split(/\s+/).includes("canonical"));
+  const can=canonical?attr(canonical,"href"):"";
+  if(can!==url)inc("canonicalMismatch",{route,can,url});
+  const h1=strip(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
+  if(b){
+   for(const k of Object.keys(b))add(props,k);
+   if(b["@context"]!=="https://schema.org"&&b["@context"]!=="https://schema.org/")inc("context",{route,value:b["@context"]});
+   if(!norm(b.name))inc("missingName",route);else if(norm(b.name)!==h1)inc("nameMismatch",{route,schema:b.name,h1});
+   if(b.url!==url)inc("businessURL",{route,value:b.url});
+   if(b["@id"]!==url+"#negocio")inc("businessID",{route,value:b["@id"]});
+   const a=b.address;
+   if(!a||typeof a!=="object")inc("missingAddress",route);else{
+    for(const k of Object.keys(a))add(addressProps,k);
+    if(a["@type"]!=="PostalAddress")inc("addressType",{route,value:a["@type"]});
+    for(const k of ["streetAddress","addressLocality","postalCode","addressRegion","addressCountry"])if(!norm(a[k]))inc("missing_"+k,route);
+    if(a.postalCode&&!/^(03|12|46)\d{3}$/.test(String(a.postalCode)))inc("postalFormat",{route,postal:a.postalCode});
+    if(a.addressCountry!=="ES")inc("country",{route,value:a.addressCountry});
+   }
+   const visiblePhone=html.match(/href=["']tel:([^"']+)["']/i)?.[1];
+   if(!b.telephone)inc("missingTelephone",route);
+   else{const digits=String(b.telephone).replace(/[^\d+]/g,"");if(!/^\+34[6789]\d{8}$/.test(digits))inc("phoneFormat",{route,value:b.telephone});if(visiblePhone&&digits.replace(/^\+34/,"")!==visiblePhone.replace(/[^\d+]/g,"").replace(/^\+34/,""))inc("phoneMismatch",{route,visiblePhone,schema:b.telephone});}
+   if(b.serviceType!==undefined)inc("serviceTypeOnBusiness",{route,example:b.serviceType?.slice?.(0,3)});
+   if(b.hasOfferCatalog!==undefined)inc("catalogExisting",route);
+   if(b.aggregateRating||b.review)inc("ratingPresent",{route,rating:b.aggregateRating});
+   if(b.image)inc("imagePresent",{route,image:b.image});
+   if(b.geo){inc("geoPresent",{route,geo:b.geo});if(!Number.isFinite(Number(b.geo.latitude))||!Number.isFinite(Number(b.geo.longitude))||Math.abs(Number(b.geo.latitude))>90||Math.abs(Number(b.geo.longitude))>180)inc("invalidGeo",{route,geo:b.geo});}
+   if(!b.openingHoursSpecification)inc("missingHours",route);
+   else if(!Array.isArray(b.openingHoursSpecification))inc("hoursNotArray",{route,value:b.openingHoursSpecification});
+   else{let seen=new Set();for(const x of b.openingHoursSpecification){let d=[x.dayOfWeek].flat().map(x=>String(x).replace(/^https?:\/\/schema\.org\//,""));if(x["@type"]!=="OpeningHoursSpecification"||d.some(x=>!days.includes(x))||!time.test(x.opens)||!time.test(x.closes))inc("invalidHours",{route,x});if(x.opens===x.closes)inc("equalHours",{route,x});let key=JSON.stringify(x);if(seen.has(key))inc("duplicateHours",{route,x});seen.add(key);}}
+  }
+  if(crumbs[0]){
+   const items=crumbs[0].itemListElement;
+   if(!Array.isArray(items)||items.length<2)inc("invalidBreadcrumb",{route,items});
+   else{
+    if(items.some((x,i)=>x["@type"]!=="ListItem"||x.position!==i+1||!norm(x.name)||typeof x.item!=="string"))inc("invalidBreadcrumbItem",{route,items});
+    if(items.at(-1)?.item!==url)inc("breadcrumbFinalURL",{route,last:items.at(-1)});
+    if(norm(items.at(-1)?.name)!==h1)inc("breadcrumbNameMismatch",{route,last:items.at(-1),h1});
+    for(const x of items){try{let u=new URL(x.item);if(u.origin!==origin)inc("breadcrumbOrigin",{route,item:x.item});if(u.pathname!=="/"&&u.pathname!==route&&!fs.existsSync(path.join(root,u.pathname.slice(1)))&&!fs.existsSync(path.join(root,u.pathname.slice(1),"index.html")))inc("breadcrumbMissingTarget",{route,item:x.item});}catch{inc("breadcrumbInvalidURL",{route,item:x.item});}}
+   }
+  }
+  add(hist,String(blocks.length));
+ }
+ const dir=path.join(root,"talleres");const staticFiles=fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory()&&fs.existsSync(path.join(dir,x.name,"index.html"))).length;
+ console.log("SCHEMA AUDIT TOTAL "+JSON.stringify({sitemap:paths.length,unique:countS.size,staticFiles,types,props,addressProps,otherSchema,hist,stats}));
+ for(const [k,v] of Object.entries(examples))console.log("SCHEMA AUDIT EXAMPLE "+k+" "+JSON.stringify(v));
+}
+inspectWorkshopSchema();
