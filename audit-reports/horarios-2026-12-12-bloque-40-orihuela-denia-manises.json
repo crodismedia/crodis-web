@@ -1,0 +1,839 @@
+{
+  "fecha": "2026-12-12",
+  "alcance": "40 fichas seleccionadas (15 Orihuela, 12 Dénia, 13 Manises). Búsquedas públicas en bloque, algunas páginas inaccesibles o sin horarios; no se afirma revisión concluyente de todas.",
+  "actualizados": [
+    {
+      "nombre": "Express Auto Taller Mecánico",
+      "slug": "express-auto-taller-mecanico-denia-3455eedd",
+      "ciudad": "Dénia",
+      "horario": "Lunes a viernes: 09:30–13:30 / 15:30–19:30; sábado: 09:30–13:30; domingo cerrado (confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://saboritcb.es/express-auto-taller-mecanico-abtocepb113/ | https://tallerjoancarles.es/express-auto-taller-mecanico-abtocepb113-taller-mecanico-en-denia-alicante/ | https://coparking.ch/es/Spain/taller-reparacion-coches/express-auto-taller-mecanico-abtocepb113-3585 | https://tallerjoancarles.es/express-auto-taller-mecanico-abtocepb113-taller-mecanico-en-denia-alicante/",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Coparking publica semana completa con teléfono exacto; Tallerjoancarles coincide en identidad y jornada del lunes. Horario orientativo."
+    },
+    {
+      "nombre": "Motos Seguí Yamaha Dénia",
+      "slug": "motos-segui-yamaha-denia-denia-14cd5f0a",
+      "ciudad": "Dénia",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:00–19:00; sábado: 09:30–13:00; domingo cerrado (horario general; consultar taller)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://www.grupoamotor.com/concesionario-y-taller/denia/ | https://www.paginasamarillas.es/f/denia/motos-segui_235711728_000000001.html | https://www.cylex.es/denia/motos-segu%C3%AD---concesionario-yamaha-14072843.html | https://comparayrepara.com/comunidad-valenciana/alicante/denia/motos-segui/ | https://www.grupoamotor.com/concesionario-y-taller/denia/",
+      "observaciones": "Horario general del concesionario según Cylex 19/06/2026, corroborado por Compara y Repara en jornada laborable. Sábado según Cylex. No confirmado específicamente para taller."
+    },
+    {
+      "nombre": "Motos Silvio",
+      "slug": "motos-silvio-denia-2fd10d3f",
+      "ciudad": "Dénia",
+      "horario": "Lunes a viernes: 09:00–13:00 / 15:30–19:00; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://www.cylex.es/denia/motos-silvio-14035474.html | https://saboritcb.es/motos-silvio/ | https://www.paginasamarillas.es/f/denia/motos-silvio_232781302_000000001.html | https://www.cylex.es/denia/motos-silvio-14035474.html | https://www.paginasamarillas.es/f/denia/motos-silvio_232781302_000000001.html",
+      "observaciones": "Dos directorios coinciden toda la semana, teléfono y dirección exactos. Cylex actualizado 18/06/2026."
+    },
+    {
+      "nombre": "MP Talleres Autoemocion",
+      "slug": "mp-talleres-autoemocion-manises-f2a1e254",
+      "ciudad": "Manises",
+      "horario": "Lunes a viernes: 08:30–14:00 / 15:30–19:00; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://www.autojam.es/directorio/ficha/mp-talleres-autoemocion-manises-19438/ | https://talleraqui.com/p/mp-talleres-autoemocion-3652 | https://www.autojam.es/directorio/ficha/mp-talleres-autoemocion-manises-19438/ | https://coparking.ch/es/Spain/taller-reparacion-coches/mp-talleres-autoemocion-59761",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Dos directorios coinciden en jornada semanal y dirección; teléfono confirmado en AutoJam. Posible origen común."
+    },
+    {
+      "nombre": "Tec-Niko Taller",
+      "slug": "tec-niko-taller-manises-19306f3e",
+      "ciudad": "Manises",
+      "horario": null,
+      "horarios": null,
+      "whatsapp": "600077057",
+      "fuente": "https://tec-niko.es/es/ | https://valenciatop.info/b/tec-niko-taller/ | https://www.cylex.es/valencia/tec-niko-taller-14536830.html | https://tec-niko.es/es/",
+      "observaciones": "Verificado 2026-11-19 mediante web oficial y directorios independientes. Horario no incorporado por discrepancias entre fuentes."
+    },
+    {
+      "nombre": "Templo Motor",
+      "slug": "templo-motor-manises-444f63bf",
+      "ciudad": "Manises",
+      "horario": "Lunes a viernes: 09:00–13:00 / 14:00–19:00; sábado: 09:00–14:00; domingo consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "14:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "14:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "14:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "14:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "14:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://templo-motor.com/ | https://firmania.es/manises/templomotor-manises-slu-2553078 | https://templo-motor.com/ | https://comparayrepara.com/comunidad-valenciana/valencia/manises/templomotor-manises-s-l-u/",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Horario oficial del taller y corroboración de jornada en directorio. Domingo no indicado expresamente."
+    },
+    {
+      "nombre": "JM Car Service",
+      "slug": "jm-car-service-orihuela-0d030682",
+      "ciudad": "Orihuela",
+      "horario": "Lunes a jueves: 09:00–17:00; viernes: 09:00–14:00; sábado consultar; domingo consultar (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://pickagarage.com/auto-shops/es/orihuela | https://www.waze.com/es/live-map/directions/es/vc/los-dolses/jm-car-service?to=place.ChIJEw57XNUHYw0RmTF1clWY2Yg | https://maxiservicios.es/talleres-mecanicos/orihuela | https://www.waze.com/es/live-map/directions/es/vc/los-dolses/jm-car-service?to=place.ChIJEw57XNUHYw0RmTF1clWY2Yg",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Horario de una ficha de Waze con dirección y teléfono exactos; sin segunda fuente independiente. Fin de semana no publicado."
+    },
+    {
+      "nombre": "Lamberet Servicios Orihuela",
+      "slug": "lamberet-servicios-orihuela-a89412ed",
+      "ciudad": "Orihuela",
+      "horario": "Lunes a viernes: 08:00–20:00; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://www.lamberet.fr/es/contacts.php | https://www.lamberet.fr/ES/agences_detail.php?id=17&mm=8&my_id=129 | https://www.bpw.es/store/lamberet-vehiculos-frigorificos-sau | https://www.lamberet.fr/ES/agences_detail.php?id=17&mm=8&my_id=129 | https://encuentre-abierto.es/orihuela/lamberet-1216365",
+      "observaciones": "Actividad y ubicación contrastadas en fuentes públicas; contacto sin llamada directa. | Horario oficial de la agencia de Orihuela de lunes a viernes, corroborado por EncuentreAbierto (fin de semana cerrado según directorio)."
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Boxes Dénia S.L.",
+      "slug": "boxes-denia-s-l-denia-7e729b61",
+      "ciudad": "Dénia",
+      "direccion": "Carrer Marines, 188",
+      "telefono": "965786690",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Castrol Service Deniauto Import",
+      "slug": "deniauto-import-denia-453f1e92",
+      "ciudad": "Dénia",
+      "direccion": "Partida Madrigueres Nord, 18B",
+      "telefono": "965785690",
+      "resultado": "Web oficial confirma dirección y teléfono, no horario; Pits no muestra horario del día."
+    },
+    {
+      "nombre": "Demona888 Automoción",
+      "slug": "demona888-automocion-denia-65654ec0",
+      "ciudad": "Dénia",
+      "direccion": "Partida Madrigueres Sud, 40",
+      "telefono": "660059898",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Juan Hilario Palacios García",
+      "slug": "juan-hilario-palacios-garcia-denia-437b056b",
+      "ciudad": "Dénia",
+      "direccion": "Ronda de les Muralles, 47",
+      "telefono": "965786681",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Kia Valgauto Motor Dénia",
+      "slug": "kia-valgauto-motor-denia-denia-2de6dbbb",
+      "ciudad": "Dénia",
+      "direccion": "Partida Madrigueres Nord, 12, Edificio Kia",
+      "telefono": "966449988",
+      "resultado": "Web oficial confirma sede, no se recuperó horario específico del taller."
+    },
+    {
+      "nombre": "Moreno Taller y Lavadero Autos",
+      "slug": "moreno-taller-lavadero-autos-denia-7ba8abcd",
+      "ciudad": "Dénia",
+      "direccion": "Avinguda de Gandia, 1",
+      "telefono": "615214134",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Peumóvil Peugeot Dénia",
+      "slug": "peumovil-peugeot-denia-denia-b0c9d63f",
+      "ciudad": "Dénia",
+      "direccion": "Carretera Dénia-Ondara, km 2",
+      "telefono": "966425504",
+      "resultado": "Web oficial muestra estado de apertura, no tabla semanal completa."
+    },
+    {
+      "nombre": "Sala Hermanos Volkswagen Dénia",
+      "slug": "sala-hermanos-volkswagen-denia-denia-74f98a46",
+      "ciudad": "Dénia",
+      "direccion": "Partida Madrigueres Nord, 31",
+      "telefono": "966446780",
+      "resultado": "Localizador oficial distingue ventas y taller, tabla de Dénia no recuperable."
+    },
+    {
+      "nombre": "The Zone Car S.L.",
+      "slug": "the-zone-car-s-l-denia-8c5ef176",
+      "ciudad": "Dénia",
+      "direccion": "Avenida Andalucía, 22",
+      "telefono": "606208500",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Alfonso Bellver Aullana",
+      "slug": "alfonso-bellver-aullana-manises-490c0419",
+      "ciudad": "Manises",
+      "direccion": "Carrer Camp de l'Olivereta, 41",
+      "telefono": "+34 657 520 997",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Autoprieto",
+      "slug": "autoprieto-manises-dd1b4c53",
+      "ciudad": "Manises",
+      "direccion": "Carrer Ferrandis Luna, 55",
+      "telefono": "961540800",
+      "resultado": "AutoJam horario de taller 08–14 / 15–19; otro directorio de ventas publica 10–14 / 16–20. Web oficial no accesible."
+    },
+    {
+      "nombre": "B & B Soluciones de Principio a Fin S.L.",
+      "slug": "b-b-soluciones-de-principio-a-fin-s-l-manises-c5cc951e",
+      "ciudad": "Manises",
+      "direccion": "Calle Obradors, 17",
+      "telefono": "+34 620 563 731",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "G & M Automoción",
+      "slug": "g-m-automocion-manises-9560891d",
+      "ciudad": "Manises",
+      "direccion": "Carrer Molí de la Llum, 22 Bajo Derecha",
+      "telefono": null,
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "José Francisco Carrascosa Gimeno",
+      "slug": "jose-francisco-carrascosa-gimeno-manises-ff38ad68",
+      "ciudad": "Manises",
+      "direccion": "Carrer Traslació, 18",
+      "telefono": "+34 961 531 290",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "MBV Taller",
+      "slug": "mbv-taller-manises-77c48d85",
+      "ciudad": "Manises",
+      "direccion": "Calle Coscollar, 3D",
+      "telefono": "611885571",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Monvetec 21 S.L.",
+      "slug": "monvetec-s-l-manises-4d5bd696",
+      "ciudad": "Manises",
+      "direccion": "Carrer de l'Hort, 2",
+      "telefono": "+34 961 534 037",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Santiago Colomer Gallego",
+      "slug": "santiago-colomer-gallego-manises-3df829ee",
+      "ciudad": "Manises",
+      "direccion": "Calle Castellón, 2",
+      "telefono": "+34 961 549 922",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Talleres Dacope",
+      "slug": "talleres-dacope-manises-1fa9c82c",
+      "ciudad": "Manises",
+      "direccion": "Carrer de l'Aviació, 23",
+      "telefono": "+34 961 537 927",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Talleres Stons S.L.",
+      "slug": "talleres-stons-s-l-manises-5bcbbf39",
+      "ciudad": "Manises",
+      "direccion": "Calle Aviación, 43",
+      "telefono": "+34 961 545 144",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Tec-Niko Taller",
+      "slug": "tec-niko-taller-manises-19306f3e",
+      "ciudad": "Manises",
+      "direccion": "Calle Germanies, 9",
+      "telefono": "600077057",
+      "resultado": "Cylex 08–18 L-J, viernes 09–17; Compara y Repara 08–18:30 sin días. WhatsApp oficial añadido."
+    },
+    {
+      "nombre": "Auto Dehesa Peugeot",
+      "slug": "auto-dehesa-peugeot-orihuela-514fddb9",
+      "ciudad": "Orihuela",
+      "direccion": "Calle Salvador Rueda, 6, Dehesa de Campoamor",
+      "telefono": "965320290",
+      "resultado": "Cylex 08:30–14 / 16–20, sábado 09–13; Coparking indica 15:30–19:30 y sábado cerrado. Peugeot no muestra tabla semanal recuperable."
+    },
+    {
+      "nombre": "Automóviles Crespo Ford Orihuela",
+      "slug": "automoviles-crespo-ford-orihuela-orihuela-4735224f",
+      "ciudad": "Orihuela",
+      "direccion": "Carretera Murcia-Alicante, km 28",
+      "telefono": "966743210",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Dream Hills Auto Repairs",
+      "slug": "dream-hills-auto-repairs-orihuela-c4c31a06",
+      "ciudad": "Orihuela",
+      "direccion": "Calle Lago Bañolas, 3, local 4",
+      "telefono": "966724346",
+      "resultado": "Publicación reproducida en AutoYas menciona pausa 14–15, no se recuperó horario completo."
+    },
+    {
+      "nombre": "Electromecánica Mazón",
+      "slug": "electromecanica-mazon-orihuela-6298689b",
+      "ciudad": "Orihuela",
+      "direccion": "Senda Cascante, 30",
+      "telefono": "965306205",
+      "resultado": "Dos directorios muestran lunes hasta 20:00, otro 19:30; viernes coincidente, semana no íntegramente contrastada."
+    },
+    {
+      "nombre": "Francisco Ortuño Belmonte",
+      "slug": "francisco-ortuno-belmonte-orihuela-9c8576d1",
+      "ciudad": "Orihuela",
+      "direccion": "Avenida Duque de Tamames, 45",
+      "telefono": "965303480",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Manuel Riquelme Fuentes",
+      "slug": "manuel-riquelme-fuentes-orihuela-3c02b7c8",
+      "ciudad": "Orihuela",
+      "direccion": "Calle San Cristóbal, 7",
+      "telefono": "965301316",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "MT Racing",
+      "slug": "mt-racing-orihuela-e4c926fa",
+      "ciudad": "Orihuela",
+      "direccion": "Lugar Murada, 56",
+      "telefono": "677814240",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Tacógrafos Benejúzar",
+      "slug": "tacografos-benejuzar-orihuela-13ea3558",
+      "ciudad": "Orihuela",
+      "direccion": "Calle Santos de Piedra, s/n, San Bartolomé",
+      "telefono": "965367367",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Talleres Galin",
+      "slug": "talleres-galin-orihuela-6a127d41",
+      "ciudad": "Orihuela",
+      "direccion": "Orihuela (sin calle publicada)",
+      "telefono": "690884999",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Talleres Graupor",
+      "slug": "talleres-graupor-orihuela-34334e79",
+      "ciudad": "Orihuela",
+      "direccion": "Vereda el Chapitel, 5-6",
+      "telefono": "966739152",
+      "resultado": "Artemek declara horario no publicado; otras páginas inaccesibles."
+    },
+    {
+      "nombre": "Talleres Nayser",
+      "slug": "talleres-nayser-orihuela-149a1803",
+      "ciudad": "Orihuela",
+      "direccion": "Vereda Don Faustino, 43",
+      "telefono": "697589555",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    },
+    {
+      "nombre": "Talleres Ramón Oltra",
+      "slug": "talleres-ramon-oltra-orihuela-0111986c",
+      "ciudad": "Orihuela",
+      "direccion": "Carril de los Oltras, 29, Los Desamparados",
+      "telefono": "676456624",
+      "resultado": "Cylex indica viernes 09–20; Alicantetop viernes 09–14. Discrepancia."
+    },
+    {
+      "nombre": "Talleres Villauto",
+      "slug": "talleres-villauto-orihuela-8753bc4c",
+      "ciudad": "Orihuela",
+      "direccion": "Calle Tetuán, 42B, La Aparecida",
+      "telefono": "966743873",
+      "resultado": "No se obtuvo horario semanal suficientemente respaldado en los resultados recuperados."
+    }
+  ],
+  "recuento": {
+    "orihuela": 13,
+    "denia": 9,
+    "manises": 11,
+    "total": 716
+  }
+}
