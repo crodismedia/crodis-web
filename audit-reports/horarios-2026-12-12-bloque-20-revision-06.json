@@ -1,0 +1,307 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 2,
+  "talleres": [
+    {
+      "id": "272a805b-98c7-4456-8669-a1f097168876",
+      "nombre": "Sermoto Sergio García",
+      "ciudad": "Borriana/Burriana",
+      "slug": "sermoto-sergio-garcia-borriana-272a805b",
+      "resultado": "pendiente",
+      "nota": "Cylex y Páginas Amarillas, sin semana completa recuperada."
+    },
+    {
+      "id": "0e72af3e-c119-4c22-b115-d0802f4ae3d1",
+      "nombre": "Chapa y Pintura Moya",
+      "ciudad": "Callosa de Segura",
+      "slug": "chapa-y-pintura-moya-callosa-de-segura-0e72af3e",
+      "resultado": "pendiente",
+      "nota": "Compara y Repara y Saborit muestran coincidencias parciales; semana completa no recuperada."
+    },
+    {
+      "id": "011064e4-7fa1-426e-8483-6d8bee0c8bd0",
+      "nombre": "Viguauto",
+      "ciudad": "Callosa d'en Sarrià",
+      "slug": "viguauto-callosa-den-sarria-011064e4",
+      "resultado": "pendiente",
+      "nota": "Empresasespanolas indica 07–19; AlicanteTop indica lunes 08–16. Discrepancia."
+    },
+    {
+      "id": "fc5a3be2-a1a4-4ff1-b7ab-d95c0eed179e",
+      "nombre": "Chapa y Pintura El Fredes",
+      "ciudad": "Callosa de Segura",
+      "slug": "chapa-pintura-el-fredes-callosa-de-segura-fc5a3be2",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tallerjoancarles.es/chapa-y-pintura-el-fredes-taller-de-reparacion-de-automoviles-en-callosa-de-segura-alicante/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/chapa-y-pintura-el-fredes-3124"
+      ],
+      "nota": "Dos directorios coinciden en semana completa; teléfono confirmado en primera fuente.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "8b261828-94af-45d7-b707-114e2103a064",
+      "nombre": "Senén Automoción",
+      "ciudad": "Callosa de Segura",
+      "slug": "senen-automocion-callosa-de-segura-8b261828",
+      "resultado": "pendiente",
+      "nota": "Techmotor y Saborit indican horario partido, Cylex y Todosbiz indican continuo. Talleres DP corresponde a homónimo de Langreo; no trasladar."
+    },
+    {
+      "id": "d6d93011-c5d8-442e-b882-1a2aaff882c3",
+      "nombre": "Chapa y Pintura Jesús González",
+      "ciudad": "Callosa d'en Sarrià",
+      "slug": "chapa-y-pintura-jesus-gonzalez-callosa-d-en-sarria-d6d93011",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://talleraqui.com/p/chapa-y-pintura-jesus-gonzalez-5346",
+        "https://alicantetop.com/chapa-y-pintura-jesus-gonzalez-callosa-d-en-sarria/"
+      ],
+      "nota": "Coinciden dirección, teléfono y semana; AlicanteTop indica consulta de Google Maps el 21 de octubre de 2026.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "c338b5b6-0098-4ffd-a0b0-792a724a170b",
+      "nombre": "Planchista El Guerra S.L.",
+      "ciudad": "Burjassot",
+      "slug": "planchista-el-guerra-s-l-burjassot-c338b5b6",
+      "resultado": "pendiente",
+      "nota": "Joan Carles indica horario desconocido."
+    },
+    {
+      "id": "5ae08e9e-d51d-4aec-92af-92ff05dd6008",
+      "nombre": "Gaspar Francés Molina",
+      "ciudad": "Cañada",
+      "slug": "gaspar-frances-molina-canada-5ae08e9e",
+      "resultado": "pendiente",
+      "nota": "Sin resultado inequívoco recuperado."
+    },
+    {
+      "id": "68fb1fb5-4f9a-460f-9afa-e979c3ffeec6",
+      "nombre": "Pascual Blaya Requena",
+      "ciudad": "Canals",
+      "slug": "pascual-blaya-requena-canals-68fb1fb5",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas muestra número de calle distinto; horario no confirmado."
+    },
+    {
+      "id": "d336c0cb-1457-4edf-885a-00d57bf29daf",
+      "nombre": "Perpiñauto",
+      "ciudad": "Burjassot",
+      "slug": "perpinauto-burjassot-d336c0cb",
+      "resultado": "pendiente",
+      "nota": "AutoJam y TallerAqui identifican teléfono y dirección pero no publican horas."
+    },
+    {
+      "id": "4dea4de2-0eed-4f82-883d-a78004ccab1b",
+      "nombre": "Auto Perucho S.L.",
+      "ciudad": "Canals",
+      "slug": "auto-perucho-s-l-canals-4dea4de2",
+      "resultado": "pendiente",
+      "nota": "Iberinform califica sociedad inactiva; verificar actividad antes de desactivar."
+    },
+    {
+      "id": "d5b75bf1-9fc2-44ba-94c8-7775a2c5c5db",
+      "nombre": "Auto-Mecánica Buñol S.L.",
+      "ciudad": "Buñol",
+      "slug": "auto-mecanica-bunol-s-l-bunol-d5b75bf1",
+      "resultado": "pendiente",
+      "nota": "Carfy declara horario no facilitado."
+    },
+    {
+      "id": "3605a92c-8669-417b-93a8-12a396a94ec6",
+      "nombre": "Taller Crisanto Sanz",
+      "ciudad": "Càlig",
+      "slug": "taller-crisanto-sanz-calig-3605a92c",
+      "resultado": "pendiente",
+      "nota": "Cylex y Todosbiz identifican taller; páginas de horarios inaccesibles."
+    },
+    {
+      "id": "42e430a8-1bb5-475f-a03e-a53e646ff018",
+      "nombre": "Autowerk",
+      "ciudad": "Borriana/Burriana",
+      "slug": "autowerk-borriana-42e430a8",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas y Carfy identifican sede; horario completo no recuperado."
+    },
+    {
+      "id": "72ca62aa-3c5c-4964-8949-60786375afdd",
+      "nombre": "Talleres Juan Domínguez, S.L.",
+      "ciudad": "Borriana/Burriana",
+      "slug": "talleres-juan-dominguez-s-l-borriana-72ca62aa",
+      "resultado": "pendiente",
+      "nota": "Joan Carles y MundoMotors declaran horario desconocido."
+    },
+    {
+      "id": "c3c988f0-cc56-4b4d-b0bd-f3b1d4810314",
+      "nombre": "Joaquín Pruñonosa Antolí",
+      "ciudad": "Càlig",
+      "slug": "joaquin-prunonosa-antoli-calig-c3c988f0",
+      "resultado": "pendiente",
+      "nota": "Opendi identifica nombre; sin horario confirmado."
+    },
+    {
+      "id": "af84d015-e326-405d-bbf8-6dc4cbb43b29",
+      "nombre": "Talleres J. Beltran",
+      "ciudad": "Cabanes",
+      "slug": "talleres-j-beltran-cabanes-af84d015",
+      "resultado": "pendiente",
+      "nota": "Autingo identifica dirección, sin horario completo recuperado."
+    },
+    {
+      "id": "ec258810-d641-47cc-b415-74bb472c84b7",
+      "nombre": "José López Martínez",
+      "ciudad": "Borriana/Burriana",
+      "slug": "jose-lopez-martinez-borriana-ec258810",
+      "resultado": "pendiente",
+      "nota": "Nomas900 y Coparking identifican teléfono, sin horario semanal confirmado."
+    },
+    {
+      "id": "e03439ec-f64b-4650-bd42-7059f1fb3684",
+      "nombre": "La Cosa",
+      "ciudad": "Calp",
+      "slug": "la-cosa-calp-e03439ec",
+      "resultado": "pendiente",
+      "nota": "Turismo Calpe identifica Talleres La Costa con mismo teléfono, Carfy sin horario. Revisar nombre."
+    },
+    {
+      "id": "e51d75f4-7312-4931-aa34-f5f8a9977218",
+      "nombre": "Fortes Serrano A.",
+      "ciudad": "Cañada",
+      "slug": "fortes-serrano-a-canada-e51d75f4",
+      "resultado": "pendiente",
+      "nota": "Sin resultado inequívoco recuperado."
+    }
+  ]
+}
