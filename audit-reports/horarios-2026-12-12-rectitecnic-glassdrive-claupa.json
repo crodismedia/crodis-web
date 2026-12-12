@@ -1,0 +1,339 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "87ccadd6-6841-4beb-ba9b-b98e1667fd6b",
+      "nombre": "Rectitecnic",
+      "slug": "rectitecnic-aldaia-87ccadd6",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/aldaia/rectitecnic-s-l--14070553.html",
+        "https://saboritcb.es/rectitecnic-sl/"
+      ]
+    },
+    {
+      "id": "3f35c095-7f74-4136-ac93-14adfa49b7cb",
+      "nombre": "Glassdrive Vall de Uxó",
+      "slug": "glassdrive-vall-de-uxo-la-vall-d-uixo-3f35c095",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://locator.glassdrive.es/valencia/castellon/la-vall-duixo/glassdrive-vall-de-uxo"
+      ]
+    },
+    {
+      "id": "7f7cc60f-9104-4665-95b3-f74177d91883",
+      "nombre": "Glassdrive Villarreal",
+      "slug": "glassdrive-villarreal-vila-real-7f7cc60f",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:45",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://locator.glassdrive.es/valencia/castellon/vila-real/glassdrive-villarreal"
+      ]
+    },
+    {
+      "id": "7c6020c8-9a88-4d40-ae61-cacab6ddae7d",
+      "nombre": "Eurotaller Talleres Claupa",
+      "slug": "eurotaller-talleres-claupa-loriguilla-7c6020c8",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.eurotaller.com/taller/2847/talleres-claupa"
+      ]
+    }
+  ],
+  "estado": "guardado en Supabase; despliegue no comprobado"
+}
