@@ -1,0 +1,176 @@
+{
+  "municipio": "Castellón de la Plana",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "automocion-eugen-castello-de-la-plana-eda40f77",
+      "nombre": "Automoción Eugen",
+      "horario": "Lunes a viernes: 08:30–13:30 / 15:30–19:30; sábado: 08:30–13:30; domingo consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://guiademecanicos.es/empresas/automocion-eugen-castellon-de-la-plana/ | https://guiatalleres.com/talleres/automocion-eugen/ | https://www.empresia.es/empresa/automocion-eugen/ | https://guiatalleres.com/talleres/automocion-eugen/ | https://tallerguia.es/automocion-eugen-castello-de-la-plana/",
+      "observaciones": "Actividad, dirección y teléfono contrastados en fuentes públicas; sin llamada. | Dos directorios coinciden de lunes a sábado y publican apertura dominical, que se omite por falta de confirmación directa. TallerGuia fechado 30/07/2026. Posible origen común en Google."
+    },
+    {
+      "slug": "lagasca-garage-castello-de-la-plana-5cfd1301",
+      "nombre": "Lagasca Garage",
+      "horario": "Lunes a viernes: 08:00–13:00 / 15:00–19:00; sábado: 09:00–13:00; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://autojam.es/directorio/ficha/lagasca-garage-castellon-de-la-plana-54652/ | https://guiatalleres.com/talleres/lagasca-garage/ | https://www.autojam.es/directorio/ficha/lagasca-garage-castellon-de-la-plana-54652/ | https://guiatalleres.com/talleres/lagasca-garage/",
+      "observaciones": "Dirección y actividad coinciden; teléfonos discrepantes 605934732 y 625426951, omitidos hasta confirmación. | Coincidencia de horario, dirección y teléfono en dos directorios; AutoJam actualizado 02/11/2026. Posible origen común en Google."
+    }
+  ]
+}
