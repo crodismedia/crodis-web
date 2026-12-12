@@ -1,0 +1,313 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados_en_esta_revision": 2,
+  "talleres": [
+    {
+      "id": "c2ea9540-24ef-4a3d-bdec-d967185a61c5",
+      "nombre": "Rafa's Garage",
+      "ciudad": "Benijófar",
+      "slug": "rafa-s-garage-benijofar-c2ea9540",
+      "resultado": "pendiente",
+      "nota": "Pits y AlicanteTop discrepan."
+    },
+    {
+      "id": "1d4dfffb-24b3-4ea4-8d7e-f3f828ebf3b5",
+      "nombre": "Talleres Pagi",
+      "ciudad": "Betxí",
+      "slug": "talleres-pagi-betxi-1d4dfffb",
+      "resultado": "pendiente",
+      "nota": "Iberinform identifica empresa, sin horario."
+    },
+    {
+      "id": "3a180f17-fd8a-4313-9963-b031f70ca9c1",
+      "nombre": "Talleres Framo S.L.",
+      "ciudad": "Beniparrell",
+      "slug": "talleres-framo-s-l-beniparrell-3a180f17",
+      "resultado": "pendiente",
+      "nota": "Espainfo identifica taller, sin horario completo confirmado."
+    },
+    {
+      "id": "37ae3ee3-c476-488e-8b75-7b7f9c0f373e",
+      "nombre": "Motos Saoro",
+      "ciudad": "Benidorm",
+      "slug": "motos-saoro-benidorm-37ae3ee3",
+      "resultado": "pendiente",
+      "nota": "Cylex publica semana completa pero otra versión indexada del mismo directorio discrepa; segunda fuente no accesible."
+    },
+    {
+      "id": "8cc70622-92aa-4f85-acbf-afd067f73a39",
+      "nombre": "Jorge Baello Automoción",
+      "ciudad": "Biar",
+      "slug": "jorge-baello-automocion-biar-8cc70622",
+      "resultado": "pendiente",
+      "nota": "Pits y Saborit discrepan, incluso sábado."
+    },
+    {
+      "id": "6f70ede2-95ea-4fe8-b784-90d6f0c20f32",
+      "nombre": "Auto Reparaciones Benifaió",
+      "ciudad": "Benifaió",
+      "slug": "auto-reparaciones-benifaio-benifaio-6f70ede2",
+      "resultado": "pendiente",
+      "nota": "Techmotor publica horario; segunda fuente completa no recuperada."
+    },
+    {
+      "id": "a7461e44-f7de-45e2-b0e6-cba5829749e0",
+      "nombre": "LH Autobodies",
+      "ciudad": "Benissa",
+      "slug": "lh-autobodies-benissa-a7461e44",
+      "resultado": "pendiente",
+      "nota": "Coinciden franjas de lunes a viernes; sábado 09–13 vs 09–14. Pendiente."
+    },
+    {
+      "id": "521e8040-e5e5-4922-ad53-742a30fad90d",
+      "nombre": "Talleres Garauto",
+      "ciudad": "Benissa",
+      "slug": "talleres-garauto-benissa-521e8040",
+      "resultado": "pendiente",
+      "nota": "Cybo y Coparking identifican sede; sin horario completo recuperado."
+    },
+    {
+      "id": "34c2f069-89f9-4828-b596-1576ecae247a",
+      "nombre": "Benissa Car Company",
+      "ciudad": "Benissa",
+      "slug": "benissa-car-company-benissa-34c2f069",
+      "resultado": "pendiente",
+      "nota": "Pits y Coparking discrepan."
+    },
+    {
+      "id": "86917bb0-bafc-41ac-b6a6-93357579cd2a",
+      "nombre": "El Taller de Migue",
+      "ciudad": "Beniflá",
+      "slug": "el-taller-de-migue-benifla-86917bb0",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/el-taller-de-migue/",
+        "https://coparking.ch/de/Spain/autowerkstatt/el-taller-de-migue-58644"
+      ],
+      "nota": "Coinciden lunes y viernes, dirección; Coparking alemán publica semana completa. Pits indica otro número de calle y horario continuo.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "99a97f80-d066-4022-877d-c38e94f59af1",
+      "nombre": "Lifting Car Benissa",
+      "ciudad": "Benissa",
+      "slug": "lifting-car-benissa-benissa-99a97f80",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "12:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/lifting-car-benissa-2756",
+        "https://alicantetop.com/lifting-car-benissa-benissa/",
+        "https://gavin.es/lifting-car-benissa/"
+      ],
+      "nota": "Coincidencia mayoritaria en horario, incluida apertura de sábado. Guía Talleres indica sábado cerrado; recomendable confirmar antes de acudir.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "59b4671a-59b0-4c99-8596-d44520d1d197",
+      "nombre": "Motor Beniparrell",
+      "ciudad": "Beniparrell",
+      "slug": "motor-beniparrell-beniparrell-59b4671a",
+      "resultado": "pendiente",
+      "nota": "Autingo indica número 3; Páginas Amarillas número 1. Horario no confirmado."
+    },
+    {
+      "id": "41794cea-6824-4ae0-9264-3a73c4ba2e16",
+      "nombre": "Roig y Soler C.B.",
+      "ciudad": "Benifaió",
+      "slug": "roig-y-soler-c-b-benifaio-41794cea",
+      "resultado": "pendiente",
+      "nota": "Cybo indica cierre permanente; Empresite y Páginas Amarillas identifican negocio. Requiere verificación independiente antes de desactivar."
+    },
+    {
+      "id": "ee61304c-3bef-4ca2-ab5b-e025889315ac",
+      "nombre": "Ont-Boc Llunes Sociedad Limitada",
+      "ciudad": "Bocairent",
+      "slug": "ont-boc-llunes-sociedad-limitada-bocairent-ee61304c",
+      "resultado": "pendiente",
+      "nota": "Páginas Amarillas e Iberinform identifican sede, sin horario."
+    },
+    {
+      "id": "26b5aa5f-6316-4f81-8f35-b1c06659d997",
+      "nombre": "César Epifanio Blasco Blasco",
+      "ciudad": "Benifaió",
+      "slug": "cesar-epifanio-blasco-blasco-benifaio-26b5aa5f",
+      "resultado": "pendiente",
+      "nota": "Saborit y Techmotor identifican teléfono, sin horario completo confirmado."
+    },
+    {
+      "id": "26ea45d5-2e6e-433e-89ac-fbd267703389",
+      "nombre": "Taller Stolz",
+      "ciudad": "Bétera",
+      "slug": "taller-stolz-betera-26ea45d5",
+      "resultado": "pendiente",
+      "nota": "Web Talleres Stolz de Valencia no acredita esta sede de Bétera."
+    },
+    {
+      "id": "376703d8-6ff3-4392-a793-e5d4078581f7",
+      "nombre": "Auto Asensio S.L.",
+      "ciudad": "Bocairent",
+      "slug": "auto-asensio-s-l-bocairent-376703d8",
+      "resultado": "pendiente",
+      "nota": "Autingo identifica taller, sin horario completo recuperado."
+    },
+    {
+      "id": "b6f275ef-7039-44fd-aaca-c74d8bf10a6e",
+      "nombre": "Talleres Vilauto",
+      "ciudad": "Betxí",
+      "slug": "talleres-vilauto-betxi-b6f275ef",
+      "resultado": "pendiente",
+      "nota": "Maxiservicios y directorio local identifican taller, sin horario completo confirmado."
+    },
+    {
+      "id": "7adab29d-0f04-4edb-b63e-c0f74d9042b6",
+      "nombre": "Juan Antonio Verdú Álvarez",
+      "ciudad": "Benifairó de la Valldigna",
+      "slug": "juan-antonio-verdu-alvarez-benifairo-de-la-valldigna-7adab29d",
+      "resultado": "pendiente",
+      "nota": "Sin resultado inequívoco en búsqueda."
+    },
+    {
+      "id": "cb8ad7b8-fcfd-4ed0-b624-d878371259e3",
+      "nombre": "Taller Miquel",
+      "ciudad": "Benifaió",
+      "slug": "taller-miquel-benifaio-cb8ad7b8",
+      "resultado": "pendiente",
+      "nota": "Mapcarta y MotorCasión confirman dirección, no horario completo contrastado."
+    }
+  ]
+}
