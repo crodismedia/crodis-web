@@ -1,0 +1,238 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "38bc4cb3-ced8-4b33-b5ac-9c6dab80957e",
+      "nombre": "Talleres Vilop",
+      "slug": "talleres-vilop-turis-38bc4cb3",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://talleresvilop.lawebdetutaller.com/page/app/request-an-appointment",
+        "https://abiertos.es/talleres-vilop_i39166/servicios/talleres-camiones"
+      ],
+      "nota": "Horario oficial de cita previa y directorio coincidente; otro directorio indica cierre a las 19:00."
+    },
+    {
+      "id": "3e3c4d0c-cd7d-435f-8057-4a09361c30dd",
+      "nombre": "Geo Motors Valencia",
+      "slug": "geo-motors-valencia-torrent-3e3c4d0c",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://geomotorsvalencia.com/",
+        "https://autojam.es/directorio/ficha/geo-motors-valencia-torrent-19215/"
+      ],
+      "nota": "Horario explícito en web oficial de la misma dirección, prevalece sobre directorio discrepante."
+    },
+    {
+      "id": "d1768989-0984-4b9a-a185-86d26467bb50",
+      "nombre": "Burnout Garage",
+      "slug": "burnout-garage-sant-vicent-del-raspeig-san-vicente-del-raspeig-d1768989",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/sant-vicent-del-raspeig-alicante-comunidad-valenciana/burnout--garage-13524283.html",
+        "https://talleresmecanicos.com.es/es-es/i/911-burnout-garage/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/burnout-garage-4753"
+      ],
+      "nota": "Coincidencia de horarios en tres directorios para Ctra. Agost 112; otro directorio muestra dirección y horario discrepantes."
+    }
+  ]
+}
