@@ -1,0 +1,108 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4248,
+    "pendientes": 507
+  },
+  "actualizacion": {
+    "id": "96691026-c68e-4f33-a9b9-0113bf20dfe0",
+    "nombre": "Talleres Medina",
+    "horario": "L-V 07:00–19:00; S 07:00–13:00; D no confirmado",
+    "fuentes": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=Talleres+Medina+Xativa&query_place_id=ChIJtxRr2gKiYQ0RIxAaO4LmEKM",
+        "nota": "Horario recuperado de ficha comercial; domingo no consta."
+      },
+      {
+        "url": "https://www.buscaentuciudad.com/xativa/talleres/",
+        "nota": "Identidad, dirección y teléfono coinciden; no confirma horario."
+      },
+      {
+        "url": "https://pickagarage.com/auto-shops/es/xativa",
+        "nota": "Identidad confirmada."
+      }
+    ]
+  },
+  "pendientes": [
+    [
+      "Talleres Almi",
+      "Sin horario publicado"
+    ],
+    [
+      "Talleres Gival",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Gorriz",
+      "Teléfono localizado, sin horario atribuible"
+    ],
+    [
+      "Talleres Helio Lope",
+      "Sin horario publicado; anuncio de traspaso antiguo"
+    ],
+    [
+      "Talleres Juan Sayago",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Orts",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Raju",
+      "Firmania publica horario completo, pero segunda fuente no lo confirma y otra dirección figura en Páginas Amarillas"
+    ],
+    [
+      "Talleres Torre Fiel",
+      "Sin horario publicado"
+    ],
+    [
+      "Vicente Navarro Campos",
+      "Sin horario corroborado"
+    ],
+    [
+      "Vicente Peña Martín",
+      "Sin horario corroborado"
+    ],
+    [
+      "Francisco Javier Molina García",
+      "Sin horario corroborado"
+    ],
+    [
+      "Servicios Automóviles La Serranía",
+      "Ficha comercial sin horario"
+    ],
+    [
+      "Talleres Torres Ramos",
+      "Ficha comercial sin horario"
+    ],
+    [
+      "Autorep Xàtiva",
+      "Sin horario corroborado"
+    ],
+    [
+      "Taller Multimarca Motor A Punt",
+      "Sin horario corroborado"
+    ],
+    [
+      "Taller QR Automoción",
+      "Ficha comercial indica cierre temporal; horario publicado en directorio no se incorpora"
+    ],
+    [
+      "Taller V12 Xàtiva",
+      "Ficha comercial sin horario y fuentes incompletas"
+    ],
+    [
+      "Alper Mecánica",
+      "Ficha comercial sin horario; directorio municipal confirma dirección"
+    ],
+    [
+      "Aliquan Eu Investiment",
+      "Indicio de baja provisional y clasificación construcción; revisar actividad"
+    ]
+  ],
+  "nota": "Una fuente aporta el horario de Medina y otras confirman identidad, no horario. No se modificaron estados ni Vercel. No se verificó despliegue público."
+}
