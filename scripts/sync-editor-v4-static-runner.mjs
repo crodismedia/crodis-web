@@ -27,3 +27,5 @@ try{
 // Regeneración de cuatro fichas corregidas en auditoría de direcciones coincidentes.
 
 // Regenerar ficha Neumáticos Diago Segarra con enlace oficial Driver Center verificado.
+
+// Regenerar las nueve fichas con horarios oficiales y Auto Palazón con teléfono.
