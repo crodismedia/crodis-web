@@ -1,0 +1,214 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "automoviles-cegarra-alacant-alicante-9ca1498c",
+      "nombre": "Automóviles Cegarra",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:30–20:30 (invierno)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.automoviles-cegarra.com/taller | https://www.paginasamarillas.es/f/alacant-alicante/automoviles-cegarra-s-l-_013258371_000000001.html | https://www.automoviles-cegarra.com/ | https://www.automoviles-cegarra.com/taller | https://guiademicroempresas.es/concesionario/alicante/automoviles-cegarra/"
+    },
+    {
+      "slug": "motauto-alicante-aixam-alacant-alicante-05a77323",
+      "nombre": "Motauto Alicante AIXAM",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:00–20:00; sábado: 10:00–13:00 (horario general)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "10:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.cochessincarnet-alicante.es/nosotros/ | https://www.aixam-pro.es/es/buscar-un-concesionario | https://autojam.es/directorio/ficha/motauto-alicante-aixam-coches-sin-carnet-44179/ | https://www.cylex.es/alicante-alicante-comunidad-valenciana/motauto-alicante-13097338.html | https://www.cochessincarnet-alicante.es/nosotros/"
+    },
+    {
+      "slug": "viking-broog-alacant-alicante-d2929098",
+      "nombre": "Viking Broog",
+      "horario": "Lunes a viernes: 09:00–18:00",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://vikingmotors.es/ | https://alicante10.es/b/viking-broog/ | https://vikingmotors.es/ | https://vikingmotors.es/car-service/ | https://vikingmotors.es/job/job-openings"
+    }
+  ]
+}
