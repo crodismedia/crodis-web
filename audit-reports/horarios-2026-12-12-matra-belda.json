@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "661e4009-24c6-4836-a7f6-fe4042d1d23f",
+      "nombre": "Taller Matra Motor",
+      "slug": "taller-matra-motor-la-nucia-661e4009",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://guiatalleres.com/talleres/taller-matra-motor/",
+        "https://saboritcb.es/taller-matra-motor/"
+      ]
+    },
+    {
+      "id": "a3107cc7-6740-45f5-9980-57cb8bbeeea1",
+      "nombre": "Talleres Belda",
+      "slug": "talleres-belda-llombai-a3107cc7",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/talleres-belda/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-belda-59523"
+      ]
+    }
+  ],
+  "pendientes_revision": [
+    "Gasmocion: horarios discordantes",
+    "Motos Artur: horario de taller publicado en prensa pero no semana completa",
+    "Talleres Ausina: falta segunda fuente de horario",
+    "Gavilà Motors: discrepancia teléfono"
+  ],
+  "despliegue": "no verificado"
+}
