@@ -1,0 +1,196 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "ciao-moto-alicante-alacant-alicante-50117f08",
+      "nombre": "Ciao Moto Alicante",
+      "direccion": "Avenida de Orihuela, 99",
+      "codigo_postal": "03007",
+      "horario": "Lunes a viernes: 08:30–13:30 / 15:00–20:00; sábado: 09:30–13:30 (horario general)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.vespa.com/es_ES/dealer-locator/alicante/ciao-moto-s-l/ | https://www.cylex.es/alicante-alicante-comunidad-valenciana/ciao-moto--s-l-u--14497749.html | https://mototaller.info/ciao-moto-inaugura-nuevo-concesionario-oficial-del-grupo-piaggio-en-alicante/ | https://www.google.com/maps/search/?api=1&query=Ciao%20Moto%20Alicante&query_place_id=ChIJP-acQQA3Yg0RiPdMJ47MQC4 | https://www.vespa.com/es_ES/dealer-locator/alicante/ciao-moto-s-l/",
+      "observaciones": "Horario general del concesionario según ficha pública; horario específico del taller no confirmado. Contacto de servicio oficial: servicio.alicante@ciaomoto.es."
+    },
+    {
+      "slug": "la-talladora-mecanica-alicante-071795c1",
+      "nombre": "La Talladora Mecánica",
+      "direccion": "Calle Doctor Just, 19",
+      "codigo_postal": "03007",
+      "horario": null,
+      "horarios": null,
+      "fuente": "https://www.busqueda-local.es/alicante/la-talladora-mecanica-aY4YvI.html | https://firmania.es/alicante-alicante-comunidad-valenciana/la-talladora-mecanica-354710",
+      "observaciones": "Horario revisado 2026-08-22: no localizado con fuente fiable; dejar pendiente. Sin horario semanal fiable/localizable; revisión global 2026-08-22."
+    },
+    {
+      "slug": "renault-dacia-japemasa-alicante-alacant-alicante-65aa6ef2",
+      "nombre": "Renault Dacia Japemasa Alicante",
+      "direccion": "Avenida de Dénia, 117",
+      "codigo_postal": "03015",
+      "horario": null,
+      "horarios": null,
+      "fuente": "https://concesionario.dacia.es/japemasa-solar-alicante.html | https://myprogram.renault.es/red-adherida | https://www.daciajapemasa.com/concesionarios/alicante/ | https://www.renaultjapemasa.com/concesionarios/alicante/",
+      "observaciones": "Teléfono directo de posventa publicado: 965223934. Horarios oficiales discrepantes (Renault: 07:00–15:00 en tabla; Dacia: 08:00–18:30 en tabla; ambas cabeceras 08:30–18:30). Consultar antes de acudir."
+    },
+    {
+      "slug": "taller-arias-alacant-alicante-9592429c",
+      "nombre": "Taller Arias Alicante",
+      "direccion": "Calle Burgos, 28",
+      "codigo_postal": "03015",
+      "horario": "Lunes a viernes: 09:30–14:00 / 16:30–20:00; sábado: 09:00–14:00",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.autojam.es/directorio/taller-mecanico/alicante/?page=2 | https://pickagarage.com/auto-shops/es/alicante | https://www.google.com/maps/search/?api=1&query=Taller%20Arias%20Alicante&query_place_id=ChIJ10TDOT43Yg0RbR0NigayZ4k | https://www.autojam.es/directorio/taller-mecanico/alicante/?page=2",
+      "observaciones": "Teléfono y especialidad de motos según ficha de mapas; dirección y actividad de taller contrastadas con otros directorios. | Horario según ficha pública coincidente por nombre, teléfono y dirección; confirmar directamente si cambia."
+    }
+  ]
+}
