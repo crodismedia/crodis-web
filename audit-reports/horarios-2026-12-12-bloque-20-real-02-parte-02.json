@@ -1,0 +1,321 @@
+{
+  "fecha": "2026-12-12",
+  "objetivo": 20,
+  "actualizados_en_esta_revision": 5,
+  "acumulado_directo": 10,
+  "estado": "parcial",
+  "recuento": [
+    {
+      "activos": 4755,
+      "pendientes": 557
+    }
+  ],
+  "talleres": [
+    {
+      "id": "13ea3558-c796-4b46-ae53-3102d67da388",
+      "nombre": "Tacógrafos Benejúzar",
+      "ciudad": "Orihuela",
+      "slug": "tacografos-benejuzar-orihuela-13ea3558",
+      "horario": "Lunes a viernes: 09:00–14:00 y 16:00–19:00 (horario de ficha cartográfica). Otra fuente indica cierre a las 20:00; confirmar antes de acudir. Fin de semana cerrado según directorio.",
+      "horarios": null,
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Tac%C3%B3grafos%20Benej%C3%BAzar&query_place_id=ChIJO-CWU72jYw0R-_qdrGXFb-Y",
+        "https://saboritcb.es/tacografos-benejuzar/",
+        "https://talleres-dtcoplus.com/revision-tacografo-comunidad-valenciana/"
+      ],
+      "nota": "Red VDO confirma identidad y teléfono. Divergencia en cierre de tarde entre ficha cartográfica y directorio; se indica expresamente en texto.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "4b4cf212-9d5c-469e-9046-2e45ab906e38",
+      "nombre": "FAZ Auto",
+      "ciudad": "Polop",
+      "slug": "faz-auto-polop-4b4cf212",
+      "horario": "Horario publicado: lunes a viernes de 07:00 a 14:00 y de 15:00 a 19:00; sábado de 07:00 a 14:00. Domingo: consultar. Confirmar antes de acudir.",
+      "horarios": null,
+      "fuentes": [
+        "https://marketingdigitalconnect.com/es/negocio/SwrLfnUYNSmn4RbupykD/faz-auto/",
+        "https://www.artemek.com/polop/talleres"
+      ],
+      "nota": "Anuncio comercial con teléfono y dirección exactos publica horarios; Artemek confirma identidad pero no horas. Una única fuente horaria; domingo no indicado.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "d21c21f0-5ce2-4e57-ab70-1681d6cd23f6",
+      "nombre": "José Alpuente Soriano",
+      "ciudad": "Puçol",
+      "slug": "jose-alpuente-soriano-pucol-d21c21f0",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Talleres%20Alpuente&query_place_id=ChIJmXFxQXBAYA0R6P88mo37u3M",
+        "https://valenciarunner.com/lugar/talleres-alpuente-pucol"
+      ],
+      "nota": "Coinciden ficha cartográfica consultada y guía reciente, incluido viernes; otras guías publican horario diferente. Sin confirmación telefónica.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "d3c7b7be-da65-4ca3-bd27-deac76dddf67",
+      "nombre": "Autos Merlica",
+      "ciudad": "Pilar de la Horadada",
+      "slug": "autos-merlica-pilar-de-la-horadada-d3c7b7be",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Autos%20Merlica&query_place_id=ChIJEZBsLLgOYw0R01ZNu8hJL1w",
+        "https://saboritcb.es/autos-merlica/",
+        "https://mejoresdesguaces.com/autos-merlica-pilar-de-la-horadada/",
+        "https://www.pilardelahoradada.org/areas/comercio/censo/motor/taller-autos-merlica"
+      ],
+      "nota": "Horario general coincidente en ficha cartográfica y dos directorios, aunque podrían derivar de la misma fuente; ayuntamiento confirma actividad de taller y teléfono. GoWork discrepa.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "fa4e983d-20db-4806-b519-36c1c83a7837",
+      "nombre": "Carrosseries Ontinyent S.L.",
+      "ciudad": "Ontinyent",
+      "slug": "carrosseries-ontinyent-s-l-ontinyent-fa4e983d",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Carrosseries%20Ontinyent&query_place_id=ChIJjWAYOlGdYQ0RZEqgmFj0WvQ",
+        "https://www.cylex.es/ontinyent/carrosseries-ontinyent-s-l--11696579.html"
+      ],
+      "nota": "Horario de la ficha cartográfica con teléfono y dirección exactos. Cylex confirma identidad, no horarios. Una sola fuente horaria.",
+      "resultado": "actualizado"
+    }
+  ],
+  "incidencias": [
+    {
+      "nombre": "TJ's British Auto Repair Centre",
+      "nota": "Un directorio indica cierre permanente, sin confirmación suficiente para desactivar.",
+      "fuente": "https://www.top-rated.online/cities/Pilar%2Bde%2Bla%2BHoradada/place/p/6082101/TJ%27S%2BBritish%2BAuto%2BRepair%2BCenter"
+    },
+    {
+      "nombre": "Talleres R.G.",
+      "nota": "24 h de grúa y emergencias, no horario de taller."
+    },
+    {
+      "nombre": "Talleres Mector",
+      "nota": "Web propia describe maquinaria industrial, revisar elegibilidad del directorio."
+    }
+  ]
+}
