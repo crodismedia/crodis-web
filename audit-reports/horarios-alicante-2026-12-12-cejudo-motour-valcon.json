@@ -1,0 +1,130 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "motour-servicio-tecnico-alicante-40770081",
+      "nombre": "Motour Servicio Técnico",
+      "direccion": "Calle Pólux, 29, bajo",
+      "horario": "Lunes a viernes: 09:30–14:00; tardes y fin de semana consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.motosmotour.es/servicio-tecnico/ | https://www.motosmotour.es/contacto/ | https://mejor.es/%40motour-servicio-tecnico-talleres/ | https://alicante10.es/b/motour-servicio-tecnico-talleres/ | https://www.motosmotour.es/contacto/"
+    },
+    {
+      "slug": "talleres-cejudo-alacant-alicante-2426d5af",
+      "nombre": "Talleres Cejudo",
+      "direccion": "Calle Teulada, 60",
+      "horario": "Lunes a viernes: 08:00–15:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://guiademecanicos.es/empresas/talleres-cejudo-alicante/ | https://localitybiz.es/comunidad-valenciana/accesorios-de-auto-en-teulada | https://guiatalleres.com/talleres/talleres-cejudo/ | https://alicantetop.com/talleres-cejudo/ | https://localitybiz.es/24354028/talleres-cejudo-alicante-alacant"
+    },
+    {
+      "slug": "valcon-carroceria-s-l-alicante-75ff5d37",
+      "nombre": "Valcon Carrocería S.L.",
+      "direccion": "Calle Rosa de los Vientos, 9, Polígono Babel",
+      "horario": null,
+      "horarios": null,
+      "fuente": "https://www.cylex.es/alicante-alicante-comunidad-valenciana/talleres-mec%C3%A1nicos/?p=5 | https://www.einforma.com/informacion-empresa/valcon-carroceria | https://cincodias.elpais.com/directorio-empresas/empresa/7260402/valcon-carroceria"
+    }
+  ]
+}
