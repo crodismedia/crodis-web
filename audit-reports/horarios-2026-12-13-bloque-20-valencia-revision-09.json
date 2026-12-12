@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4230,
+    "pendientes": 525
+  },
+  "actualizacion": {
+    "id": "5c1b2d85-7d38-488a-9a6c-30b9480a75af",
+    "nombre": "Automoción Yago",
+    "horario": "L-V 08:30–14:00 y 16:00–19:30; S-D cerrado",
+    "fuentes": [
+      "https://www.todoenlaces.com/automocion-yago/",
+      "https://coparking.ch/es/Spain/taller-reparacion-coches/automocion-yago-59816"
+    ],
+    "nota": "Coinciden horario y dirección; teléfono distinto en Todoenlaces. Segunda fuente consultada mediante fragmento indexado; web propia inaccesible."
+  },
+  "pendientes": [
+    [
+      "Talleres Araujo",
+      "No se corroboró horario"
+    ],
+    [
+      "Antonio Llorca Pablo",
+      "Páginas Amarillas sin horario confirmado"
+    ],
+    [
+      "Valero Quiles Juan Luis",
+      "No se recuperó horario completo"
+    ],
+    [
+      "Motos Victor",
+      "No se recuperó horario"
+    ],
+    [
+      "Amoroso Gómez Moya",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Taller Salvador Campos",
+      "Dirección discrepante"
+    ],
+    [
+      "Vicente Chirivella Farinós",
+      "Sin horario confirmado"
+    ],
+    [
+      "Tempra Motors",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Almela y Giner",
+      "Dirección 22/26 y horario no corroborado"
+    ],
+    [
+      "Fernando Diego Tormos",
+      "Sin horario corroborado"
+    ],
+    [
+      "Taller Diego",
+      "Posible coincidencia de dirección con Fernando Diego Tormos; teléfonos distintos"
+    ],
+    [
+      "Talleres Luis",
+      "Una fuente antigua indica L-V 09:00–18:00 y sábado 09:00–13:00; falta corroboración"
+    ],
+    [
+      "Talleres Sancho",
+      "Sin horario confirmado"
+    ],
+    [
+      "Talleres Guerra",
+      "Sin horario confirmado; homónimos de otras provincias"
+    ],
+    [
+      "Automóviles y Talleres Luvi",
+      "Teléfono discrepante; sin horario corroborado"
+    ],
+    [
+      "Radiadores Levantinos",
+      "Una fuente indica 08:00–18:00; no corroborado"
+    ],
+    [
+      "Restura Car Valencia",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Fusionval",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Tuauto",
+      "Horario incompleto y dirección discrepante en directorios"
+    ]
+  ],
+  "nota": "Sin cambios directos en Vercel ni comprobación pública. Varias páginas inaccesibles. El registro del bloque 08 no fue confirmado antes de la interrupción anterior."
+}
