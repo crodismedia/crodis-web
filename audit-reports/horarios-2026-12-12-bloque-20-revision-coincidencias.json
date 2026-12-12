@@ -1,0 +1,167 @@
+{
+  "fecha": "2026-12-12",
+  "revisados": 20,
+  "actualizados": 0,
+  "criterio": "No transferir horarios de otra sede ni datos contradictorios",
+  "candidatos": [
+    {
+      "nombre": "Manzaneda Herrera",
+      "estado": "pendiente",
+      "motivo": "No se corroboró horario en el establecimiento exacto",
+      "fuentes": [
+        "https://www.cylex.es/alboraya/taller%2Bde%2Breparaci%C3%B3n%2Bde%2Bautom%C3%B3viles-2.html"
+      ]
+    },
+    {
+      "nombre": "Taller Stolz",
+      "estado": "pendiente",
+      "motivo": "Horario recuperado corresponde a un taller de Valencia, no Bétera",
+      "fuentes": [
+        "https://www.cylex.es/betera/talleres-mec%C3%A1nicos/",
+        "https://www.cylex.es/valencia/talleres-stolz-13734738.html"
+      ]
+    },
+    {
+      "nombre": "Carrocerías Arenal",
+      "estado": "pendiente",
+      "motivo": "Registro externo no facilita horario",
+      "fuentes": [
+        "https://carfy.es/talleres/castellon/castellon-de-la-plana-castello-de-la-plana/carrocerias-arenal-s-l-6551"
+      ]
+    },
+    {
+      "nombre": "Guzmán Albiol",
+      "estado": "pendiente",
+      "motivo": "No se corroboró horario; revisar actividad",
+      "fuentes": [
+        "https://www.cylex.es/castellon-de-la-plana/sector-naval-y-mar%C3%ADtimo/"
+      ]
+    },
+    {
+      "nombre": "Gómez Piquer y Otro",
+      "estado": "pendiente",
+      "motivo": "No se localizó fuente coincidente",
+      "fuentes": []
+    },
+    {
+      "nombre": "Talleres Sayfer",
+      "estado": "pendiente",
+      "motivo": "Directorios lo clasifican como carpintería metálica; revisar actividad",
+      "fuentes": [
+        "https://www.cylex.es/la-pobla-de-farnals/carpinteros-y-carpinter%C3%ADas/"
+      ]
+    },
+    {
+      "nombre": "José Vicente Martínez Lladosa",
+      "estado": "pendiente",
+      "motivo": "Identidad localizada, horario no corroborado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/a/servicio-de-reparacion-del-coche/valencia/mogente-moixent/"
+      ]
+    },
+    {
+      "nombre": "Tecnomotor Oropesa",
+      "estado": "pendiente",
+      "motivo": "Horario Google coincide con otra dirección y teléfono; Cylex del teléfono correcto discrepa",
+      "fuentes": [
+        "https://www.cylex.es/oropesa-del-mar/tecno-motor-11491300.html",
+        "https://concesionario.directoriogratis.es/tecnomotor/"
+      ]
+    },
+    {
+      "nombre": "Taller Mecánico Requena N-III",
+      "estado": "pendiente",
+      "motivo": "Identidad ambigua; varios talleres en carretera",
+      "fuentes": []
+    },
+    {
+      "nombre": "Talleres El Romeral Requena",
+      "estado": "pendiente",
+      "motivo": "Identidad ambigua; varios talleres en polígono",
+      "fuentes": []
+    },
+    {
+      "nombre": "Crespo Martí Chapa y Pintura",
+      "estado": "pendiente",
+      "motivo": "Horario recuperado corresponde a Sueca y otro teléfono",
+      "fuentes": [
+        "https://talleraqui.com/p/talleres-crespo-martichapa-y-pintura-3529"
+      ]
+    },
+    {
+      "nombre": "Mecánica Motor Talleres Sollana",
+      "estado": "pendiente",
+      "motivo": "Empresa marcada inactiva en directorio mercantil, revisar",
+      "fuentes": [
+        "https://www.iberinform.es/empresa/1366867/mecanica-motor-talleres-sollana"
+      ]
+    },
+    {
+      "nombre": "Fernando Ribeiro",
+      "estado": "pendiente",
+      "motivo": "Identidad en directorio, horario sin corroborar",
+      "fuentes": [
+        "https://www.paginasamarillas.es/a/chapista/valencia/valencia/"
+      ]
+    },
+    {
+      "nombre": "Auto Dehesa Peugeot",
+      "estado": "pendiente",
+      "motivo": "Horarios incompatibles en directorios",
+      "fuentes": [
+        "https://www.cylex.es/dehesa-de-campoamor/auto-dehesa-s-l-11495810.html",
+        "https://saboritcb.es/auto-dehesa-s-l/"
+      ]
+    },
+    {
+      "nombre": "Autoespadan Renault Segorbe",
+      "estado": "pendiente",
+      "motivo": "Horario oficial 08:30–13:30 y 15:30–18:30; directorios discrepan y no se distingue taller de ventas",
+      "fuentes": [
+        "https://www.autoespadan.com/concesionarios/segorbe-castellon/",
+        "https://www.paginasamarillas.es/f/segorbe/autoespadan-s-l-l-_222038440_000000001.html"
+      ]
+    },
+    {
+      "nombre": "Automoción Antón Suzuki Elche",
+      "estado": "pendiente",
+      "motivo": "Horario específico de taller sin corroborar",
+      "fuentes": [
+        "https://automocionanton.redsuzuki.es/concesionario-suzuki-contacto"
+      ]
+    },
+    {
+      "nombre": "Automóviles Crespo Ford Orihuela",
+      "estado": "pendiente",
+      "motivo": "Horario específico de taller sin corroborar",
+      "fuentes": [
+        "https://tugarajevirtual.com/talleres/alicante/orihuela/concesionario-oficial-ford-orihuela-automoviles-crespo-aucresa"
+      ]
+    },
+    {
+      "nombre": "Móvil Amorós Renault Villena",
+      "estado": "pendiente",
+      "motivo": "Horario de taller no corroborado; web de citas tiene otro teléfono",
+      "fuentes": [
+        "https://www.daciamovilamoros.es/cita-previa/"
+      ]
+    },
+    {
+      "nombre": "Peumóvil Peugeot Dénia",
+      "estado": "pendiente",
+      "motivo": "Horario de taller localizado en noticia de 2020, insuficiente para confirmar actualidad",
+      "fuentes": [
+        "https://www.denia.com/estos-son-los-comercios-de-denia-com-que-han-reanudado-sus-servicios/"
+      ]
+    },
+    {
+      "nombre": "Talleres Parodi Biar",
+      "estado": "pendiente",
+      "motivo": "Coincidencia telefónica con taller de Villena; ubicación requiere revisión",
+      "fuentes": [
+        "https://www.talleresparodi.es/c%C3%B3mo-llegar/",
+        "https://www.cylex.es/villena/talleres-parodi-s-l--10974902.html"
+      ]
+    }
+  ]
+}
