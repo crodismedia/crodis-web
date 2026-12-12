@@ -1,0 +1,318 @@
+{
+  "municipio": "Castellón de la Plana",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "motocircuit-castellon-castello-de-la-plana-29325df3",
+      "nombre": "Motocircuit Castellón",
+      "horario": "Lunes a viernes: 08:30–13:30 / 15:30–19:00; fin de semana consultar (horario general; consultar taller)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://motocircuitcastellon.com/ | https://www.honda.es/motorcycles/concesionarios/S41263.html | https://motocircuitcastellon.com/contacto/ | https://www.waze.com/es/live-map/directions/es/vc/castello-de-la-plana/motocircuit-castellon-or-concesionario-oficial-honda-or-venta-y-reparacion-de-motocicletas-nuevas-y-usadas?to=place.ChIJCbEWoKIAYA0RawSlLCyLp_M",
+      "observaciones": "Contacto de web propia y red oficial Honda; sin llamada. | Horario general publicado en web propia; Waze indica 08:00–14:00, no confirmado específicamente para taller. Fin de semana no confirmado."
+    },
+    {
+      "slug": "motodonia-castellon-castello-de-la-plana-1938ca93",
+      "nombre": "Motodonia Castellón",
+      "horario": "Lunes a viernes: 09:00–13:30 / 15:30–19:00; fin de semana consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://motodonia.com/taller-de-motos-en-castellon/ | https://moto.suzuki.es/concesionarios | https://www.vespa.com/es_ES/dealer-locator/castell%C3%B3n/motodonia-s-l-1/ | https://motodonia.com/kove-motos/450-rally-2026/ | https://motodonia.com/fantic-valencia/xx-125/",
+      "observaciones": "Sustituye referencia antigua Mototres en listado rival; web y fabricante confirman. | Horario de la sede Castellón publicado en dos páginas de la web oficial; fin de semana no confirmado."
+    },
+    {
+      "slug": "motos-talleres-victor-castello-de-la-plana-29d2c8ac",
+      "nombre": "Motos Talleres Víctor",
+      "horario": "Lunes a viernes: 08:30–13:30 / 16:00–20:00; sábado y domingo cerrado (confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.talleresvictor.com/contacto | https://www.fb-mondial.es/es/Concesionarios.html | https://www.peris.es/particulares/seguro-de-motos/talleres-oficiales-kymco/ | https://firmania.es/castellon-de-la-plana/motos-talleres-v%C3%ADctor-710103 | https://guiademicroempresas.es/concesionario/castellon/motos-talleres-victor/ | https://www.talleresvictor.com/contacto",
+      "observaciones": "Web oficial y red de concesionarios coinciden. Sin llamada. | Horario semanal coincidente en dos directorios; cierre de fin de semana según Firmania; web propia confirma identidad, no horario."
+    },
+    {
+      "slug": "motoservicio-castellon-castello-de-la-plana-56e916fa",
+      "nombre": "Motoservicio Castellón",
+      "horario": "Lunes a viernes: 08:00–13:30 / 16:30–19:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.motoserviciocastellon.com/contacto | https://www.paginasamarillas.es/f/castello-de-la-plana/motoservicio-castellon_228842829_000000001.html | https://www.empresia.es/empresa/motoservicio-la-plana-castellon/ | https://www.motoserviciocastellon.com/contacto | https://coparking.ch/es/Spain/taller-reparacion-coches/motoservicio-castellon-21581",
+      "observaciones": "Teléfono y CP según web propia; otros directorios mantienen CP 12004 y teléfono antiguo. La sociedad antigua está extinguida, pero existe actividad comercial con web actual. | Horario oficial del taller corroborado por Coparking; se prioriza sobre otros directorios discrepantes."
+    }
+  ]
+}
