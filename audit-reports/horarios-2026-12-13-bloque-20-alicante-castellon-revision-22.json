@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4291,
+    "pendientes": 464
+  },
+  "actualizacion": {
+    "id": "08f59db2-6eaa-44ce-91ac-f70b36e7b49c",
+    "nombre": "Motos José Camus",
+    "horario": "L-V 07:00–17:00; S-D cerrado; confirmar antes de acudir",
+    "fuentes": [
+      "https://www.cylex.es/villena/motos-jose-camus-13734067.html",
+      "https://tucomerciolocal.com/villena/reparaciones/motos-jose-camus"
+    ],
+    "nota": "Coinciden nombre, calle, número y horario; segundo directorio publica móvil distinto. No se modificó teléfono. Posible origen común."
+  },
+  "pendientes_alicante": [
+    [
+      "Eugenio Motor",
+      "No se recuperó horario específico"
+    ],
+    [
+      "OC Garage Services",
+      "Artemek sin horario"
+    ],
+    [
+      "Talleres Torre Luz",
+      "Sociedad extinguida según eInforma; actividad física pendiente de verificar"
+    ],
+    [
+      "Gandiauto El Rubial",
+      "Directorio polígono confirma identidad, sin horario; otra dirección en Saborit"
+    ],
+    [
+      "Taller Galeno",
+      "Carfy y Tu Comercio Local sin horario"
+    ],
+    [
+      "Servicios Fiat Lancia y Alfa Romeo Xàbia",
+      "Páginas Amarillas confirma identidad, sin horario"
+    ],
+    [
+      "Automociones Bisquert",
+      "Sin horario detallado corroborado"
+    ],
+    [
+      "Vengut Cardona Juan José",
+      "Autingo sin horario semanal corroborado"
+    ]
+  ],
+  "pendientes_castellon": [
+    [
+      "Talleres Opel Ferreres Gimena",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Repris Talleres",
+      "Coinciden dirección y teléfono; sin horario"
+    ],
+    [
+      "Talleres Montañana",
+      "Cylex sin horario visible; número de calle distinto"
+    ],
+    [
+      "Tren 21",
+      "Horario hallado corresponde a compraventa con teléfono y dirección distintos"
+    ],
+    [
+      "Talleres Domínguez",
+      "Ficha inaccesible; horario sin corroborar"
+    ],
+    [
+      "Electroinyección Garbi",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Auto Albalate",
+      "Carfy sin horario"
+    ],
+    [
+      "José Manuel Bueno Lores",
+      "Sin horario corroborado"
+    ],
+    [
+      "Manuel Fernández Robledo",
+      "Sin horario corroborado"
+    ],
+    [
+      "Talleres Carlos Salinas",
+      "QDQ sin horario detallado"
+    ],
+    [
+      "Soliva Talleres",
+      "Fuentes sin horario corroborado o inaccesibles"
+    ]
+  ],
+  "cursor_siguiente": {
+    "provincia": "Castellón/Castelló",
+    "ciudad": "Benicàssim/Benicasim",
+    "nombre": "Soliva Talleres"
+  },
+  "nota": "Sin modificaciones directas en Vercel ni comprobación pública. Incremento global incluye otros procesos. No se desactivan fichas por indicios mercantiles."
+}
