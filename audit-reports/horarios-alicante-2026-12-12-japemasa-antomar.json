@@ -1,0 +1,174 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "martinez-rayos-antonio-alicante-5c6282af",
+      "nombre": "Martínez Rayos Antonio",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:30–19:30; sábado y domingo cerrado (consultar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "web": "https://reparacionesantomar.lawebdetutaller.com/",
+      "nombres_alternativos": [
+        "Reparaciones Antomar"
+      ],
+      "fuente": "https://www.mitallerdeconfianza.es/martinez-rayos-antonio/ | https://reparacionesantomar.lawebdetutaller.com/ | https://encuentre-abierto.es/alicante-alicante-comunidad-valenciana/reparaciones-antomar-971293"
+    },
+    {
+      "slug": "renault-dacia-japemasa-alicante-alacant-alicante-65aa6ef2",
+      "nombre": "Renault Dacia Japemasa Alicante",
+      "horario": "Lunes a viernes: 08:00–13:30 / 14:30–17:30; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "17:30",
+              "apertura": "14:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "web": "https://concesionario.dacia.es/japemasa-solar-alicante.html",
+      "nombres_alternativos": [],
+      "fuente": "https://concesionario.dacia.es/japemasa-solar-alicante.html | https://myprogram.renault.es/red-adherida | https://www.daciajapemasa.com/concesionarios/alicante/ | https://www.renaultjapemasa.com/concesionarios/alicante/ | https://www.renaultjapemasa.com/concesionarios/alicante/ | https://www.daciajapemasa.com/concesionarios/alicante/"
+    }
+  ]
+}
