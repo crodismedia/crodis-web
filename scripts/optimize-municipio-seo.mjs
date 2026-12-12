@@ -344,3 +344,96 @@ function normalizeWorkshopStructuredData(){
  console.log("SCHEMA VALIDATION SUMMARY "+JSON.stringify({audited:urls.length,staticFiles:staticFiles.length,stats,examples}));
 }
 normalizeWorkshopStructuredData();
+
+
+function improveWorkshopPage(html){
+  const locate=(id)=>{
+    const re=new RegExp("<div\\b[^>]*\\bid\\s*=\\s*[\"']"+id+"[\"'][^>]*>","gi");
+    const matches=[...html.matchAll(re)];
+    if(matches.length!==1)return null;
+    const start=matches[0].index;
+    const tags=/<\/?div\b[^>]*>/gi;
+    tags.lastIndex=start;
+    let depth=0,m;
+    while((m=tags.exec(html))){
+      depth+=m[0][1]==="/"?-1:1;
+      if(depth===0)return {start,end:tags.lastIndex,block:html.slice(start,tags.lastIndex)};
+    }
+    return null;
+  };
+  if(html.includes('id="tm-horario-estado"'))return {html,kind:"existing"};
+  const photo=locate("taller-foto"),actions=locate("taller-acciones");
+  if(!photo||!actions||!/<\/body\s*>/i.test(html)||!/<article\b[^>]*\bid\s*=\s*["']ficha-taller["']/i.test(html))return {html,kind:"unsupported"};
+  const badge='<p id="tm-horario-estado" role="status" style="display:inline-block;margin:8px 0 2px;padding:7px 12px;border-radius:20px;font-size:0.9rem;font-weight:650;background:#edf0f3;color:#344054">Horario sin confirmar</p>\n';
+  let out=html;
+  if(actions.start>photo.start){
+    out=html.slice(0,photo.start)+badge+actions.block+"\n"+html.slice(photo.start,actions.start)+html.slice(actions.end);
+  }else{
+    out=html.slice(0,actions.start)+badge+html.slice(actions.start);
+  }
+  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261212-1"></script>\n</body>');
+  return {html:out,kind:"updated"};
+}
+function workshopStatus(){
+  "use strict";
+  const badge=document.getElementById("tm-horario-estado");
+  if(!badge)return;
+  const dayNames=["domingo","lunes","martes","miercoles","jueves","viernes","sabado"];
+  const fold=s=>s.trim().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  const schedule=new Map();
+  const time=(h,m)=>Number(h)*60+Number(m);
+  const rows=document.querySelectorAll("#ficha-taller dl.taller-horario-visible dt");
+  let valid=rows.length===7;
+  for(const dt of rows){
+    const day=dayNames.indexOf(fold(dt.textContent));
+    const dd=dt.nextElementSibling;
+    if(day<0||schedule.has(day)||!dd||dd.tagName!=="DD"){valid=false;break;}
+    const value=fold(dd.textContent),intervals=[];
+    if(value!=="cerrado"){
+      for(const item of value.split(/\s+y\s+/)){
+        const pair=item.match(/^([01]\d|2[0-3]):([0-5]\d)\s*[-–—]\s*([01]\d|2[0-4]):([0-5]\d)$/);
+        if(!pair||(pair[3]==="24"&&pair[4]!=="00")){valid=false;break;}
+        const a=time(pair[1],pair[2]),b=time(pair[3],pair[4]);
+        if(a===b){valid=false;break;}
+        intervals.push([a,b]);
+      }
+    }
+    schedule.set(day,intervals);
+  }
+  if(!valid||schedule.size!==7){badge.textContent="Horario sin confirmar";return;}
+  const formatter=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+  function update(){
+    const parts=Object.fromEntries(formatter.formatToParts(new Date()).map(x=>[x.type,x.value]));
+    const day=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(parts.weekday);
+    if(day<0)return;
+    const now=time(parts.hour,parts.minute);
+    const open=schedule.get(day).some(([a,b])=>now>=a&&(b<a||now<b))||schedule.get((day+6)%7).some(([a,b])=>b<a&&now<b);
+    const text=open?"● Abierto ahora":"● Cerrado ahora";
+    if(badge.textContent!==text)badge.textContent=text;
+    badge.style.background=open?"#dcfce7":"#fee2e2";
+    badge.style.color=open?"#166534":"#991b1b";
+    badge.title="Según el horario semanal publicado. Puede variar en festivos.";
+  }
+  update();
+  setInterval(update,30000);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)update();});
+}
+function buildWorkshopExperience(){
+ const root=process.cwd();
+ const urls=[...fs.readFileSync(path.join(root,"sitemap-talleres.xml"),"utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+ const stats={updated:0,existing:0,unsupported:0},pending=[],unsupported=[];
+ for(const url of urls){
+  const file=path.join(root,new URL(url).pathname.slice(1),"index.html");
+  const html=fs.readFileSync(file,"utf8"),result=improveWorkshopPage(html);
+  stats[result.kind]++;
+  if(result.kind==="unsupported"){if(unsupported.length<10)unsupported.push(url);continue;}
+  if(improveWorkshopPage(result.html).html!==result.html)throw Error("Non-idempotent workshop experience "+url);
+  if(result.html!==html)pending.push({file,html:result.html});
+ }
+ if(!process.argv.includes("--dry-run")){
+  fs.writeFileSync(path.join(root,"js","tm-horario-estado.js"),"("+workshopStatus.toString()+")();\n","utf8");
+  for(const p of pending)fs.writeFileSync(p.file,p.html,"utf8");
+ }
+ console.log("WORKSHOP EXPERIENCE SUMMARY "+JSON.stringify({audited:urls.length,...stats,unsupportedExamples:unsupported}));
+}
+buildWorkshopExperience();
