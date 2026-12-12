@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "a44a65dd-24f0-4e0b-adc2-0ca4524d0bee",
+      "nombre": "Talleres Leivi S.L.",
+      "slug": "talleres-leivi-s-l-valencia-a44a65dd",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/talleres-leivi-plancha-y-pintura-sl/",
+        "https://www.todosbiz.es/talleres-leivi-plancha-y-pintura-sl-963-61-13-71",
+        "https://www.autingo.es/taller-mecanico/valencia/valencia/talleres-leivi-plancha-y-pintura-sl"
+      ]
+    }
+  ]
+}
