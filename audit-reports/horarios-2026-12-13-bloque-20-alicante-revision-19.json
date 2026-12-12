@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-13",
+  "candidatos": 20,
+  "actualizados_directamente": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4278,
+    "pendientes": 477
+  },
+  "actualizacion": {
+    "id": "f7364a26-20d2-430c-b661-a0a4d25b8770",
+    "nombre": "Proauto Mutxamel",
+    "horario": "L-V 08:00–13:30 y 16:00–19:00; S-D cerrado",
+    "fuentes": [
+      "https://saboritcb.es/proauto-mutxamel/",
+      "https://coparking.ch/es/Spain/taller-reparacion-coches/proauto-mutxamel-4055"
+    ],
+    "nota": "Coinciden horario y dirección; teléfono confirmado en primera fuente. Posible origen común de los datos."
+  },
+  "pendientes": [
+    "Víctor Saavedra Morilla",
+    "Tallers La Torruana",
+    "Neumáticos S. Roca",
+    "Taller Electromecánica Poble Nou",
+    "Taller La Torreta",
+    "Miguel Pérez Más",
+    "CTO IT Teller",
+    "Luis Torres Lorente",
+    "Antonio Ramón Alzamora Berenguer",
+    "Jomafer Taller Móvil",
+    "Neumáticos Monóvar",
+    "De Ree Gerrit",
+    "Diego Sánchez Cayuela",
+    "Taller de Electricidad German",
+    "Juan García Legaz",
+    "Móvil Amorós Renault",
+    "Talleres Pizarro",
+    "Truckhouse",
+    "Agustín Garrido"
+  ],
+  "alertas": [
+    {
+      "nombre": "Agustín Garrido",
+      "nota": "Iberinform indica sociedad inactiva; verificar actividad física",
+      "fuente": "https://www.iberinform.es/empresa/1207069/agustin-garrido"
+    },
+    {
+      "nombre": "CTO IT Teller",
+      "nota": "Directorio comercial corresponde a dirección de Torrevieja; no trasladar horario",
+      "fuente": "https://saboritcb.es/cto-it-teller/"
+    }
+  ],
+  "nota": "Búsquedas preliminares del bloque; 19 candidatos sin horario doblemente corroborado. Varias páginas inaccesibles. Sin modificaciones directas en Vercel ni comprobación pública. Incremento global incluye otros procesos."
+}
