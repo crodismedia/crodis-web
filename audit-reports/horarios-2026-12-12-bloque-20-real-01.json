@@ -1,0 +1,755 @@
+{
+  "fecha": "2026-12-12",
+  "objetivo": 20,
+  "actualizados_en_esta_revision": 8,
+  "estado": "parcial",
+  "recuento": [
+    {
+      "activos": 4755,
+      "pendientes": 593
+    }
+  ],
+  "talleres": [
+    {
+      "id": "16f5b313-3409-4c08-8614-2cb504e37e07",
+      "nombre": "Rectificados Pellicer",
+      "ciudad": "Alzira",
+      "slug": "rectificados-pellicer-alzira-16f5b313",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "18:30",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.rectificadospellicervalencia.com/contacto/"
+      ],
+      "nota": "Horario publicado en web oficial de la sede.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "22832c8a-6e4a-4e32-94d6-0b16f4852320",
+      "nombre": "Taller Rives Auto",
+      "ciudad": "Crevillent",
+      "slug": "taller-rives-auto-crevillent-22832c8a",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:30",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Taller%20Rives%20Auto&query_place_id=ChIJaw0C8LG5Yw0RGUiFPWH0NBs",
+        "https://tucomerciolocal.com/crevillent/talleres/taller-rives-auto"
+      ],
+      "nota": "Horario regular de ficha cartográfica y directorio reciente; otros directorios indican sábado abierto.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "2ba00543-d24e-4a17-afe1-cf63132b4ce2",
+      "nombre": "Taller JV Motors",
+      "ciudad": "Catarroja",
+      "slug": "taller-jv-motors-catarroja-2ba00543",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Taller%20JV%20Motors&query_place_id=ChIJYyNDOA9NYA0RaaC2Bc7vDzU",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-jv-motors-58959",
+        "https://talleresblancocarballo.es/taller-jv-motors/"
+      ],
+      "nota": "Ficha cartográfica y directorio concordantes; otro directorio discrepa.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "3232ac29-2273-4031-8c19-27b63b9fb211",
+      "nombre": "Autoagro",
+      "ciudad": "Alfarb",
+      "slug": "autoagro-alfarb-3232ac29",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://autoagro34.wixsite.com/misitio/contato-1"
+      ],
+      "nota": "Horario de la web oficial; un directorio indica cierre a las 19:30.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "387b19e0-1827-4915-bf6d-69e978c284d8",
+      "nombre": "Neumáticos Carlos Miras",
+      "ciudad": "Crevillent",
+      "slug": "neumaticos-carlos-miras-crevillent-387b19e0",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Neum%C3%A1ticos%20Carlos%20Miras&query_place_id=ChIJySZphWy5Yw0RJkPpG1FQiD0",
+        "https://saboritcb.es/neumaticos-carlos-miras/"
+      ],
+      "nota": "Semana completa coincidente y teléfono/dirección exactos.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "514fddb9-53e2-4f81-a327-3babc0c1bdeb",
+      "nombre": "Auto Dehesa Peugeot",
+      "ciudad": "Orihuela",
+      "slug": "auto-dehesa-peugeot-orihuela-514fddb9",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/dehesa-de-campoamor/auto-dehesa-s-l-11495810.html",
+        "https://saboritcb.es/auto-dehesa-s-l/",
+        "https://redcomercial.peugeot.es/autodehesa/contacto/"
+      ],
+      "nota": "Horario general del establecimiento, no se distingue sección de taller; identidad oficial contrastada.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "a3f55f10-fd27-4b35-8392-c93311a668d8",
+      "nombre": "Zone Lujo Cars",
+      "ciudad": "Catral",
+      "slug": "zone-lujo-cars-catral-a3f55f10",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/taller-zone-lujo-cars/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-zone-lujo-cars-3400"
+      ],
+      "nota": "Coincidencia de horario y sede.",
+      "resultado": "no modificado por esta operación"
+    },
+    {
+      "id": "bc76b856-9d40-44ed-bb02-0d0c46a1cad4",
+      "nombre": "Talleres Autocapsa",
+      "ciudad": "Catarroja",
+      "slug": "talleres-autocapsa-catarroja-bc76b856",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Talleres%20Autocapsa&query_place_id=ChIJ2-YJMCJMYA0R-1r6IfZR4iM",
+        "https://firmania.es/catarroja-valencia/talleres-autocapsa-1124079",
+        "https://guiatalleres.com/talleres/talleres-autocapsa/"
+      ],
+      "nota": "Se prioriza ficha cartográfica y Firmania frente a discrepancia antigua de viernes.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "e5ad9ef0-95f2-4c32-8220-ffa5b66e0457",
+      "nombre": "Crevicotxe",
+      "ciudad": "Crevillent",
+      "slug": "crevicotxe-crevillent-e5ad9ef0",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.google.com/maps/search/?api=1&query=Crevicotxe&query_place_id=ChIJcdCeUeC5Yw0R5qDf6bziGM8",
+        "https://saboritcb.es/crevicotxe-especialista-seat-audi-vw-y-skoda/",
+        "https://nexomecanico.es/alicante/crevillent/crevicotxe-especialista-seat-audi-vw-y-skoda/"
+      ],
+      "nota": "Se priorizan ficha cartográfica y fuentes coincidentes en número 5.",
+      "resultado": "actualizado"
+    }
+  ]
+}
