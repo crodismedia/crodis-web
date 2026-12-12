@@ -221,3 +221,126 @@ function buildInternalLinks(results) {
 
 buildInternalLinks(results);
 console.log("Municipal SEO validated: "+results.length+" pages, "+results.reduce((a,r)=>a+r.count,0)+" workshop cards, "+results.filter(r=>!r.count).length+" empty municipalities.");
+
+
+function normalizeWorkshopStructuredData(){
+ const root=process.cwd(),origin="https://www.tallermap.es";
+ const sitemap=fs.readFileSync(path.join(root,"sitemap-talleres.xml"),"utf8");
+ const urls=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+ const stats={},examples={},pending=[];
+ const inc=(k,detail)=>{stats[k]=(stats[k]||0)+1;if(detail&&(examples[k]||=[]).length<8)examples[k].push(detail)};
+ const attr=(s,k)=>{let a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?(a[2]??a[3]??a[4]):""};
+ const norm=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){let n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m}).replace(/\s+/g," ").trim();
+ const strip=s=>norm(String(s??"").replace(/<[^>]*>/g,""));
+ const fold=s=>norm(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+ const phone=s=>{let p=norm(s).replace(/^tel:/i,"").replace(/[\s().-]/g,"");if(/^00\d{8,15}$/.test(p))p="+"+p.slice(2);if(/^[6789]\d{8}$/.test(p))p="+34"+p;else if(/^34[6789]\d{8}$/.test(p))p="+"+p;return /^\+[1-9]\d{7,14}$/.test(p)?p:"";};
+ const time=/^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/;
+ const days=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+ const schemaBlocks=html=>[...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)].map(m=>({block:m[0],opening:m[0].match(/^<script\b[^>]*>/i)[0]})).filter(x=>attr(x.opening,"type").toLowerCase()==="application/ld+json");
+ const type=(n,t)=>[n?.["@type"]].flat().includes(t);
+ const parse=x=>JSON.parse(x.block.slice(x.opening.length,x.block.lastIndexOf("</")));
+ const pack=(opening,n)=>opening+JSON.stringify(n).replace(/</g,"\\u003c")+"</script>";
+ function fix(html,url,record){
+  const bump=(k,detail)=>{if(record)inc(k,detail)};
+  const route=new URL(url).pathname;
+  const blocks=schemaBlocks(html);
+  if(blocks.length!==2)throw Error(route+": expected two JSON-LD blocks");
+  const parsed=blocks.map(x=>({...x,data:parse(x)}));
+  const biz=parsed.find(x=>type(x.data,"AutoRepair")||type(x.data,"AutomotiveBusiness")||type(x.data,"AutoDealer")||type(x.data,"AutoPartsStore")||type(x.data,"AutoBodyShop")||type(x.data,"LocalBusiness")||type(x.data,"Store"));
+  const crumb=parsed.find(x=>type(x.data,"BreadcrumbList"));
+  if(!biz||!crumb)throw Error(route+": missing business or breadcrumb");
+  const b=biz.data,c=crumb.data;
+  if(!norm(b.name)||!b.address||!norm(b.address.addressLocality))throw Error(route+": missing essential business identity");
+  const canonical=[...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).find(s=>attr(s,"rel").toLowerCase().split(/\s+/).includes("canonical"));
+  if(!canonical||attr(canonical,"href")!==url)throw Error(route+": canonical mismatch; no automatic change");
+  if(b.url!==url){b.url=url;bump("businessURLFixed");}
+  if(b["@id"]!==url+"#negocio"){b["@id"]=url+"#negocio";bump("businessIDFixed");}
+  if(!norm(b.address.streetAddress))bump("streetNotPublished",route);
+  if(!/^(03|12|46)\d{3}$/.test(String(b.address.postalCode)))bump("postalNeedsReview",route);
+  if(b.address.addressCountry!=="ES"||b.address["@type"]!=="PostalAddress")throw Error(route+": address type/country mismatch");
+  const tels=[...html.matchAll(/<a\b[^>]*>/gi)].map(m=>attr(m[0],"href")).filter(s=>/^tel:/i.test(s)).map(s=>phone(s)).filter(Boolean);
+  const old=phone(b.telephone);
+  const visible=[...new Set(tels)];
+  if(old&&visible.includes(old)){
+   if(b.telephone!==old){b.telephone=old;bump("phoneNormalized");}
+  }else if(!b.telephone&&visible.length===1){b.telephone=visible[0];bump("phoneRecovered");}
+  else if(b.telephone){bump("phoneNeedsReview",{route,schema:b.telephone,visible:visible.slice(0,3)});}
+  else bump("phoneNotPublished",route);
+  const serviceBlock=html.match(/<div\b[^>]*\bid=["']taller-servicios["'][^>]*>([\s\S]*?)<\/div\s*>/i)?.[1]||"";
+  const actual=[...new Map([...serviceBlock.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(m=>strip(m[1])).filter(Boolean).map(s=>[fold(s),s])).values()];
+  if(b.serviceType!==undefined){delete b.serviceType;bump("wrongServiceTypeRemoved");}
+  if(actual.length){
+   const catalog={"@type":"OfferCatalog",name:"Servicios del taller",itemListElement:actual.map(s=>({"@type":"Offer",itemOffered:{"@type":"Service",name:s,serviceType:s}}))};
+   if(JSON.stringify(b.hasOfferCatalog)!==JSON.stringify(catalog)){b.hasOfferCatalog=catalog;bump("catalogRebuilt");}
+  }else if(b.hasOfferCatalog!==undefined){delete b.hasOfferCatalog;bump("unpublishedCatalogRemoved",route);}
+  else bump("noVisibleServices",route);
+  // Only change the business type if the published catalog is exclusively sales,
+  // not when the business also lists repair or maintenance services.
+  const salesOnly=actual.length>0&&actual.every(s=>/^(venta (de )?vehiculos (nuevos|ocasion|de ocasion)|tasacion (de )?vehiculos)$/.test(fold(s)));
+  if(salesOnly&&actual.some(s=>fold(s).startsWith("venta "))&&b["@type"]==="AutoRepair"){b["@type"]="AutoDealer";bump("salesTypeCorrected",route);}
+  if(Array.isArray(b.openingHoursSpecification)){
+   const seen=new Set(),fixed=[];
+   for(const orig of b.openingHoursSpecification){
+    const x={...orig};
+    if(x.closes==="24:00"||x.closes==="24:00:00"){x.closes="00:00";bump("midnightNormalized",route);}
+    const day=[x.dayOfWeek].flat().map(x=>String(x).replace(/^https?:\/\/schema\.org\//,""));
+    if(x["@type"]!=="OpeningHoursSpecification"||!day.length||day.some(d=>!days.includes(d))||!time.test(x.opens)||!time.test(x.closes)){
+     bump("invalidHoursOmitted",{route,entry:orig});continue;
+    }
+    const key=JSON.stringify(x);if(seen.has(key)){bump("duplicateHoursRemoved");continue;}seen.add(key);fixed.push(x);
+   }
+   if(fixed.length)b.openingHoursSpecification=fixed;else delete b.openingHoursSpecification;
+  }else if(b.openingHoursSpecification!==undefined){bump("hoursNeedsReview",route);}
+
+  // Compare structured hours with the visible weekly table when it can be
+  // parsed unambiguously. Never invent hours or interpret free-form schedules.
+  const dayMap={"lunes":"Monday","martes":"Tuesday","miercoles":"Wednesday","jueves":"Thursday","viernes":"Friday","sabado":"Saturday","domingo":"Sunday"};
+  const schedule=[...html.matchAll(/<dl\b[^>]*>[\s\S]*?<\/dl\s*>/gi)].map(m=>m[0]).find(s=>attr(s.match(/^<dl\b[^>]*>/i)[0],"class").split(/\s+/).includes("taller-horario-visible"));
+  if(schedule){
+   let complete=true;const entries=[],present=new Set();
+   for(const m of schedule.matchAll(/<dt\b[^>]*>([\s\S]*?)<\/dt>\s*<dd\b[^>]*>([\s\S]*?)<\/dd>/gi)){
+    const day=dayMap[fold(strip(m[1]))],value=strip(m[2]);
+    if(!day||present.has(day)){complete=false;continue;}present.add(day);
+    if(/^cerrado$/i.test(value))continue;
+    const intervals=value.split(/\s+y\s+/i);
+    for(const interval of intervals){const pair=interval.match(/^(\d{2}:\d{2})\s*[–—-]\s*(\d{2}:\d{2})$/);if(!pair){complete=false;continue;}let opens=pair[1],closes=pair[2]==="24:00"?"00:00":pair[2];if(!time.test(opens)||!time.test(closes)){complete=false;continue;}entries.push({"@type":"OpeningHoursSpecification",dayOfWeek:day,opens,closes});}
+   }
+   if(complete&&present.size===7){
+    const normalized=x=>[x.dayOfWeek].flat().map(d=>[String(d).replace(/^https?:\/\/schema\.org\//,""),x.opens,x.closes].join("|"));
+    const existing=(b.openingHoursSpecification||[]).flatMap(normalized).sort();
+    const expected=entries.flatMap(normalized).sort();
+    if(JSON.stringify(existing)!==JSON.stringify(expected)){
+      if(entries.length)b.openingHoursSpecification=entries;else delete b.openingHoursSpecification;
+      bump("hoursAlignedToVisible",route);
+    }else bump("visibleHoursConfirmed");
+   }else bump("visibleHoursNeedsReview",route);
+  }else if(b.openingHoursSpecification)bump("schemaHoursWithoutWeeklyTable",route);
+
+  if(!b.openingHoursSpecification)bump("hoursNotPublished",route);
+  if(!Array.isArray(c.itemListElement)||c.itemListElement.length<2||c.itemListElement.some((x,i)=>x["@type"]!=="ListItem"||x.position!==i+1||!norm(x.name)||typeof x.item!=="string"))throw Error(route+": invalid breadcrumbs");
+  if(c.itemListElement.at(-1).item!==url){c.itemListElement.at(-1).item=url;bump("breadcrumbURLFixed");}
+  // Keep the actual business name even if the H1 includes a location suffix.
+  const h1=strip(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
+  if(fold(h1)!==fold(b.name)){if(fold(h1).startsWith(fold(b.name)+" "))bump("headingWithLocation");else bump("nameNeedsReview",{route,h1,name:b.name});}
+  if(fold(c.itemListElement.at(-1).name)!==fold(b.name))bump("breadcrumbNameNeedsReview",route);
+  for(const x of c.itemListElement){const u=new URL(x.item);if(u.origin!==origin)throw Error(route+": noncanonical breadcrumb origin");if(u.pathname!=="/"&&u.pathname!==route&&!fs.existsSync(path.join(root,u.pathname.slice(1)))&&!fs.existsSync(path.join(root,u.pathname.slice(1),"index.html")))throw Error(route+": missing breadcrumb destination "+u.pathname);}
+  if(b.serviceType!==undefined)throw Error(route+": invalid serviceType property");
+  const out=html.replace(biz.block,()=>pack(biz.opening,b)).replace(crumb.block,()=>pack(crumb.opening,c));
+  for(const x of schemaBlocks(out))parse(x);
+  return out;
+ }
+ if(new Set(urls).size!==urls.length||!urls.length)throw Error("Invalid workshop sitemap");
+ const staticFiles=fs.readdirSync(path.join(root,"talleres"),{withFileTypes:true}).filter(x=>x.isDirectory()&&fs.existsSync(path.join(root,"talleres",x.name,"index.html")));
+ if(staticFiles.length!==urls.length)throw Error("Workshop sitemap and static directory counts differ: "+urls.length+" / "+staticFiles.length);
+ for(const url of urls){
+  const u=new URL(url);if(u.origin!==origin||!/^\/talleres\/[a-z0-9-]+$/.test(u.pathname))throw Error("Invalid sitemap route "+url);
+  const file=path.join(root,u.pathname.slice(1),"index.html");
+  const html=fs.readFileSync(file,"utf8");
+  const out=fix(html,url,true);
+  if(fix(out,url,false)!==out)throw Error(u.pathname+": schema transformation not idempotent");
+  if(out!==html){pending.push({file,html:out});inc("changedPages");}else inc("unchangedPages");
+ }
+ if(!process.argv.includes("--dry-run"))for(const p of pending)fs.writeFileSync(p.file,p.html,"utf8");
+ console.log("SCHEMA VALIDATION SUMMARY "+JSON.stringify({audited:urls.length,staticFiles:staticFiles.length,stats,examples}));
+}
+normalizeWorkshopStructuredData();
