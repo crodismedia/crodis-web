@@ -1,0 +1,216 @@
+{
+  "fecha": "2026-12-12",
+  "objetivo": 20,
+  "actualizados_en_esta_revision": 5,
+  "completos": 2,
+  "estado": "parcial",
+  "recuento": [
+    {
+      "activos": 4755,
+      "pendientes": 563
+    }
+  ],
+  "talleres": [
+    {
+      "id": "5158d620-050a-462f-b936-3b48f75195f8",
+      "nombre": "Brian Neumáticos Yeray San Isidro",
+      "ciudad": "San Isidro",
+      "slug": "brian-neumaticos-yeray-san-isidro-5158d620",
+      "horario": "Horario coincidente: lunes a viernes de 08:00 a 14:00; sábado de 09:00 a 13:00; domingo cerrado. Horario de tarde: consultar.",
+      "horarios": null,
+      "fuentes": [
+        "https://alicantetop.com/brian-neumaticos-yerai/",
+        "https://www.google.com/maps/search/?api=1&query=Brian+Neumaticos+Yeray+San+Isidro&query_place_id=ChIJt_Xs__y8Yw0RSQOfBh4HNT4",
+        "https://brianneumaticosyeray.com/"
+      ],
+      "nota": "Coinciden mañanas y sábado. Ficha cartográfica también indica tarde 15–18, no corroborada; no se presenta como cerrada.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "6b886c0a-e9de-4354-9711-b8f3f85e68a6",
+      "nombre": "Autoespadan Renault Segorbe",
+      "ciudad": "Segorbe",
+      "slug": "autoespadan-renault-segorbe-segorbe-6b886c0a",
+      "horario": "Horario de atención publicado por el concesionario: lunes a viernes 08:30–13:30 y 15:30–18:30. Confirmar horario específico de taller y fin de semana.",
+      "horarios": null,
+      "fuentes": [
+        "https://www.autoespadan.com/concesionarios/segorbe-castellon/",
+        "https://www.autoespadan.com/cita-taller/"
+      ],
+      "nota": "Fuente oficial de la sede, publica atención general; no distingue posventa. No se asigna horario estructurado de taller.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "a81e117b-0c8a-42fb-b979-cc98d7047cde",
+      "nombre": "Talleres Sesé",
+      "ciudad": "Llíria",
+      "slug": "talleres-sese-lliria-a81e117b",
+      "horario": "Lunes a viernes: 09:00–14:00. Horario de tarde: consultar (las fuentes discrepan). Sábado y domingo: cerrado.",
+      "horarios": null,
+      "fuentes": [
+        "https://saboritcb.es/talleres-sese/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-sese-59607",
+        "https://map24.es/taller-de-reparacion-de-automoviles/valencian-community/303936"
+      ],
+      "nota": "Coinciden las mañanas y cierres de fin de semana. Discrepancias en tardes, no se asigna horario no confirmado.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "b48da706-025c-456a-b7e7-99934b450f79",
+      "nombre": "RSI Taller de Motos",
+      "ciudad": "la Vila Joiosa/Villajoyosa",
+      "slug": "rsi-taller-de-motos-la-vila-joiosa-villajoyosa-b48da706",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.waze.com/live-map/directions/es/vc/la-vila-joiosa/r.s.i.-motos?to=place.ChIJv-S91IsZYg0REwQCDFWsWNk",
+        "https://alicantetop.com/r-s-i-motos-villajoyosa/",
+        "https://www.peris.es/particulares/seguro-de-motos/talleres-oficiales-kymco/"
+      ],
+      "nota": "Horario coincidente en Waze y AlicanteTop; Peris confirma taller oficial, teléfono y dirección.",
+      "resultado": "actualizado"
+    },
+    {
+      "id": "ebfe6589-40eb-480b-ad02-7da4aaaac3c5",
+      "nombre": "Automoción Hondón",
+      "ciudad": "Hondón de los Frailes",
+      "slug": "automocion-hondon-hondon-de-los-frailes-ebfe6589",
+      "horario": null,
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://tucomerciolocal.com/hondon-de-los-frailes/talleres/automocion-hondon",
+        "https://www.google.com/maps/search/?api=1&query=Automocion+Hondon&query_place_id=ChIJO9seEQuVYw0RQhB0oj9Ja3E"
+      ],
+      "nota": "Ficha cartográfica actual y copia de octubre coinciden, incluida particularidad de martes; ambas derivan de Google. Saborit discrepa, recomendar confirmar.",
+      "resultado": "actualizado"
+    }
+  ]
+}
