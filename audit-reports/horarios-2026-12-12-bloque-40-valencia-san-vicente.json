@@ -1,0 +1,639 @@
+{
+  "fecha": "2026-12-12",
+  "alcance": "40 candidatos seleccionados (31 Valencia, 9 San Vicente); búsquedas externas en bloque; algunos resultados inaccesibles o insuficientes, no se afirma revisión individual concluyente.",
+  "actualizados": [
+    {
+      "nombre": "Automecánica Dapacar",
+      "slug": "automecanica-dapacar-sant-vicent-del-raspeig-san-vicente-del-raspeig-5879a3ca",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "horario": "Lunes a viernes: 08:00–16:00; sábado y domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://alicantetop.com/automecanica-dapacar-sl/ | https://www.espainfo.com/automecanica-dapacar-F100DC00F1AD341 | https://alicantetop.com/automecanica-dapacar-sl/ | https://tallerguia.es/automecanica-dapacar-sl-sant-vicent-del-raspeig/ | https://coparking.ch/es/Spain/taller-reparacion-coches/automecanica-dapacar-sl-4648",
+      "observaciones": "Tres directorios recientes coinciden, posiblemente origen común. Tallerjoancarles, captura de 2025, ofrece horario partido distinto. Horario orientativo."
+    },
+    {
+      "nombre": "Embragues Tabares",
+      "slug": "embragues-tabares-sant-vicent-del-raspeig-san-vicente-del-raspeig-d9e66b7b",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:00–19:00; sábado y domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://embragues-y-coches-tabares.webnode.es/ | https://www.paginasamarillas.es/f/sant-vicent-del-raspeig-san-vicente-del-raspeig/embragues-tabares-s-l-volantes-bimasa-reconstruidos_236390662_000000001.html | https://www.autojam.es/directorio/ficha/embragues-tabares-s-l-volantes-bimasa-reconstruidos-sant-vicent-del-raspeig-40382/ | https://tallerguia.es/embragues-tabares-s-l-volantes-bimasa-reconstruidos-sant-vicent-del-raspeig/",
+      "observaciones": "AutoJam publica semana completa, TallerGuia coincide al menos en viernes. Horario general orientativo del negocio de embragues; no confirmado directamente."
+    },
+    {
+      "nombre": "MPS Motors Workshop",
+      "slug": "mps-motors-workshop-sant-vicent-del-raspeig-san-vicente-del-raspeig-83fe6f4f",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "horario": "Lunes a viernes: 09:00–18:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "18:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://mpsmotors.es/ | https://pistonify.com/talleres/alicante/sant-vicent-del-raspeig | https://mpsmotors.es/ | https://mpsmotors.es/taller-harley-davidson-alicante/",
+      "observaciones": "Horario de taller oficial explícito en dos páginas del mismo negocio, teléfono y dirección coincidentes."
+    },
+    {
+      "nombre": "Restauracars",
+      "slug": "restauracars-sant-vicent-del-raspeig-san-vicente-del-raspeig-fa85d1f4",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "horario": "Lunes a jueves: 08:00–17:00; viernes: 08:00–14:00; fin de semana consultar",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "08:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://restauracars.com/reparacion-autocaravanas/ | https://www.paginasamarillas.es/f/sant-vicent-del-raspeig-san-vicente-del-raspeig/restauracars_225369149_000000001.html | https://restauracars.com/contacto/",
+      "observaciones": "Horario oficial del negocio, dirección y teléfono coincidentes. Fin de semana no especificado."
+    },
+    {
+      "nombre": "Talleres Feliciano",
+      "slug": "talleres-feliciano-valencia-0c676faf",
+      "ciudad": "Valencia",
+      "horario": "Lunes a jueves: 08:30–14:00 / 16:00–19:00; viernes: 08:30–16:00; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "08:30"
+            },
+            {
+              "cierre": "19:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.talleres-feliciano.com/ | https://www.cylex.es/valencia/talleres-feliciano-13235030.html | https://www.talleres-feliciano.com/ | https://www.talleres-feliciano.com/contacto | https://guiatalleres.com/talleres/talleres-feliciano/",
+      "observaciones": "Dos fuentes independientes consultadas el 2026-11-15. Publicación HTML estática pendiente de regeneración. | Web oficial y Guía Talleres coinciden en horario de viernes. Se prioriza horario específico frente a otros bloques antiguos de la web."
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Autochapa Canastell",
+      "slug": "autochapa-canastell-sant-vicent-del-raspeig-san-vicente-del-raspeig-7eba7103",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "965671745",
+      "direccion": "Calle Yunque, 3",
+      "resultado": "Posible identidad comercial Govamotor con teléfono coincidente; horarios y dirección discordantes."
+    },
+    {
+      "nombre": "Burnout Garage",
+      "slug": "burnout-garage-sant-vicent-del-raspeig-san-vicente-del-raspeig-d1768989",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "965799818",
+      "direccion": "Carretera de Agost, 112",
+      "resultado": "Cylex 09–14/16–20:30, GetPits 08–19 y sábado. Discrepancia."
+    },
+    {
+      "nombre": "Injecturb",
+      "slug": "injecturb-san-vicente-del-raspeig-ae85a3f2",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "695638669",
+      "direccion": "Calle Estaño, 18",
+      "resultado": "Identidad en FIATC y registros; dirección y horario requieren verificación."
+    },
+    {
+      "nombre": "Renault Dacia Japemasa San Vicente",
+      "slug": "renault-dacia-japemasa-san-vicente-sant-vicent-del-raspeig-san-vicente-del-raspeig-184f994a",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "965663911",
+      "direccion": "Calle Alicante, 73",
+      "resultado": "Cabeceras oficiales indican 08:30–13:30/15:30–18:30; tabla Renault 07–15. No se resuelve."
+    },
+    {
+      "nombre": "Ruta y Vida Motorcycles",
+      "slug": "ruta-y-vida-motorcycles-san-vicente-0cae41ec",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "692807367",
+      "direccion": "Calle San Pascual, 22, local",
+      "resultado": "Web oficial confirma contacto, no horario recuperado."
+    },
+    {
+      "nombre": "Auto Moto Gascón S.L.",
+      "slug": "auto-moto-gascon-s-l-valencia-0f7f4594",
+      "ciudad": "Valencia",
+      "telefono": "+34 963 465 024",
+      "direccion": "Camino Moncada, 40-B",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Alegre S.L.",
+      "slug": "talleres-alegre-s-l-valencia-5f220ab9",
+      "ciudad": "Valencia",
+      "telefono": "+34 963 617 417",
+      "direccion": "Calle Padre Alegre, 13, bajo",
+      "resultado": "Coparking con 08–13:30/16–19:30; otros resultados y dirección requieren corroboración."
+    },
+    {
+      "nombre": "Talleres Epamotor",
+      "slug": "talleres-epamotor-valencia-fd7ec191",
+      "ciudad": "Valencia",
+      "telefono": "963401550",
+      "direccion": "Calle Doctor Machí, 2B",
+      "resultado": "Saborit horario con medianoche y TallerAqui horario distinto."
+    },
+    {
+      "nombre": "Talleres Leivi S.L.",
+      "slug": "talleres-leivi-s-l-valencia-a44a65dd",
+      "ciudad": "Valencia",
+      "telefono": "963611371",
+      "direccion": "Calle Poeta Altet, 18",
+      "resultado": "Saborit y Todosbiz horario partido; Cylex viernes 08–14:30. No se guarda jornada completa."
+    },
+    {
+      "nombre": "Talleres Rufo",
+      "slug": "talleres-rufo-valencia-74e79741",
+      "ciudad": "Valencia",
+      "telefono": "963481080",
+      "direccion": "Calle Obispo Puchol Montis, 16",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Fernando Ribeiro",
+      "slug": "fernando-ribeiro-valencia-06ce7a35",
+      "ciudad": "València",
+      "telefono": "+34 678 934 866",
+      "direccion": "Calle Dolores Marqués, 41 Bajo 14",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Hermanos Mata",
+      "slug": "hermanos-mata-valencia-635ecca1",
+      "ciudad": "València",
+      "telefono": "+34 963 502 297",
+      "direccion": "Calle Juan Bautista Vives, 2",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "HG Talleres Sportauto",
+      "slug": "hg-talleres-sportauto-valencia-05a3096d",
+      "ciudad": "València",
+      "telefono": "+34 963 343 409",
+      "direccion": "Calle Salvador Lluch, 29",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "José María Febrer Rovira",
+      "slug": "jose-maria-febrer-rovira-valencia-13b86443",
+      "ciudad": "València",
+      "telefono": "+34 963 722 252",
+      "direccion": "San Rafael, 5",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "José María Hernández Carpio",
+      "slug": "jose-maria-hernandez-carpio-valencia-7c678dd6",
+      "ciudad": "València",
+      "telefono": "+34 963 487 207",
+      "direccion": "Avenida Burjassot, 107",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "José Román Muñoz",
+      "slug": "jose-roman-munoz-valencia-517fa8bf",
+      "ciudad": "València",
+      "telefono": "+34 963 671 467",
+      "direccion": "Av. Jesús Morante Borrás, 140",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Luis Vega Ramos",
+      "slug": "luis-vega-ramos-valencia-7b09eaf5",
+      "ciudad": "València",
+      "telefono": "+34 963 334 859",
+      "direccion": "Avinguda Peris i Valero, 179",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Mecánico Omar",
+      "slug": "mecanico-omar-valencia-d97f1311",
+      "ciudad": "València",
+      "telefono": null,
+      "direccion": "Carrer de la Fonteta de Sant Lluís, 96",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Miguel Ramón Chiralt y Otro Cdad.",
+      "slug": "miguel-ramon-chiralt-y-otro-cdad-valencia-b319f143",
+      "ciudad": "València",
+      "telefono": "+34 963 695 661",
+      "direccion": "Rugat, 16",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Otein",
+      "slug": "otein-valencia-3f83fce0",
+      "ciudad": "València",
+      "telefono": "+34 963 312 644",
+      "direccion": "Calle Duque de Gaeta, 45",
+      "resultado": "Otra actividad aparece en dirección registrada; no confirmar cierre sin más pruebas."
+    },
+    {
+      "nombre": "Patraix Motor S.L.",
+      "slug": "patraix-motor-s-l-valencia-9bf3adb9",
+      "ciudad": "València",
+      "telefono": "+34 963 422 849",
+      "direccion": "Calle Cuenca, 119",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Segura Castelló R. y Otro Cdad.",
+      "slug": "segura-castello-r-y-otro-cdad-valencia-aa2d735a",
+      "ciudad": "València",
+      "telefono": "+34 963 487 286",
+      "direccion": "Calle Obispo Puchol Montis, 4 Bajo",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Taller Antonio Ros",
+      "slug": "taller-antonio-ros-valencia-acf8d212",
+      "ciudad": "València",
+      "telefono": "+34 963 653 361",
+      "direccion": "Calle Motilla del Palancar, 5",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Abastos",
+      "slug": "talleres-abastos-valencia-b885ce1e",
+      "ciudad": "València",
+      "telefono": null,
+      "direccion": "Palleter, 7",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Almi",
+      "slug": "talleres-almi-valencia-68f98234",
+      "ciudad": "València",
+      "telefono": "+34 963 484 590",
+      "direccion": "Calle Poeta Iranzo Simón, 7",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Ceferino Arenas",
+      "slug": "talleres-ceferino-arenas-valencia-f67fb669",
+      "ciudad": "València",
+      "telefono": "+34 963 423 823",
+      "direccion": "Calle Pelayo, 53",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Gival",
+      "slug": "talleres-gival-valencia-974e07f9",
+      "ciudad": "València",
+      "telefono": null,
+      "direccion": "Felipe Rinaldi, 23",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Gorriz",
+      "slug": "talleres-gorriz-valencia-74b732fa",
+      "ciudad": "València",
+      "telefono": "+34 963 347 512",
+      "direccion": "Calle Molina del Palau, 19 Bajo",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Helio Lope",
+      "slug": "talleres-helio-lope-valencia-cb8e1eca",
+      "ciudad": "València",
+      "telefono": "+34 963 740 883",
+      "direccion": "Avinguda Amado Granell Mesado, 35",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Juan Sayago",
+      "slug": "talleres-juan-sayago-valencia-f3ef4165",
+      "ciudad": "València",
+      "telefono": "+34 963 729 006",
+      "direccion": "Calle Jerónimo de Monsoriu, 10",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Orts",
+      "slug": "talleres-orts-valencia-907db387",
+      "ciudad": "València",
+      "telefono": "+34 961 851 993",
+      "direccion": "Ctra. Barcelona, 52",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Raju",
+      "slug": "talleres-raju-valencia-8213785e",
+      "ciudad": "València",
+      "telefono": "+34 963 779 229",
+      "direccion": "Avenida Tres Forques, 103",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Talleres Torre Fiel",
+      "slug": "talleres-torre-fiel-valencia-44fc462a",
+      "ciudad": "València",
+      "telefono": "+34 963 659 506",
+      "direccion": "Calle Mestre Marçal, 48",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Vicente Navarro Campos",
+      "slug": "vicente-navarro-campos-valencia-98d1dd06",
+      "ciudad": "València",
+      "telefono": "+34 963 747 743",
+      "direccion": "Calle Pedro Aleixandre, 50",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    },
+    {
+      "nombre": "Vicente Peña Martín",
+      "slug": "vicente-pena-martin-valencia-d1086efa",
+      "ciudad": "València",
+      "telefono": null,
+      "direccion": "Remonta, 18",
+      "resultado": "Sin horario semanal suficientemente respaldado en resultados recuperados; requiere revisión adicional."
+    }
+  ],
+  "recuento": {
+    "alicante_ciudad": 14,
+    "castellon_ciudad": 24,
+    "torrevieja": 6,
+    "valencia_ciudad": 30,
+    "san_vicente": 13,
+    "total": 728
+  }
+}
