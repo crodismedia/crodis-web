@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-12-12",
+  "candidatos": 20,
+  "actualizados": 1,
+  "recuento": {
+    "activos": 4755,
+    "con_horario": 4193,
+    "pendientes": 562
+  },
+  "actualizacion": {
+    "id": "7815140f-a0ba-4050-9120-864777439c24",
+    "nombre": "Talleres Maz",
+    "ciudad": "Chelva",
+    "horario": "Lunes a viernes: 09:00–19:30. Sábado y domingo: horario no confirmado.",
+    "fuentes": [
+      "https://nexomecanico.es/valencia/chelva/talleres-maz/",
+      "https://www.google.com/maps/search/?api=1&query=Talleres+Maz+Chelva&query_place_id=ChIJG1B1Yeu7YA0RRC31Bxmj948"
+    ],
+    "nota": "Coinciden horario laboral, teléfono y dirección; no se presupone cierre de fin de semana. Fuentes pueden compartir origen."
+  },
+  "pendientes": [
+    [
+      "Mariano Frigols Frigols",
+      "Sin resultado suficiente"
+    ],
+    [
+      "Talleres Herrero",
+      "Sin horario en Páginas Amarillas ni ficha comercial"
+    ],
+    [
+      "Pedro Francisco Sánchez Redondo",
+      "Sin horario confirmado"
+    ],
+    [
+      "Racing100 Factory",
+      "Los horarios de eventos no equivalen a los del taller"
+    ],
+    [
+      "Sax Quality Paint",
+      "Sin horario confirmado"
+    ],
+    [
+      "Taller Mecánico Cooperativa Cheste Agraria",
+      "Web oficial y ficha comercial no indican horario del taller"
+    ],
+    [
+      "Talleres Monzón-Delgado",
+      "Ficha comercial sin horario"
+    ],
+    [
+      "Tecnomovil Cheste Avenida Castilla",
+      "Teléfono de servicio oficial distinto"
+    ],
+    [
+      "Tecnomovil Cheste San Juan",
+      "Dirección y teléfono distintos de servicio oficial"
+    ],
+    [
+      "Taller de Automóviles A3 COCHES",
+      "Ficha comercial sin horario"
+    ],
+    [
+      "Taller Mecánico J. Sánchez",
+      "Sin horario confirmado"
+    ],
+    [
+      "David López Montagut",
+      "Teléfonos discrepantes"
+    ],
+    [
+      "Xúquer Auto",
+      "Sin horario semanal atribuible y corroborado"
+    ],
+    [
+      "Mario Ruiz López",
+      "Sin horario semanal corroborado"
+    ],
+    [
+      "Gómez Piquer y Otro Cdad.",
+      "Otro nombre comercial en la misma dirección; identidad pendiente"
+    ],
+    [
+      "Manucars Taller",
+      "Sin horario en ficha comercial"
+    ],
+    [
+      "Motortech Puig",
+      "Teléfono discrepante, sin horario"
+    ],
+    [
+      "Xapa Puig",
+      "Sin horario publicado"
+    ],
+    [
+      "Motos-Coches Ael Mecanico",
+      "Sin resultado suficiente"
+    ]
+  ],
+  "fuentes_revision": [
+    "https://www.paginasamarillas.es/f/chelva/talleres-herrero_237155817_000000001.html",
+    "https://chesteagraria.com/",
+    "https://www.eurorepar.es/taller-tecnomovil-cheste-sl-cheste-13679.html",
+    "https://saboritcb.es/taller-de-automoviles-a3-coches/",
+    "https://saboritcb.es/multimarca-xuquer-auto/",
+    "https://talleresfixauto.es/manucars-taller-el-puig-de-santa-maria/",
+    "https://mundomotors.es/xapa-puig-el-puig-de-santa-maria/"
+  ],
+  "nota": "Sin modificaciones directas en Vercel; no se verificó despliegue público. Algunas páginas no accesibles; no se imputan horarios."
+}
