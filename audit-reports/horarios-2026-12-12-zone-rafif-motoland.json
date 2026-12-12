@@ -1,0 +1,237 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "a3f55f10-fd27-4b35-8392-c93311a668d8",
+      "nombre": "Zone Lujo Cars",
+      "slug": "zone-lujo-cars-catral-a3f55f10",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://saboritcb.es/taller-zone-lujo-cars/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/taller-zone-lujo-cars-3400",
+        "Google Places ChIJk6fcxNO7Yw0RxGhoyIXNfmI"
+      ],
+      "nota": "Horario, teléfono y dirección coinciden."
+    },
+    {
+      "id": "c399cf8e-cd55-499e-828f-76a4f4e1ad4a",
+      "nombre": "Mecánica Automotriz Rafif",
+      "slug": "mecanica-automotriz-rafif-elda-c399cf8e",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://autojam.es/directorio/ficha/mecanica-automotriz-rafif-elda-1169/",
+        "Google Places ChIJSYpfyvXFYw0RyyxYCcxgB-o"
+      ],
+      "nota": "Coinciden horario, teléfono y dirección; directorio indica actualización 26/11/2026 y utiliza datos de Google."
+    },
+    {
+      "id": "c1e104df-2e6f-4a3c-aabc-02628872eca5",
+      "nombre": "Motoland Off Road",
+      "slug": "motoland-off-road-el-campello-c1e104df",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "10:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "20:00",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://www.cylex.es/el-campello/motoland-off-road-s-l--12986016.html",
+        "https://www.autoyas.com/ES/Campello/498670650167591/Motoland-Off-Road"
+      ],
+      "nota": "Horario general del establecimiento de motos, no horario diferenciado de posventa. Coinciden dirección, teléfono y horario entre fuentes; vigencia sin llamada."
+    }
+  ],
+  "pendientes_revision": [
+    "Beviauto: números de calle distintos",
+    "Recauchutados Basilio: semana completa sin corroborar",
+    "Neumáticos Benitachell: horario sin corroborar"
+  ],
+  "despliegue": "no verificado"
+}
