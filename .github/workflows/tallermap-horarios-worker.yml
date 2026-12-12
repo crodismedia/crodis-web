@@ -1,0 +1,34 @@
+name: TallerMap - auditoria autonoma de horarios
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/tallermap-horarios-worker.yml'
+      - 'scripts/horarios-worker.py'
+      - 'audit-reports/horarios-worker-queue.json'
+permissions:
+  contents: read
+concurrency:
+  group: tallermap-horarios-worker
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Obtener codigo publico sin credenciales
+        run: |
+          git init
+          git remote add origin https://github.com/crodismedia/crodis-web.git
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Validar analizador
+        run: python3 scripts/horarios-worker.py --test
+      - name: Revisar todo el inventario en bloques de 40
+        run: python3 scripts/horarios-worker.py
+      - name: Resumen de resultados
+        run: |
+          python3 -c 'import json; d=json.load(open("horarios-worker-report.json")); print("## Auditoría TallerMap\nRevisados:",d["revisados"],"\nCandidatos:",d["candidatos"],"\nCambios en Supabase: 0 (revisión requerida)")' >> "$GITHUB_STEP_SUMMARY"
