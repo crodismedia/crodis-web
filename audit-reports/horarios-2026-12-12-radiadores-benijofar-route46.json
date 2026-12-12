@@ -1,0 +1,209 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "4111c40a-7bb9-4d5c-ab55-7ad0cd4947df",
+      "nombre": "Radiadores Almazora",
+      "slug": "juan-lopez-niceto-almassora-c62d0d98",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/21196",
+        "https://www.google.com/maps/search/?api=1&query=Radiadores+Almazora&query_place_id=ChIJZ57nDQABYA0RlsMjg6mpZ2M"
+      ],
+      "nota": "Google Places y directorio coinciden en dirección y horario completo."
+    },
+    {
+      "id": "850e25b7-f3cc-49ea-9022-80a7c7a7406a",
+      "nombre": "Automoción Benijófar",
+      "slug": "automocion-benijofar-rojales-850e25b7",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "16:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://automocionbenijofar.lovable.app/",
+        "https://www.google.com/maps/search/?api=1&query=Automocion+Benijofar&query_place_id=ChIJvTFKEACvYw0Rfu5DldgI81Q"
+      ],
+      "nota": "Google Places publica semana completa, dirección y teléfono coinciden con web del taller, que confirma lunes a viernes y cierre 16:00; apertura 07:00 solo en Google."
+    },
+    {
+      "id": "5cc444a2-c6c7-4f25-9b5b-fc99627d07bd",
+      "nombre": "Talleres Route 46",
+      "slug": "talleres-route-46-xativa-5cc444a2",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "15:00",
+              "apertura": "07:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuentes": [
+        "https://guiatalleres.com/talleres/talleres-route-46/",
+        "https://www.google.com/maps/search/?api=1&query=Talleres+Route+46&query_place_id=ChIJ5zoIvAKiYQ0RVnJgG-mOOCQ"
+      ],
+      "nota": "Google Places consultado hoy y Guía Talleres coinciden; Coparking publica otro horario, https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-route-46-59957 ; se prioriza ficha de Google actual y coincidencia con Guía Talleres. No confirmado por llamada."
+    }
+  ],
+  "pendientes_revision": [
+    "Autoagro: discrepancia tardes web y directorios",
+    "Erjoma: horario nocturno anómalo",
+    "Ruta y Vida: horarios de directorios no coinciden",
+    "Talleres Medina: una sola fuente de horario",
+    "Taller CGA: sin horario en Google",
+    "Talleres Nadal: una sola fuente de horario"
+  ],
+  "despliegue": "no verificado"
+}
