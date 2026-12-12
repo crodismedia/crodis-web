@@ -1,0 +1,153 @@
+{
+  "municipio": "Alicante",
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "slug": "byd-quadis-dream-alicante-alacant-alicante-f1a93772",
+      "nombre": "BYD QUADIS Dream Alicante",
+      "horario": "Lunes a viernes: 08:00–13:00 / 15:00–18:00; sábado cerrado; domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "08:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "15:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://www.quadis.es/concesionarios/quadis-dream/alicante-7703 | https://nogas.es/concesionarios-oficiales/byd?type=service | https://www.quadis.es/concesionarios/quadis-dream/alicante-7703 | https://citaprevia.quadis.es/reservar/-/CitaPrevia2/marca/80/centro/6901"
+    },
+    {
+      "slug": "quimera-motor-alacant-alicante-b54383cb",
+      "nombre": "Quimera Motor",
+      "horario": "Lunes a viernes: 08:30–19:00; sábado: 10:00–17:00; domingo cerrado (orientativo; confirmar por teléfono)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "10:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "19:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "fuente": "https://talleraqui.com/p/el-taller-mecanico-de-coches-quimera-motor-5410 | https://ucranianos.es/es/kataloh/el-taller-mecanico-de-coches-quimera-motor/ | https://guiatalleres.com/talleres/el-taller-mecanico-de-coches-quimera-motor/ | https://talleraqui.com/p/el-taller-mecanico-de-coches-quimera-motor-5410 | https://coparking.ch/es/Spain/taller-reparacion-coches/el-taller-mecanico-de-coches-quimera-motor-4627"
+    }
+  ]
+}
