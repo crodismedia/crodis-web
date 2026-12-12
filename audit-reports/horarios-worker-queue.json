@@ -1,0 +1,549 @@
+{
+  "fecha": "2026-12-12",
+  "talleres": [
+    {
+      "id": "742524f7-107b-4f87-bfa1-21b3fde1464a",
+      "slug": "talleres-y-rectificados-valencia-albal-742524f7",
+      "nombre": "Talleres y Rectificados Valencia",
+      "ciudad": "Albal",
+      "telefono": "+34 961 220 124",
+      "web": "https://www.talleresyrectificadosvalencia.com/"
+    },
+    {
+      "id": "aa600971-a746-4e29-a3a3-00dc77621f01",
+      "slug": "autos-aumi-s-l-aldaia-aa600971",
+      "nombre": "Autos Aumi S.L.",
+      "ciudad": "Aldaia",
+      "telefono": "+34 961 988 493",
+      "web": "https://autosaumi.com/"
+    },
+    {
+      "id": "381a5025-e089-4fc7-b91d-1fd3ee2b3b7e",
+      "slug": "domingo-mecanica-automovil-aldaia-381a5025",
+      "nombre": "Domingo Mecánica del Automóvil",
+      "ciudad": "Aldaia",
+      "telefono": "960211013",
+      "web": "https://mecanicaautomovil.es/"
+    },
+    {
+      "id": "87ccadd6-6841-4beb-ba9b-b98e1667fd6b",
+      "slug": "rectitecnic-aldaia-87ccadd6",
+      "nombre": "Rectitecnic",
+      "ciudad": "Aldaia",
+      "telefono": "963975743",
+      "web": "https://rectitecnic.com/"
+    },
+    {
+      "id": "a1511a91-2320-4596-9730-077948ecdb66",
+      "slug": "auto-palazon-alfafara-a1511a91",
+      "nombre": "Auto Palazón",
+      "ciudad": "Alfafara",
+      "telefono": "625746015",
+      "web": "https://care.grupauto.es/care-center-auto-palazon"
+    },
+    {
+      "id": "3232ac29-2273-4031-8c19-27b63b9fb211",
+      "slug": "autoagro-alfarb-3232ac29",
+      "nombre": "Autoagro",
+      "ciudad": "Alfarb",
+      "telefono": "695032082",
+      "web": "https://autoagro34.wixsite.com/misitio/contato-1"
+    },
+    {
+      "id": "818a9221-9ed1-4d58-98fd-db6af468cdd3",
+      "slug": "tallers-fixbocar-alginet-25f053ef",
+      "nombre": "Tallers Fixbocar",
+      "ciudad": "Alginet",
+      "telefono": "960036929",
+      "web": "https://fixbocar.wixsite.com/tallers"
+    },
+    {
+      "id": "89a55863-e4ad-46e1-ba77-a4607f6ffc69",
+      "slug": "ibertrans-castellon-almassora-89a55863",
+      "nombre": "Ibertrans Castellón",
+      "ciudad": "Almassora",
+      "telefono": "616475993",
+      "web": "https://sites.google.com/view/ibertranscastellon"
+    },
+    {
+      "id": "4111c40a-7bb9-4d5c-ab55-7ad0cd4947df",
+      "slug": "juan-lopez-niceto-almassora-c62d0d98",
+      "nombre": "Radiadores Almazora",
+      "ciudad": "Almassora",
+      "telefono": null,
+      "web": "https://www.radiadoresalmazora.com/es.html"
+    },
+    {
+      "id": "ce7c27fe-a9e8-49c6-8857-58b747d25d1f",
+      "slug": "talleres-rapalo-scania-almassora-ce7c27fe",
+      "nombre": "Talleres Rapalo - Scania",
+      "ciudad": "Almassora",
+      "telefono": "964342950",
+      "web": "https://www.scania.com/es/es/home/admin/misc/dealer/dealer-details.html?dealer=aee2e8a6-748e-4ef9-a7b5-9e1434dec1a0"
+    },
+    {
+      "id": "c34ab533-6046-4136-94d9-5108f1d4a8a0",
+      "slug": "vegaglass-almoradi-c34ab533",
+      "nombre": "VegaGlass Almoradí",
+      "ciudad": "Almoradí",
+      "telefono": "693908799",
+      "web": "https://vegaglass.com/"
+    },
+    {
+      "id": "16f5b313-3409-4c08-8614-2cb504e37e07",
+      "slug": "rectificados-pellicer-alzira-16f5b313",
+      "nombre": "Rectificados Pellicer",
+      "ciudad": "Alzira",
+      "telefono": "962403211",
+      "web": "https://www.rectificadospellicervalencia.com/"
+    },
+    {
+      "id": "73c5a26d-283f-462e-a8f9-dd650dd5e838",
+      "slug": "llantas-fames-aspe-73c5a26d",
+      "nombre": "Llantas Fames",
+      "ciudad": "Aspe",
+      "telefono": "965067882",
+      "web": "https://www.llantasfames.es/"
+    },
+    {
+      "id": "80e7d165-150b-49ff-9edc-14d720c57a62",
+      "slug": "tambo-motorhomes-benicarlo-80e7d165",
+      "nombre": "Tambo Motorhomes",
+      "ciudad": "Benicarló",
+      "telefono": "676930549",
+      "web": "https://tambomotorhomes.com/"
+    },
+    {
+      "id": "d8ae6b83-87a4-4a8e-bdbf-d9c242ca08e5",
+      "slug": "gr-automocio-benimodo-d8ae6b83",
+      "nombre": "GR Automoció",
+      "ciudad": "Benimodo",
+      "telefono": "640690972",
+      "web": "https://grautomociotaller.com"
+    },
+    {
+      "id": "a15fb6dc-5e85-464f-a19f-3ad4b6cbc6c6",
+      "slug": "coches-modern-clasico-benissa-a15fb6dc",
+      "nombre": "Coches Modern Clasico",
+      "ciudad": "Benissa",
+      "telefono": "965275805",
+      "web": "https://modernclasico.es/contact-us"
+    },
+    {
+      "id": "95a48da0-d201-4833-9f98-802dd3453bd6",
+      "slug": "talleres-parodi-biar-biar-95a48da0",
+      "nombre": "Talleres Parodi Biar",
+      "ciudad": "Biar",
+      "telefono": "965803032",
+      "web": "https://www.talleresparodi.es/"
+    },
+    {
+      "id": "5d5efccb-ae93-4210-a151-a553431d06a8",
+      "slug": "c2p-bike-con-dos-pistones-castello-de-la-plana-5d5efccb",
+      "nombre": "C2P Bike - Con Dos Pistones",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964340271",
+      "web": "https://concesionarios.yamaha-motor.es/c2p-bike-castellon-de-la-plana/"
+    },
+    {
+      "id": "17a38a1a-38a5-45d8-996b-966f4b4c9cc0",
+      "slug": "erjoma-s-l-castello-de-la-plana-17a38a1a",
+      "nombre": "Erjoma S.L.",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "964212346",
+      "web": "https://www.erjoma.com/"
+    },
+    {
+      "id": "e2b2ad6b-26ed-4967-8fe8-ef241c6e0bb4",
+      "slug": "mg-taller-auto-castello-de-la-plana-e2b2ad6b",
+      "nombre": "MG Taller Auto",
+      "ciudad": "Castelló de la Plana/Castellón de la Plana",
+      "telefono": "642946107",
+      "web": "https://mg-taller-auto.ueniweb.com/"
+    },
+    {
+      "id": "538e5100-71f4-4c07-a83d-d79bd0e89753",
+      "slug": "riverocar-catarroja-538e5100",
+      "nombre": "Riverocar",
+      "ciudad": "Catarroja",
+      "telefono": "693030630",
+      "web": "https://www.riverocar.com"
+    },
+    {
+      "id": "5dba6bd3-bd46-410d-87d4-a434e32dc2a9",
+      "slug": "renault-dacia-japemasa-cocentaina-cocentaina-5dba6bd3",
+      "nombre": "Renault Dacia Japemasa Cocentaina",
+      "ciudad": "Cocentaina",
+      "telefono": "966500808",
+      "web": "https://www.renaultjapemasa.com/concesionarios/alcoy-cocentaina/"
+    },
+    {
+      "id": "2de6dbbb-10fc-4db6-a34d-ce993bbef4fe",
+      "slug": "kia-valgauto-motor-denia-denia-2de6dbbb",
+      "nombre": "Kia Valgauto Motor Dénia",
+      "ciudad": "Dénia",
+      "telefono": "966449988",
+      "web": "https://www.kia.com/es/concesionarios/valgautomotor/todo-sobre-kia/quienes-somos/"
+    },
+    {
+      "id": "b0c9d63f-3aa2-4fb9-9d9d-fdde9aeb6038",
+      "slug": "peumovil-peugeot-denia-denia-b0c9d63f",
+      "nombre": "Peumóvil Peugeot Dénia",
+      "ciudad": "Dénia",
+      "telefono": "966425504",
+      "web": "https://redcomercial.peugeot.es/peumovil-denia1/contacto/"
+    },
+    {
+      "id": "74f98a46-e99c-4364-b10b-1698a4e6defb",
+      "slug": "sala-hermanos-volkswagen-denia-denia-74f98a46",
+      "nombre": "Sala Hermanos Volkswagen Dénia",
+      "ciudad": "Dénia",
+      "telefono": "966446780",
+      "web": "https://www.gruposala.com/volkswagen/ubicaciones-y-horarios/"
+    },
+    {
+      "id": "7102599f-80a9-4dcc-856e-4af8718ce835",
+      "slug": "automocion-anton-suzuki-elche-elx-elche-7102599f",
+      "nombre": "Automoción Antón Suzuki Elche",
+      "ciudad": "Elx/Elche",
+      "telefono": "965436262",
+      "web": "https://automocionanton.com/"
+    },
+    {
+      "id": "069a2513-b936-4c36-82ae-e37a17df0409",
+      "slug": "ecological-drive-elx-elche-069a2513",
+      "nombre": "Ecological Drive Elche",
+      "ciudad": "Elx/Elche",
+      "telefono": "966613253",
+      "web": "https://www.ecologicaldrive.com/taller/alicante/ecological-drive?id=1"
+    },
+    {
+      "id": "22c170fe-fde2-4189-9e85-0f57694db1b2",
+      "slug": "toyota-medimotors-premium-elche-elx-elche-22c170fe",
+      "nombre": "Toyota Medimotors Premium Elche",
+      "ciudad": "Elx/Elche",
+      "telefono": "965467940",
+      "web": "https://medimotorspremium.es/elche/"
+    },
+    {
+      "id": "678cf929-a171-439d-a20c-2474d067efa4",
+      "slug": "bulcars-finestrat-678cf929",
+      "nombre": "BulCars",
+      "ciudad": "Finestrat",
+      "telefono": "669030558",
+      "web": "https://www.bulcars.com/"
+    },
+    {
+      "id": "73ac68b7-0e45-4317-8b7a-c27476519e02",
+      "slug": "renault-dacia-japemasa-finestrat-finestrat-73ac68b7",
+      "nombre": "Renault Dacia Japemasa Finestrat",
+      "ciudad": "Finestrat",
+      "telefono": "965851354",
+      "web": "https://www.renaultjapemasa.com/concesionarios/finestrat/"
+    },
+    {
+      "id": "0aa13fe2-500a-49b6-9bfe-c44ce117844b",
+      "slug": "carrocerias-tecnocarsa-gandia-0aa13fe2",
+      "nombre": "Carrocerías Tecnocarsa",
+      "ciudad": "Gandia",
+      "telefono": "962965507",
+      "web": "https://tecnocarsa.com.es/"
+    },
+    {
+      "id": "b699edc3-8814-4b18-8b45-477e8dc2bd4e",
+      "slug": "taller-cga-gata-gata-de-gorgos-b699edc3",
+      "nombre": "Taller CGA Gata",
+      "ciudad": "Gata de Gorgos",
+      "telefono": "965756940",
+      "web": "https://tallerescga.com"
+    },
+    {
+      "id": "8800190e-864b-4679-993c-b1094f687370",
+      "slug": "transifret-reparaciones-la-nucia-8800190e",
+      "nombre": "Transifret Reparaciones",
+      "ciudad": "la Nucia",
+      "telefono": "966897970",
+      "web": "https://transifret.com/"
+    },
+    {
+      "id": "3f35c095-7f74-4136-ac93-14adfa49b7cb",
+      "slug": "glassdrive-vall-de-uxo-la-vall-d-uixo-3f35c095",
+      "nombre": "Glassdrive Vall de Uxó",
+      "ciudad": "la Vall d'Uixó",
+      "telefono": "900501501",
+      "web": "https://locator.glassdrive.es/valencia/castellon/la-vall-duixo/glassdrive-vall-de-uxo"
+    },
+    {
+      "id": "687a2515-7127-4a76-bfca-48fcd5d39570",
+      "slug": "novamoto-c3p-la-vall-d-uixo-687a2515",
+      "nombre": "Novamoto C3P",
+      "ciudad": "la Vall d'Uixó",
+      "telefono": "660438096",
+      "web": "https://novamoto.bike/"
+    },
+    {
+      "id": "683aeb81-48d6-494b-9b2c-60a6fc75a2ba",
+      "slug": "remolques-silvestre-la-vall-d-uixo-683aeb81",
+      "nombre": "Remolques Silvestre",
+      "ciudad": "la Vall d'Uixó",
+      "telefono": "964667444",
+      "web": "https://www.remolquessilvestre.com/"
+    },
+    {
+      "id": "3730ac79-d8a2-4649-b128-df41f88c2f08",
+      "slug": "talleres-aram-llocnou-de-la-corona-3730ac79",
+      "nombre": "Talleres Aram",
+      "ciudad": "Llocnou de la Corona",
+      "telefono": "639031993",
+      "web": "https://talleresaram.es/"
+    },
+    {
+      "id": "7c6020c8-9a88-4d40-ae61-cacab6ddae7d",
+      "slug": "eurotaller-talleres-claupa-loriguilla-7c6020c8",
+      "nombre": "Eurotaller Talleres Claupa",
+      "ciudad": "Loriguilla",
+      "telefono": "660371305",
+      "web": "https://www.eurotaller.com/taller/2847/talleres-claupa"
+    },
+    {
+      "id": "fd407aab-21af-4538-94b9-ef5713e5d1ea",
+      "slug": "venture-fleet-los-montesinos-fd407aab",
+      "nombre": "Venture Fleet",
+      "ciudad": "Los Montesinos",
+      "telefono": "965077330",
+      "web": "https://www.venturefleet.com/es/home"
+    },
+    {
+      "id": "dd1b4c53-9203-49a4-9f16-c721a7a06642",
+      "slug": "autoprieto-manises-dd1b4c53",
+      "nombre": "Autoprieto",
+      "ciudad": "Manises",
+      "telefono": "961540800",
+      "web": "https://autoprieto.com/"
+    },
+    {
+      "id": "19306f3e-e656-4222-adc2-98f77af75422",
+      "slug": "tec-niko-taller-manises-19306f3e",
+      "nombre": "Tec-Niko Taller",
+      "ciudad": "Manises",
+      "telefono": "600077057",
+      "web": "https://tec-niko.es/es/"
+    },
+    {
+      "id": "e8265296-f1c2-4c0f-ac3f-8d49c3c04fe2",
+      "slug": "reformcaravan-mutxamel-e8265296",
+      "nombre": "ReformCaravan",
+      "ciudad": "Mutxamel",
+      "telefono": "647666753",
+      "web": "https://www.reformcaravan.es/"
+    },
+    {
+      "id": "ae9b3623-5ec3-401c-adb7-d0b562353848",
+      "slug": "aureba-auto-s-l-oliva-ae9b3623",
+      "nombre": "Aureba Auto S.L.",
+      "ciudad": "Oliva",
+      "telefono": "603770868",
+      "web": "https://talleraurebaauto.es/"
+    },
+    {
+      "id": "e546c9ee-62fe-4798-bc6d-080e6b9b620b",
+      "slug": "ballestas-y-soldaduras-jpe-onda-e546c9ee",
+      "nombre": "Ballestas y Soldaduras JPE",
+      "ciudad": "Onda",
+      "telefono": "964771395",
+      "web": "https://www.jpe.es/"
+    },
+    {
+      "id": "5b9fda11-22b1-47c8-a1c8-80eb9c5299fa",
+      "slug": "monti-cars-onda-5b9fda11",
+      "nombre": "Montí Cars",
+      "ciudad": "Onda",
+      "telefono": "964338635",
+      "web": "https://monticars.es/"
+    },
+    {
+      "id": "514fddb9-53e2-4f81-a327-3babc0c1bdeb",
+      "slug": "auto-dehesa-peugeot-orihuela-514fddb9",
+      "nombre": "Auto Dehesa Peugeot",
+      "ciudad": "Orihuela",
+      "telefono": "965320290",
+      "web": "https://redcomercial.peugeot.es/autodehesa/mantenimiento-servicios/mantenimiento/"
+    },
+    {
+      "id": "4735224f-a8d6-42a7-a911-9df37d24c1c3",
+      "slug": "automoviles-crespo-ford-orihuela-orihuela-4735224f",
+      "nombre": "Automóviles Crespo Ford Orihuela",
+      "ciudad": "Orihuela",
+      "telefono": "966743210",
+      "web": "https://www.automovilescrespo.com/"
+    },
+    {
+      "id": "29da8642-24ed-401d-ad3a-17d9188eafbf",
+      "slug": "moto-mas-pilar-de-la-horadada-29da8642",
+      "nombre": "Moto-Mas",
+      "ciudad": "Pilar de la Horadada",
+      "telefono": "965352763",
+      "web": "https://www.moto-mas.com/es/empresa"
+    },
+    {
+      "id": "7b163bf2-ff8d-4f55-a65a-6df5e420138b",
+      "slug": "taller-hermanos-navarro-pilar-de-la-horadada-7b163bf2",
+      "nombre": "Taller Hermanos Navarro",
+      "ciudad": "Pilar de la Horadada",
+      "telefono": "722819635",
+      "web": "https://esnavarro.es/taller-pilar-de-la-horadada/"
+    },
+    {
+      "id": "ba7ab48b-3600-4f23-948e-02da9a49a268",
+      "slug": "arg-restauracion-riba-roja-de-turia-ba7ab48b",
+      "nombre": "ARG Restauración",
+      "ciudad": "Riba-roja de Túria",
+      "telefono": "668581582",
+      "web": "https://argrestauracion.es/"
+    },
+    {
+      "id": "850e25b7-f3cc-49ea-9022-80a7c7a7406a",
+      "slug": "automocion-benijofar-rojales-850e25b7",
+      "nombre": "Automoción Benijófar",
+      "ciudad": "Rojales",
+      "telefono": "644531029",
+      "web": "https://automocionbenijofar.lovable.app/"
+    },
+    {
+      "id": "5158d620-050a-462f-b936-3b48f75195f8",
+      "slug": "brian-neumaticos-yeray-san-isidro-5158d620",
+      "nombre": "Brian Neumáticos Yeray San Isidro",
+      "ciudad": "San Isidro",
+      "telefono": "635890819",
+      "web": "https://brianneumaticosyeray.com/"
+    },
+    {
+      "id": "67948451-2497-4209-b70a-3e7a59aba00b",
+      "slug": "eci-reparaciones-san-miguel-de-salinas-67948451",
+      "nombre": "ECI Reparaciones",
+      "ciudad": "San Miguel de Salinas",
+      "telefono": "966444437",
+      "web": "https://www.eci-reparaciones.es/"
+    },
+    {
+      "id": "f470f284-d3aa-4fd6-b967-a4e17a44ad80",
+      "slug": "talleres-maestrazgo-s-l-sant-mateu-f470f284",
+      "nombre": "Talleres Maestrazgo, S.L.",
+      "ciudad": "Sant Mateu",
+      "telefono": "964416189",
+      "web": "https://talleresmaestrazgosl.lawebdetutaller.com/"
+    },
+    {
+      "id": "d1768989-0984-4b9a-a185-86d26467bb50",
+      "slug": "burnout-garage-sant-vicent-del-raspeig-san-vicente-del-raspeig-d1768989",
+      "nombre": "Burnout Garage",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "965799818",
+      "web": "https://www.burnoutgaragealc.es/"
+    },
+    {
+      "id": "184f994a-0eda-4411-bc70-97d805495a51",
+      "slug": "renault-dacia-japemasa-san-vicente-sant-vicent-del-raspeig-san-vicente-del-raspeig-184f994a",
+      "nombre": "Renault Dacia Japemasa San Vicente",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "965663911",
+      "web": "https://www.renaultjapemasa.com/concesionarios/san-vicente/"
+    },
+    {
+      "id": "0cae41ec-994e-475d-85d5-23ccf5207df0",
+      "slug": "ruta-y-vida-motorcycles-san-vicente-0cae41ec",
+      "nombre": "Ruta y Vida Motorcycles",
+      "ciudad": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "telefono": "692807367",
+      "web": "https://rutayvida.com/"
+    },
+    {
+      "id": "ff292e36-c13a-4418-9769-c87ef9c7ba15",
+      "slug": "talleres-mundomotor-sedavi-ff292e36",
+      "nombre": "Talleres Mundomotor",
+      "ciudad": "Sedaví",
+      "telefono": "653971526",
+      "web": "https://talleresmundomotor.com"
+    },
+    {
+      "id": "6b886c0a-e9de-4354-9711-b8f3f85e68a6",
+      "slug": "autoespadan-renault-segorbe-segorbe-6b886c0a",
+      "nombre": "Autoespadan Renault Segorbe",
+      "ciudad": "Segorbe",
+      "telefono": "964710108",
+      "web": "https://www.autoespadan.com/"
+    },
+    {
+      "id": "d219e510-76be-4410-8bdb-f2a887e67d12",
+      "slug": "talleres-santi-soneja-d219e510",
+      "nombre": "Talleres Santi",
+      "ciudad": "Soneja",
+      "telefono": "964135125",
+      "web": "https://talleressanti2.lawebdetutaller.com/"
+    },
+    {
+      "id": "3e3c4d0c-cd7d-435f-8057-4a09361c30dd",
+      "slug": "geo-motors-valencia-torrent-3e3c4d0c",
+      "nombre": "Geo Motors Valencia",
+      "ciudad": "Torrent",
+      "telefono": "654198266",
+      "web": "https://geomotorsvalencia.com/"
+    },
+    {
+      "id": "38bc4cb3-ced8-4b33-b5ac-9c6dab80957e",
+      "slug": "talleres-vilop-turis-38bc4cb3",
+      "nombre": "Talleres Vilop",
+      "ciudad": "Turís",
+      "telefono": "962526850",
+      "web": "https://talleresvilop.lawebdetutaller.com/"
+    },
+    {
+      "id": "a44a65dd-24f0-4e0b-adc2-0ca4524d0bee",
+      "slug": "talleres-leivi-s-l-valencia-a44a65dd",
+      "nombre": "Talleres Leivi S.L.",
+      "ciudad": "Valencia",
+      "telefono": "963611371",
+      "web": "https://talleresleivi.com/"
+    },
+    {
+      "id": "7f7cc60f-9104-4665-95b3-f74177d91883",
+      "slug": "glassdrive-villarreal-vila-real-7f7cc60f",
+      "nombre": "Glassdrive Villarreal",
+      "ciudad": "Vila-real",
+      "telefono": "900501501",
+      "web": "https://locator.glassdrive.es/valencia/castellon/vila-real/glassdrive-villarreal"
+    },
+    {
+      "id": "f45a3a98-6344-4ed2-9465-0f78cbeb1cfa",
+      "slug": "movil-amoros-renault-villena-villena-f45a3a98",
+      "nombre": "Móvil Amorós Renault Villena",
+      "ciudad": "Villena",
+      "telefono": "965817081",
+      "web": "https://www.daciamovilamoros.es/"
+    },
+    {
+      "id": "4465e9c9-c286-4dda-bfbf-ce76e5569cd7",
+      "slug": "gaspar-motos-xabia-4465e9c9",
+      "nombre": "Gaspar Motos",
+      "ciudad": "Xàbia/Jávea",
+      "telefono": "965757464",
+      "web": "https://www.gasparmotos.com/"
+    },
+    {
+      "id": "6984acfc-c57c-4006-93c2-f1bada69f017",
+      "slug": "motos-ruta-22-javea-xabia-javea-6984acfc",
+      "nombre": "Motos Ruta 22 Jávea",
+      "ciudad": "Xàbia/Jávea",
+      "telefono": "633538498",
+      "web": "https://ruta22motor.com/"
+    },
+    {
+      "id": "303d72de-671b-4d74-9f91-1809425966f2",
+      "slug": "rtb-motorsport-xirivella-303d72de",
+      "nombre": "RTB Motorsport",
+      "ciudad": "Xirivella",
+      "telefono": "654903905",
+      "web": "https://rtb-motorsport.ueniweb.com/"
+    }
+  ]
+}
