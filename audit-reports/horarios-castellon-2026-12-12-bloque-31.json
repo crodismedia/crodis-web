@@ -1,0 +1,616 @@
+{
+  "municipio": "Castellón de la Plana",
+  "fecha": "2026-12-12",
+  "alcance": "Búsqueda en bloque de 31 fichas sin horario; horarios parciales y orientativos no equivalen a confirmación directa",
+  "actualizados": [
+    {
+      "slug": "a-motos-castello-de-la-plana-a03e14ff",
+      "nombre": "A.MOTOS",
+      "horario": "Lunes a jueves: 09:30–13:30 / 15:30–19:30; viernes: 09:30–13:30 / 16:30–19:30; sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "16:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            },
+            {
+              "cierre": "19:30",
+              "apertura": "15:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://talleraqui.com/p/amotos-3363 | https://coparking.ch/es/Spain/taller-reparacion-coches/a-motos-21540 | https://talleraqui.com/p/amotos-3363 | https://coparking.ch/es/Spain/taller-reparacion-coches/a-motos-21540",
+      "observaciones": "Dirección 87 y teléfono coincidentes en dos fuentes públicas; Pistonify indica 89. Sin llamada. | Dos directorios coinciden exactamente en horario, teléfono y dirección; posible origen común."
+    },
+    {
+      "slug": "ap-motors-castello-de-la-plana-787a136c",
+      "nombre": "AP Motors",
+      "horario": "Lunes a jueves: 09:00–17:00; viernes consultar; sábado y domingo cerrado (orientativo)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://autojam.es/directorio/ficha/ap-motors-castellon-de-la-plana-6110/ | https://guiademecanicos.es/empresas/ap-motors-castellon-de-la-plana/ | https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-90-12&lang=es | https://autojam.es/directorio/ficha/ap-motors-castellon-de-la-plana-6110/ | https://guiademecanicos.es/empresas/ap-motors-castellon-de-la-plana/",
+      "observaciones": "Dirección comercial coincidente en dos directorios; teléfono de AutoJam, distinto del registro de Pistonify. Confirmación telefónica pendiente. | AutoJam actualizado 02/11/2026 publica cierre viernes a domingo. Identidad corroborada en Guía de Mecánicos; horario de una sola fuente, viernes no confirmado independientemente."
+    },
+    {
+      "slug": "autotaller-manolo-motor-castello-de-la-plana-a8c46aa5",
+      "nombre": "Autotaller Manolo Motor",
+      "horario": "Lunes a viernes: 08:30–20:00; sábado: 09:30–13:30; domingo consultar (orientativo)",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [
+            {
+              "cierre": "13:30",
+              "apertura": "09:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "20:00",
+              "apertura": "08:30"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://r.ecosanum.com/taller-mecanico/castellon/autotaller-manolo-motor/ | https://alpha.frenchiemania.com/taller-mecanico/castellon/autotaller-manolo-motor/ | https://www.autingo.es/taller-mecanico/castellon/castellon/autotaller-manolo-motor",
+      "observaciones": "Recuperación de URL histórica 404 el 2026-11-28. Dirección coincidente en https://localitybiz.es/comunidad-valenciana/vehiculo-de-motor-en-castell%C3%B3n-de-la-plana y https://asesoria.emlb.es/12-mejores-taller-mecanico-en-castellon/ ; teléfono 627796357 publicado en ecosanum y localitybiz. No se confunde con Talleres Manolo de Jordi Juan 53. Web manolomotor.com no accesible en comprobación, no se publica; horario no confirmado. | Directorio con teléfono y dirección exactos; Autingo coincide en horario del martes, no publica semana completa. Sábado según primera fuente; web indicada no accesible."
+    },
+    {
+      "slug": "motocas-castellon-castello-de-la-plana-2d889a1b",
+      "nombre": "MotoCas Castellón",
+      "horario": "Lunes a viernes: 09:00–17:00 (franja coincidente); web de cita previa indica hasta las 19:00, confirmar cierre y fin de semana",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "17:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": "623411521",
+      "fuente": "https://motocas.es/contacto/ | https://motocas.es/taller/ | https://www.cylex.es/castellon-de-la-plana/motocas---concesionario-zontes-y-hero-14014373.html | https://motocas.es/cita-previa/ | https://motocas.es/taller/ | https://www.cylex.es/castellon-de-la-plana/motocas---concesionario-zontes-y-hero-14014373.html",
+      "observaciones": "WhatsApp directo de taller. Comparte teléfono general con Aixam Castellón (nave 67); actividad y acceso taller distintos en nave 68. | Web oficial de cita previa indica 09:00–19:00; Cylex 20/06/2026 indica 09:00–17:00. Solo se registra franja común, no cierre definitivo. WhatsApp de taller oficial 623411521."
+    },
+    {
+      "slug": "neumajet-jyd-motor-2-castello-de-la-plana-ba998c70",
+      "nombre": "Neumajet JyD Motor 2",
+      "horario": "Lunes a viernes: 09:00–13:00 (franja coincidente; tardes consultar); sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "13:00",
+              "apertura": "09:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": null,
+      "fuente": "https://empresite.eleconomista.es/NEUMAJET-JD.html | https://map24.es/taller-de-automoviles/valencian-community/730272 | https://firmania.es/castellon-de-la-plana/neumajet-jyd-motor2-1670503",
+      "observaciones": "Revisado 2026-08-14: razón social, teléfono fijo, domicilio y actividad confirmados; añadido móvil publicado por el negocio. Horario no confirmado.\nSegunda pasada 2026-08-14: teléfono, dirección y servicios coherentes; horario no localizado en una fuente pública suficientemente fiable.\nTercera pasada 2026-08-14: búsqueda adicional sin horario suficientemente confirmado; se conservan los datos contrastados.\nREVISIÓN 2026-08-21: fijo, móvil, domicilio y actividad se conservan; horario no confirmado.\nREVISIÓN 2026-08-22: fijo, móvil, Camino Cova Colom 2 y actividad se conservan; horario no confirmado.\nREVISIÓN 2026-08-24: Facebook y registros empresariales mantienen 964 244 601, 640 132 006, Camino Cova Colom 2 y actividad de reparación. El horario localizado corresponde a otra ubicación y no se migra.\nREVISIÓN 2026-08-25: Teléfonos y dirección confirmados en fuentes empresariales y perfil público; el horario localizado corresponde a otra sede en Cabanes, por lo que no se añade. | Fuentes coinciden en teléfono, dirección número 6, apertura 09:00 y cierre fin de semana. Discrepan en cierre entre 13:00 y 19:00; solo franja común. Nombre comercial DV Garage (neumajet JyD, S.L.U). Dirección previa número 2 queda pendiente de verificación."
+    },
+    {
+      "slug": "taller-folch-castello-de-la-plana-f875fe9a",
+      "nombre": "Taller Folch",
+      "horario": "Lunes a viernes: 09:00–14:00 / 16:00–18:00 (franjas coincidentes; horario completo consultar); sábado y domingo cerrado",
+      "horarios": {
+        "lunes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "jueves": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "martes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "sabado": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "domingo": {
+          "turnos": [],
+          "cerrado": true
+        },
+        "viernes": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        },
+        "miercoles": {
+          "turnos": [
+            {
+              "cierre": "14:00",
+              "apertura": "09:00"
+            },
+            {
+              "cierre": "18:00",
+              "apertura": "16:00"
+            }
+          ],
+          "cerrado": false
+        }
+      },
+      "whatsapp": "654377767",
+      "fuente": "https://bizoo.es/es/listings/taller-folch | https://talleraqui.com/p/taller-folch-3248 | https://carfix360.es/castellon/castellon-de-la-plana/taller-folch/ | https://talleraqui.com/p/taller-folch-3248 | https://saboritcb.es/taller-folch/ | https://bizoo.es/es/listings/taller-folch",
+      "observaciones": "Dirección, teléfono y actividad coinciden en fuentes públicas, incluida ficha comercial del taller. Sin llamada. | Dos directorios publican 09:00–14:00 / 16:00–19:00; ficha comercial Bizoo indica 08:00–18:00. Solo franjas de coincidencia. WhatsApp comercial publicado por Bizoo."
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Auto Mecánica Clemente",
+      "slug": "auto-mecanica-clemente-castello-de-la-plana-6de18f25",
+      "telefono": "964207101",
+      "direccion": "Carrer de Benitandús, 3",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "C2P Bike - Con Dos Pistones",
+      "slug": "c2p-bike-con-dos-pistones-castello-de-la-plana-5d5efccb",
+      "telefono": "964340271",
+      "direccion": "Calle Panderola, 1 (acceso taller por calle Río Ebro, 24)",
+      "web": "https://concesionarios.yamaha-motor.es/c2p-bike-castellon-de-la-plana/",
+      "resultado": "Horarios de taller y venta discordantes; Partoo indica 08:00–16:30 en nombre, concesionariosdemotos indica 08:00–14:00 L-V. No confirmado en web Yamaha."
+    },
+    {
+      "nombre": "Carrocerías Arenal S.L.",
+      "slug": "carrocerias-arenal-s-l-castello-de-la-plana-25d92b91",
+      "telefono": "964212876",
+      "direccion": "Carrer de Concepción Arenal, 5",
+      "web": null,
+      "resultado": "Carfy indica horario no facilitado; otros resultados de identidad, no horario."
+    },
+    {
+      "nombre": "Castellonense de Reparaciones",
+      "slug": "castellonense-de-reparaciones-castello-de-la-plana-af221bb2",
+      "telefono": "964240046",
+      "direccion": "Pasaje Bulevar Vicente Blasco Ibáñez, 1, bajo",
+      "web": null,
+      "resultado": "Direcciones discrepantes entre Páginas Amarillas y TallerMap."
+    },
+    {
+      "nombre": "Dijosa Azahar S.L.",
+      "slug": "dijosa-azahar-s-l-castello-de-la-plana-052d2839",
+      "telefono": "964219874",
+      "direccion": "Polígono Industrial Los Cipreses, nave 98",
+      "web": null,
+      "resultado": "Directorios encontrados sin horario verificable."
+    },
+    {
+      "nombre": "Erjoma S.L.",
+      "slug": "erjoma-s-l-castello-de-la-plana-17a38a1a",
+      "telefono": "964212346",
+      "direccion": "Carretera de València, km 64,1",
+      "web": "https://www.erjoma.com/",
+      "resultado": "Nexo Mecánico publica intervalos inconsistentes, no se incorporan."
+    },
+    {
+      "nombre": "Federico Ibáñez Ibáñez S.L.",
+      "slug": "federico-ibanez-ibanez-s-l-castello-de-la-plana-17a73308",
+      "telefono": "964219983",
+      "direccion": "Carrer del Cronista Muntaner, 14",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Guzmán Albiol L.",
+      "slug": "guzman-albiol-l-castello-de-la-plana-0987eaac",
+      "telefono": "964284440",
+      "direccion": "Calle Alcossebre, 27",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "José Miguel Luna Tello",
+      "slug": "jose-miguel-luna-tello-castello-de-la-plana-19338445",
+      "telefono": "964237718",
+      "direccion": "Camí de la Plana, 65",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "José Miguel Viciano Ortiz",
+      "slug": "jose-miguel-viciano-ortiz-castello-de-la-plana-4ebc38d8",
+      "telefono": "964261118",
+      "direccion": "Carrer de Puig Roda, 14",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Juan Miguel Polo Taller Eléctrico",
+      "slug": "juan-miguel-polo-taller-electrico-castello-de-la-plana-074420fd",
+      "telefono": "964214184",
+      "direccion": "Carrer de Sidro Vilarroig, 28",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Maestro Taller Mecánico de Automóviles",
+      "slug": "maestro-taller-mecanico-de-automoviles-castello-de-la-plana-fd042dfe",
+      "telefono": "610899410",
+      "direccion": "Carrer del Mestre Llorens, 2",
+      "web": null,
+      "resultado": "Un directorio publica cierre lunes y viernes, no corroborado."
+    },
+    {
+      "nombre": "Martos Simarro J.E.",
+      "slug": "martos-simarro-j-e-castello-de-la-plana-4708ae4e",
+      "telefono": "964207382",
+      "direccion": "Polígono Pullman, 286",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Mecánica Andrés",
+      "slug": "mecanica-andres-castello-de-la-plana-e979cd6f",
+      "telefono": "964210540",
+      "direccion": "Avenida de l’Alcora, 298",
+      "web": null,
+      "resultado": "Autingo indica solo jueves y otro teléfono; no se obtiene semana completa."
+    },
+    {
+      "nombre": "MG Taller Auto",
+      "slug": "mg-taller-auto-castello-de-la-plana-e2b2ad6b",
+      "telefono": "642946107",
+      "direccion": "Polígono Industrial Fadrell, nave 36",
+      "web": "https://mg-taller-auto.ueniweb.com/",
+      "resultado": "Web propia y Cylex sin horario; tallerjoancarles lo marca desconocido."
+    },
+    {
+      "nombre": "Moto Activa",
+      "slug": "moto-activa-castello-de-la-plana-74b51713",
+      "telefono": "964204714",
+      "direccion": "Calle Bulgaria, 11 B",
+      "web": "https://motoactiva.com/",
+      "resultado": "Directorios discrepan en apertura del miércoles y no separan venta de taller."
+    },
+    {
+      "nombre": "Moto Motor Molina",
+      "slug": "moto-motor-molina-castello-de-la-plana-6faba358",
+      "telefono": "964295712",
+      "direccion": "Polígono Industrial Estadio, nave 35",
+      "web": null,
+      "resultado": "Dos horarios distintos y dirección discrepante."
+    },
+    {
+      "nombre": "Neumáticos Aba",
+      "slug": "neumaticos-aba-castello-de-la-plana-6cdf267d",
+      "telefono": "964235766",
+      "direccion": "Avenida de Lairón, 34",
+      "web": null,
+      "resultado": "AutoJam publica horario, pero actividad actual no suficientemente confirmada."
+    },
+    {
+      "nombre": "Paint Car S.L.",
+      "slug": "paint-car-s-l-castello-de-la-plana-9356286d",
+      "telefono": "964255641",
+      "direccion": "Camí Pi Gros, 48",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "PAINTCAR",
+      "slug": "paintcar-castello-de-la-plana-1e47b502",
+      "telefono": "625039619",
+      "direccion": "POLIG. FADRELL, C. MONTANJEOS NAVE 42",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Salzur C.B.",
+      "slug": "salzur-c-b-castello-de-la-plana-d33f7da0",
+      "telefono": "964216234",
+      "direccion": "Carretera de Ribesalbes, 168",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Talleres Briki Motors 43",
+      "slug": "talleres-briki-motors-43-castello-de-la-plana-227bdfc2",
+      "telefono": "697593484",
+      "direccion": "Avenida Tombatossals, 28",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    },
+    {
+      "nombre": "Talleres Mónaco",
+      "slug": "talleres-monaco-castello-de-la-plana-c0b90b35",
+      "telefono": "631240653",
+      "direccion": "Camí Quadra del Borriolenc, 14",
+      "web": null,
+      "resultado": "Horario hallado con otro teléfono; identidad no suficientemente corroborada."
+    },
+    {
+      "nombre": "Talleres Padilla",
+      "slug": "talleres-padilla-castello-de-la-plana-c93fb6da",
+      "telefono": "964216583",
+      "direccion": "Calle Pintor Ribera, 7",
+      "web": null,
+      "resultado": "Carfy no facilita horario."
+    },
+    {
+      "nombre": "Talleres Salvador Castelló",
+      "slug": "talleres-salvador-castello-castello-de-la-plana-5de01a76",
+      "telefono": "964223014",
+      "direccion": "Carrer de l'Alcalde Tàrrega, 27",
+      "web": null,
+      "resultado": "Sin horario suficientemente respaldado en las búsquedas de este bloque."
+    }
+  ],
+  "recuento": {
+    "alicante_ciudad": 14,
+    "castellon_ciudad": 25,
+    "total": 748
+  }
+}
