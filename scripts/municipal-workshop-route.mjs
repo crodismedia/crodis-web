@@ -1,5 +1,17 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  // Coincidencias cartográficas comprobadas 13/12/2026.
+  ["auto-almela-pego-40c8c03a",["Auto Almela, Polígono Sequies, 4, 03780, Pego, Alicante, España","ChIJLzZ0suvkYQ0RUnuh8uKUqCI"]],
+  ["auto-betxi-s-l-betxi-46e49d41",["Auto-Betxí, S.L., Polígono Industrial El Canyaret, nave 6, 12549, Betxí, Castellón, España","ChIJRclfYQ8JYA0RJ0eaOTZ4y6c"]],
+  ["auto-bot-elda-15767110",["Auto-Bot, Avenida Ronda, 33, 03600, Elda, Alicante, España","ChIJQ3eJRtrEYw0RBu5rD3eqmFs"]],
+  ["autos-escandinavia-altea-28118fe3",["Autos Escandinavia, Partida Cap-Blanch, 98, 03590, Altea, Alicante, España","ChIJSdx-ZFsBYg0R16l1pygHDeA"]],
+  ["diagonal-electromecanica-alacant-841333d6",["Diagonal Electromecánica, Calle Diagonal, 26, 03009, Alacant, Alicante, España","ChIJMUoiePo2Yg0RzWlE3j2V8os"]],
+  ["motorauto-monovar-ae217d81",["Motorauto, Carrer Carles Tortosa, 8, 03640, Monòver, Alicante, España","ChIJH5gRtm7DYw0RWOCM9aPMVwY"]],
+  ["movilsa-sant-joan-d-alacant-5c916e72",["Movilsa, Carretera Valencia, km 88,8, 03550, Sant Joan d'Alacant, Alicante, España","ChIJnV_EpfQ5Yg0RKhH80PYzqYU"]],
+  ["taller-vifran-car-repair-valencia-a4434508",["Taller Vifran Car Repair, Calle Paco Sanz, 6, 46017, València, Valencia, España","ChIJ_4MJv7pPYA0RKOe2dWdpzy0"]],
+  ["talleres-dinelsa-novelda-eefb5d4e",["Talleres Dinelsa, Avenida de la Libertad, 12, 03660, Novelda, Alicante, España","ChIJe2kyNW3GYw0RtljNc1KNa3Q"]],
+  ["talleres-just-valencia-02a5fc3b",["Talleres Just, Calle Baja del Mar, 17, 46024, València, Valencia, España","ChIJqwAxbS1JYA0RThK_WCGcWtI"]],
+  ["talleres-rafa-molina-la-vall-d-uixo-387ab3e4",["Talleres Rafa Molina, Polígono Industrial Belcaire, calle C, nave 513, 12600, la Vall d'Uixó, Castellón, España","ChIJEXQ6iTwRYA0RZhrJk1dOqBY"]],
   ["confortauto-doctor-jimenez-diaz-alicante-9e7a6f8b",["Confortauto Neumáticos Soledad, Avenida Doctor Jiménez Díaz 22, 03005 Alicante, España","ChIJBVQN51g2Yg0R5tgblNPFYpQ"]],
   // Place IDs documentados en auditorías previas de horarios.
   ["talleres-medina-xativa-96691026",["Talleres Medina, Polígono Industrial F, nave 4, 46800, Xàtiva, Valencia, España","ChIJtxRr2gKiYQ0RIxAaO4LmEKM"]],
