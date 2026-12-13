@@ -1,5 +1,19 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  // Auditoría de 50 fichas (13/12/2026): destinos contrastados por identidad y dirección.
+  ["remolques-abargues-ludiente-81f356e9",["Remolques Abargues, Carretera de Argelita 23, 12123 Ludiente, Castellón, España","ChIJSW50sXPcXw0RJGlOXdhxvzs"]],
+  ["casteauto-castello-9f013733",["Casteauto, Carrer de la Diputació 26, 46270 Castelló, Valencia, España","ChIJIz0jBXOkYQ0RaZPMstISyGM"]],
+  ["joyka-car-castello-8d88d560",["Joyka Car, Carrer de Salvador Pons 17, 46270 Castelló, Valencia, España","ChIJT2kWB_mlYQ0RkpES_a5SEnQ"]],
+  ["reparacions-i-modificacions-mecafred-castello-705fa634",["Rep i Mod Mecafred, Polígono Industrial El Pla, 46270 Castelló, Valencia, España","ChIJT7ZnZ8yhYQ0Rp-TAqhczUG0"]],
+  ["sc-automocio-castello-4ef26be3",["SC Automoció, Plaça Dr. F Picornell 6, 46270 Castelló, Valencia, España","ChIJzVcipA-kYQ0R99hVxyJ-vJo"]],
+  ["talleres-momparler-castello-91489cc3",["Talleres Momparler, carretera de Sant Joan de l'Ènova, 46270 Castelló, Valencia, España","ChIJdQIAAASkYQ0RZJ7MaRcTIy4"]],
+  ["autos-alfredo-benissoda-69de8f0e",["Autos Alfredo, Polígono Industrial Las Delicias, nave 52, 46869 Benissoda, Valencia, España","ChIJQS6xuV2dYQ0RgHyEnJMipWM"]],
+  ["fibra-de-vidrio-alborache-alborache-dffb80b1",["Fibra de Vidrio Alborache, Partida Arnachares 3, 46369 Alborache, Valencia, España","ChIJJ_WkamTjYA0RiUpwzBDgmtY"]],
+  ["atm-chiptuning-altea-677bd68c",["ATM-Chiptuning España, carretera N-332, partida El Planet 156 L, 03590 Altea, Alicante, España","ChIJuygOxAAEYg0RtvWDBgLRTG8"]],
+  ["car-clinic-altea-05bb2c20",["Car Clinic Altea, Partida Cap-Blanch 75, 03590 Altea, Alicante, España","ChIJhaVa_F0BYg0RSZ8B1XFNUws"]],
+  ["taller-de-neumaticos-jose-gato-senija-8695b836",["Taller de neumáticos José Gato, Avenida Constitución 46, 03729 Senija, Alicante, España","ChIJmc9aZnABnhIRymjSrOIQpRQ"]],
+  ["the-mechanic-automocion-castello-de-la-plana-d6f40398",["The Mechanic Automoción, Camí del Serradal 9, 12100 Grau de Castelló, Castellón, España","ChIJiUiGNPb_nxIRjJw0tsyxkvo"]],
+  ["glassdrive-castellon-poligono-castello-de-la-plana-38228a20",["Glassdrive Castellón Polígono, P.I. Los Cipreses 33B, 12006 Castelló de la Plana, Castellón, España","ChIJkaWV-LwAYA0RKYbVflmoojM"]],
   [
     "automocion-utiel-s-l-utiel-45ada907",
     [
