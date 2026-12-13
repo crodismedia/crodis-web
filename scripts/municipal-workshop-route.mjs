@@ -1,5 +1,13 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["taller-cga-alcublas-43785aa3",["Taller CGA, Calle Ronda 6, 46172 Alcublas, Valencia","ChIJ-Z9Mj26PYA0Rcd0POmC_yro"]],
+  ["auto-arguelles-fontanars-dels-alforins-f1c7b81b",["Auto Argüelles, Camino Naus Artesanals 6, 46635 Fontanars dels Alforins, Valencia","ChIJsWkTBEdlYQ0RJmRtfm9zqHE"]],
+  ["eliteauto-favara-2fe72cf3",["EliteAuto, Carrer Villelaure 9, 46614 Favara, Valencia","ChIJa3CUlq7HYQ0ROmjFJu5CJFo"]],
+  ["gimensa-service-car-carcer-b13725ec",["Gimensa Service Car, Avinguda Riu Xúquer 6, 46294 Càrcer, Valencia","ChIJqcfWdtWgYQ0RX2u1r4GSaFg"]],
+  ["ismail-cars-alcantera-de-xuquer-70b25120",["Ismail Cars, Avinguda de la Ribera Alta 16, 46293 Alcàntera de Xúquer, Valencia","ChIJcUq48hShYQ0R4ssl3A8Nvxg"]],
+  ["tallers-mendez-rotova-09ec2e65",["Tallers Méndez, Avenida Jaume I 2, 46725 Ròtova, Valencia","ChIJUWV_LKHrYQ0Rk7enMeJI5zE"]],
+  ["vimart-xapa-i-pintura-alfarrasi-29e71f4d",["Vimart, Carrascalet 9, 46893 Alfarrasí, Valencia","ChIJafzDLNabYQ0RqxcHtiXgzu4"]],
+  ["talleres-arturo-villar-castello-33a29da8",["Talleres Arturo Villar Aznar, Calle Proyecto 8, 4B, 46270 Castelló, Valencia","ChIJb_1WQQ2kYQ0RTg7wVG1HWHs"]],
   ["fabi-auto-chapa-pintura-aspe-0e539a27",["Fabi Auto Chapa y Pintura, Avenida Tres de Agosto 90, 03680 Aspe, Alicante","ChIJcQjxyu_HYw0RL071LCCpB6I"]],
   ["auto-banis-benidorm-76a56cdf",["Auto Banis, Calle Velázquez 11 bajo B, 03502 Benidorm, Alicante, España","ChIJG1TwknAFYg0RncZIN3mZv1k"]],
   ["automecanica-jose-navarro-mutxamel-6f0d5b2d",["Automecánica José Navarro, Carrer Dolores 4, 03110 Mutxamel, Alicante, España","ChIJDRaa2Ag6Yg0RKCthA-H9nbk"]],
