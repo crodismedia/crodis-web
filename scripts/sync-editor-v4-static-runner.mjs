@@ -45,3 +45,5 @@ try{
 // Regenerar las cinco altas de Llocnou de Sant Jeroni, Piles, Dos Aguas y Llutxent (13/12/2026).
 
 // Regenerar las ocho altas verificadas de Alcàntera de Xúquer, Càrcer, Estivella, Favara, Fontanars dels Alforins y Benferri (13/12/2026).
+
+// Regenerar las dos altas verificadas de Benissoda y Alborache (13/12/2026).
