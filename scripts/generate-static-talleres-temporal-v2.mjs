@@ -296,7 +296,7 @@ function view(t) {
     t.maps_url
   ].map(safeURL).find(Boolean) || (
     address
-      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${address}, España`)}`
+      ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${name}, ${address}, España`)}`
       : ''
   );
 
