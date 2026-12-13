@@ -1,5 +1,14 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  // Segundo grupo de coincidencias cartográficas comprobadas 13/12/2026.
+  ["talleres-zara-valencia-de5042d1",["Talleres Zara, Calle Guardia Civil, 9, 46020, València, Valencia, España","ChIJo0umGaFIYA0R6G96HRhIZyM"]],
+  ["talleres-mafer-castello-de-la-plana-5abb013c",["Talleres Mafer, Avenida Castell Vell, 147, naves 1 y 2, Polígono Industrial Peri 11, 12004, Castelló de la Plana, Castellón, España","ChIJCQ7bB03-Xw0RLMPLuBCaBnI"]],
+  ["talleres-martos-valencia-a81e7206",["Talleres Martos, Duque de Gaeta 54, 46022, València, Valencia, España","ChIJCVWzN5JIYA0R8hibGZoqVlk"]],
+  ["jra-valencia-0e034f7f",["Talleres J.R.A., S.L., Carrer de Fontanars dels Alforins, 33, 46014, València, Valencia, España","ChIJzRMI9z1PYA0RBAm9nGBZazQ"]],
+  ["lexus-castellon-castello-de-la-plana-67ed6908",["Lexus Castellón, Carrer de Grècia, 29, Ciudad del Transporte II, 12006, Castelló de la Plana, Castellón, España","ChIJ6UrSUKsAYA0RJ_5J4TmDetk"]],
+  ["tres-cruces-valencia-bec436ab",["Tres Cruces, Avenida Tres Cruces, 26, 46014, València, Valencia, España","ChIJsdFHxAxPYA0R0FRCrDPsfUw"]],
+  ["talleres-rufo-valencia-74e79741",["Talleres Rufo, Calle Obispo Puchol Montis, 16, 46025, Valencia, Valencia, España","ChIJXQGSr_JFYA0RGVWRVG1iUYI"]],
+  ["talleres-solmar-hermanos-soliva-castello-de-la-plana-049d2881",["Talleres Solmar - Hermanos Soliva, Avinguda de Barcelona, Polígono Estadio, nave 58, 12004, Castelló de la Plana, Castellón, España","ChIJn5AVNzL-Xw0RXSyIVRGmNWc"]],
   ["jf-motors-onda-onda-1e98d236",["JF Motors Automoción Fuentes 2018, Avinguda Mediterrani 28, 12200 Onda, Castellón, España","ChIJncHI1mgKYA0R68UTs0E7YvQ"]],
   // Coincidencias cartográficas comprobadas 13/12/2026.
   ["auto-almela-pego-40c8c03a",["Auto Almela, Polígono Sequies, 4, 03780, Pego, Alicante, España","ChIJLzZ0suvkYQ0RUnuh8uKUqCI"]],
