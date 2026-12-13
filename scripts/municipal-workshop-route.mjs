@@ -1,5 +1,9 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["auto-banis-benidorm-76a56cdf",["Auto Banis, Calle Velázquez 11 bajo B, 03502 Benidorm, Alicante, España","ChIJG1TwknAFYg0RncZIN3mZv1k"]],
+  ["automecanica-jose-navarro-mutxamel-6f0d5b2d",["Automecánica José Navarro, Carrer Dolores 4, 03110 Mutxamel, Alicante, España","ChIJDRaa2Ag6Yg0RKCthA-H9nbk"]],
+  ["automocion-ch-motor-petrer-c401aa77",["Automoción CH Motor, Carrer Comparsa Estudiants 1, 03610 Petrer, Alicante, España","ChIJ983D2_3FYw0RgUYkQlpLbVo"]],
+  ["motos-lozano-mx-center-petrer-c9044b8d",["Lozano MX Center, Carrer Nord 15 bajo izquierda, 03610 Petrer, Alicante, España","ChIJF22QlRHbYw0Rh251WBFlbvk"]],
   ["logistica-46-truck-garage-46-benferri-ebdced11",["Logística 46, Truck Garage 46, CV-870, 03316 Benferri, Alicante, España","ChIJjTKUmsSZYw0R-k990fV7Hgo"]],
   // Auditoría de 50 fichas (13/12/2026): destinos contrastados por identidad y dirección.
   ["remolques-abargues-ludiente-81f356e9",["Remolques Abargues, Carretera de Argelita 23, 12123 Ludiente, Castellón, España","ChIJSW50sXPcXw0RJGlOXdhxvzs"]],
