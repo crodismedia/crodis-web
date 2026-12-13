@@ -39,3 +39,5 @@ try{
 // Regeneración de horarios PowerFix, Speed Motors, Beralcar y Wall-auto.
 
 // Regenerar las cuatro altas verificadas de Macastre, Senija y Daimús (13/12/2026).
+
+// Regenerar las cinco altas verificadas de Benicolet, Llutxent, Albalat dels Tarongers y Benirredrà (13/12/2026).
