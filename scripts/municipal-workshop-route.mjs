@@ -1,5 +1,6 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["fabi-auto-chapa-pintura-aspe-0e539a27",["Fabi Auto Chapa y Pintura, Avenida Tres de Agosto 90, 03680 Aspe, Alicante","ChIJcQjxyu_HYw0RL071LCCpB6I"]],
   ["auto-banis-benidorm-76a56cdf",["Auto Banis, Calle Velázquez 11 bajo B, 03502 Benidorm, Alicante, España","ChIJG1TwknAFYg0RncZIN3mZv1k"]],
   ["automecanica-jose-navarro-mutxamel-6f0d5b2d",["Automecánica José Navarro, Carrer Dolores 4, 03110 Mutxamel, Alicante, España","ChIJDRaa2Ag6Yg0RKCthA-H9nbk"]],
   ["automocion-ch-motor-petrer-c401aa77",["Automoción CH Motor, Carrer Comparsa Estudiants 1, 03610 Petrer, Alicante, España","ChIJ983D2_3FYw0RgUYkQlpLbVo"]],
