@@ -37,3 +37,5 @@ try{
 // Regeneración de horarios de ELAT, Taller Domingo e Hijos y Taller Alhama.
 
 // Regeneración de horarios PowerFix, Speed Motors, Beralcar y Wall-auto.
+
+// Regenerar las cuatro altas verificadas de Macastre, Senija y Daimús (13/12/2026).
