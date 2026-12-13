@@ -53,3 +53,5 @@ try{
 // Regenerar las siete altas verificadas de Alfarrasí y Castelló (13/12/2026).
 
 // Regenerar las dos altas verificadas de Antella y Torres Torres (13/12/2026).
+
+// Regenerar alta de Remolques Abargues en Ludiente (13/12/2026).
