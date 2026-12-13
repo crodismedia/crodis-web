@@ -1,5 +1,6 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["logistica-46-truck-garage-46-benferri-ebdced11",["Logística 46, Truck Garage 46, CV-870, 03316 Benferri, Alicante, España","ChIJjTKUmsSZYw0R-k990fV7Hgo"]],
   // Auditoría de 50 fichas (13/12/2026): destinos contrastados por identidad y dirección.
   ["remolques-abargues-ludiente-81f356e9",["Remolques Abargues, Carretera de Argelita 23, 12123 Ludiente, Castellón, España","ChIJSW50sXPcXw0RJGlOXdhxvzs"]],
   ["casteauto-castello-9f013733",["Casteauto, Carrer de la Diputació 26, 46270 Castelló, Valencia, España","ChIJIz0jBXOkYQ0RaZPMstISyGM"]],
