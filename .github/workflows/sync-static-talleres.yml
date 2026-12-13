@@ -10,6 +10,8 @@ on:
     paths:
       - 'scripts/sync-editor-v4-static.mjs'
       - 'scripts/sync-editor-v4-static-runner.mjs'
+      - 'scripts/unificar-rutas-talleres.mjs'
+      - 'scripts/municipal-workshop-route.mjs'
       - 'scripts/shorten-static-workshop-titles.mjs'
       - 'scripts/filtrar-municipios-con-talleres.mjs'
       - 'scripts/generate-static-municipios.mjs'
@@ -77,6 +79,12 @@ jobs:
       - name: Acortar títulos largos de fichas estáticas
         run: node scripts/shorten-static-workshop-titles.mjs
 
+      - name: Unificar y comprobar rutas Cómo llegar de fichas y tarjetas
+        run: |
+          node scripts/unificar-rutas-talleres.mjs --self-test
+          node scripts/unificar-rutas-talleres.mjs
+          node scripts/unificar-rutas-talleres.mjs --check
+
       - name: Validar que no se publique contenido dinámico
         run: |
           test -d talleres
@@ -94,7 +102,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add talleres.html talleres provincias municipios index.html js/catalogo-municipios-estatico.js sitemap-talleres.xml sitemap-municipios.xml datos/static-sync-cursor.json
+          git add talleres.html talleres provincias municipios servicios pages index.html js/catalogo-municipios-estatico.js sitemap-talleres.xml sitemap-municipios.xml datos/static-sync-cursor.json
           git commit -m "Publicar cambios estáticos del Editor V4"
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then
