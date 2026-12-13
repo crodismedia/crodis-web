@@ -1,5 +1,6 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["confortauto-doctor-jimenez-diaz-alicante-9e7a6f8b",["Confortauto Neumáticos Soledad, Avenida Doctor Jiménez Díaz 22, 03005 Alicante, España","ChIJBVQN51g2Yg0R5tgblNPFYpQ"]],
   // Place IDs documentados en auditorías previas de horarios.
   ["talleres-medina-xativa-96691026",["Talleres Medina, Polígono Industrial F, nave 4, 46800, Xàtiva, Valencia, España","ChIJtxRr2gKiYQ0RIxAaO4LmEKM"]],
   ["motos-ruta-22-javea-xabia-javea-6984acfc",["Motos Ruta 22 Jávea, Calle de la Falzia, 2, locales 2 y 3, 03738, Xàbia, Alicante, España","ChIJI1UbenoPnhIR7ZZWuAs0eLA"]],
