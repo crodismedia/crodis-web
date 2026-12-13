@@ -41,3 +41,5 @@ try{
 // Regenerar las cuatro altas verificadas de Macastre, Senija y Daimús (13/12/2026).
 
 // Regenerar las cinco altas verificadas de Benicolet, Llutxent, Albalat dels Tarongers y Benirredrà (13/12/2026).
+
+// Regenerar las cinco altas de Llocnou de Sant Jeroni, Piles, Dos Aguas y Llutxent (13/12/2026).
