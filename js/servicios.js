@@ -301,11 +301,11 @@
 
             if (!yaTieneMaps && ubicacion && ubicacion !== "Ubicación no indicada") {
                 const maps = document.createElement("a");
-                maps.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${nombre}, ${ubicacion}, España`)}`;
+                maps.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${nombre}, ${ubicacion}, España`)}`;
                 maps.target = "_blank";
                 maps.rel = "noopener noreferrer";
                 maps.className = "enlace-google-maps";
-                maps.textContent = "Abrir en Google Maps";
+                maps.textContent = "Cómo llegar";
                 pie.appendChild(maps);
             }
 
