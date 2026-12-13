@@ -1,5 +1,6 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["jf-motors-onda-onda-1e98d236",["JF Motors Automoción Fuentes 2018, Avinguda Mediterrani 28, 12200 Onda, Castellón, España","ChIJncHI1mgKYA0R68UTs0E7YvQ"]],
   // Coincidencias cartográficas comprobadas 13/12/2026.
   ["auto-almela-pego-40c8c03a",["Auto Almela, Polígono Sequies, 4, 03780, Pego, Alicante, España","ChIJLzZ0suvkYQ0RUnuh8uKUqCI"]],
   ["auto-betxi-s-l-betxi-46e49d41",["Auto-Betxí, S.L., Polígono Industrial El Canyaret, nave 6, 12549, Betxí, Castellón, España","ChIJRclfYQ8JYA0RJ0eaOTZ4y6c"]],
