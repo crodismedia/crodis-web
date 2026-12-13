@@ -51,3 +51,5 @@ try{
 // Regenerar las tres altas de Alcublas y Ròtova (13/12/2026).
 
 // Regenerar las siete altas verificadas de Alfarrasí y Castelló (13/12/2026).
+
+// Regenerar las dos altas verificadas de Antella y Torres Torres (13/12/2026).
