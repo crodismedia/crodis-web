@@ -76,7 +76,7 @@
       pie.appendChild(enlace);
     }
 
-    enlace.href = href;
+    if (!enlace.getAttribute("href")?.includes("/maps/dir/?api=1")) enlace.href = href;
     enlace.target = "_blank";
     enlace.rel = "noopener noreferrer";
     enlace.classList.remove("enlace-google-maps");
