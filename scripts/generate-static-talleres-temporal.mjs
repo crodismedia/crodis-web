@@ -74,7 +74,7 @@ function renderSchedule(schedule) {
 function mapsURL(workshop, rawName) {
   const location = [rawName, workshop.direccion, workshop.codigo_postal, workshop.ciudad, workshop.provincia, "Espa\u00f1a"]
     .filter(Boolean).map(v => String(v).trim()).filter(Boolean).join(", ");
-  return location ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}` : "";
+  return location ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(location)}` : "";
 }
 
 function renderWorkshop(workshop, index) {
