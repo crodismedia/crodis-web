@@ -1,5 +1,6 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["smartech-alicante-sant-vicent-del-raspeig-48069c84",["Smartech Alicante, Calle Artistas Falleros 6, 03690 San Vicente del Raspeig, Alicante, España","ChIJffV8UgQ0Yg0Rs-Ot-0ovws8"]],
   // Bloque de 50: IDs recuperados de fuentes documentadas y nuevas coincidencias (13/12/2026).
   ["adrian-valls-ruiz-moncofa-b4690231",["Automecànica Picazo, Calle Sant Pasqual, 46, bajo, 12593, Moncofa, Castellón, España","ChIJwYOxiBgbYA0ROVWe6PmB5UU"]],
   ["autama-serveis-d-automocio-i-reparacions-ama-alicante-b900b7af",["AUTAMA, Carretera de Ocaña 60B, 03006 Alicante, España","ChIJXwO4vss3Yg0RA5ZlApK_z2w"]],
