@@ -1,5 +1,9 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  ["a-motos-castello-de-la-plana-a03e14ff",["A.MOTOS, Carrer de l'Alcalde Tàrrega 87, 12004 Castelló de la Plana","ChIJbQvb4sz_Xw0RGlv-rS5s5Tw"]],
+  ["neumaticos-aba-castello-de-la-plana-6cdf267d",["Neumáticos Aba, Avenida de Lairón 34, 12006 Castelló de la Plana","ChIJ68DpnrIAYA0RSqtABhUT-qs"]],
+  ["montemar-motor-castello-de-la-plana-19d71247",["Montemar Motor, Calle Francia 62, nave 13E, 12006 Castelló de la Plana","ChIJg3rzslUHYA0RWro5zguDU3w"]],
+  ["rdv-restauracion-de-vehiculos-castello-de-la-plana-0bc3d52b",["RDV Restauración de Vehículos, Carretera Ribesalbes 11A, 12006 Castelló de la Plana","ChIJn3bxcKoAYA0R3WC53tz82TQ"]],
   ["taller-cga-alcublas-43785aa3",["Taller CGA, Calle Ronda 6, 46172 Alcublas, Valencia","ChIJ-Z9Mj26PYA0Rcd0POmC_yro"]],
   ["auto-arguelles-fontanars-dels-alforins-f1c7b81b",["Auto Argüelles, Camino Naus Artesanals 6, 46635 Fontanars dels Alforins, Valencia","ChIJsWkTBEdlYQ0RJmRtfm9zqHE"]],
   ["eliteauto-favara-2fe72cf3",["EliteAuto, Carrer Villelaure 9, 46614 Favara, Valencia","ChIJa3CUlq7HYQ0ROmjFJu5CJFo"]],
