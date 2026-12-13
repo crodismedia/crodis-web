@@ -347,7 +347,7 @@
         if (acciones) {
             acciones.replaceChildren();
             if (telefono) acciones.appendChild(crearAccion("boton accion-principal", `tel:${telefono}`, "☎ Llamar ahora", false));
-            if (direccion) acciones.appendChild(crearAccion("boton accion-mapa", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${nombre}, ${direccion}, España`)}`, "⌖ Cómo llegar", true));
+            if (direccion) acciones.appendChild(crearAccion("boton accion-mapa", `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${nombre}, ${direccion}, España`)}`, "⌖ Cómo llegar", true));
             if (whatsapp) acciones.appendChild(crearAccion("boton accion-whatsapp", `https://wa.me/${whatsapp}?text=${encodeURIComponent("Hola, he encontrado vuestro taller en TallerMap y quisiera pedir información.")}`, "WhatsApp", true));
             if (web) acciones.appendChild(crearAccion("boton boton-claro accion-web", web, "Página web", true));
         }
