@@ -1,5 +1,8 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  // Place IDs documentados en auditorías previas de horarios.
+  ["talleres-medina-xativa-96691026",["Talleres Medina, Polígono Industrial F, nave 4, 46800, Xàtiva, Valencia, España","ChIJtxRr2gKiYQ0RIxAaO4LmEKM"]],
+  ["motos-ruta-22-javea-xabia-javea-6984acfc",["Motos Ruta 22 Jávea, Calle de la Falzia, 2, locales 2 y 3, 03738, Xàbia, Alicante, España","ChIJI1UbenoPnhIR7ZZWuAs0eLA"]],
   ["smartech-alicante-sant-vicent-del-raspeig-48069c84",["Smartech Alicante, Calle Artistas Falleros 6, 03690 San Vicente del Raspeig, Alicante, España","ChIJffV8UgQ0Yg0Rs-Ot-0ovws8"]],
   // Bloque de 50: IDs recuperados de fuentes documentadas y nuevas coincidencias (13/12/2026).
   ["adrian-valls-ruiz-moncofa-b4690231",["Automecànica Picazo, Calle Sant Pasqual, 46, bajo, 12593, Moncofa, Castellón, España","ChIJwYOxiBgbYA0ROVWe6PmB5UU"]],
