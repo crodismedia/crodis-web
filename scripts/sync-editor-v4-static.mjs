@@ -292,7 +292,7 @@ function actionHtml(t) {
   const web = safeUrl(t.web);
 
   const maps = addr
-    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${addr}`)}`
+    ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${name}, ${addr}`)}`
     : '';
 
   const a = [];
@@ -886,7 +886,7 @@ function syncDirectory(changes) {
     ].filter(Boolean).join(' · ');
 
     const maps =
-      'https://www.google.com/maps/search/?api=1&query=' +
+      'https://www.google.com/maps/dir/?api=1&destination=' +
       encodeURIComponent([
         nombre,
         direccion,
