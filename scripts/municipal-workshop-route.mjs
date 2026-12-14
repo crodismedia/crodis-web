@@ -1,5 +1,11 @@
 // Destinos comprobados en Maps. Cada excepción corresponde a una ficha exacta.
 const verifiedMunicipalPlaces = new Map([
+  // 14/12/2026: A&N ID existente en Supabase; Castejón nombre y dirección oficial; Fonta coordenadas de directorio coincidente; Serrano y Esteller mapas de sus webs oficiales.
+  ["a-n-vila-real-2eeba2b0",["A&N, Carrer Ducat d'Atenes, s/n, 12540, Vila-real, Castellón, España","ChIJ7aS2Ji8HYA0RQ2NN0VWMrfA"]],
+  ["angel-castejon-vinaros-db356390",["Citroën Ángel Castejón, Avenida Zaragoza, s/n, 12500 Vinaròs, Castellón, España",""]],
+  ["auto-fonta-vinaros-b0101ab5",["40.4831152,0.4734240",""]],
+  ["agustin-serrano-monsonis-s-l-vinaros-06ed7096",["40.457053,0.4580741",""]],
+  ["auto-esteller-s-l-vinaros-fc0fc0cf",["40.4697911,0.4644146",""]],
   // Segundo grupo de coincidencias cartográficas comprobadas 13/12/2026.
   ["talleres-zara-valencia-de5042d1",["Talleres Zara, Calle Guardia Civil, 9, 46020, València, Valencia, España","ChIJo0umGaFIYA0R6G96HRhIZyM"]],
   ["talleres-mafer-castello-de-la-plana-5abb013c",["Talleres Mafer, Avenida Castell Vell, 147, naves 1 y 2, Polígono Industrial Peri 11, 12004, Castelló de la Plana, Castellón, España","ChIJCQ7bB03-Xw0RLMPLuBCaBnI"]],
@@ -116,7 +122,7 @@ const verifiedMunicipalPlaces = new Map([
 
 export function verifiedWorkshopRoute(slug) {
   const match = verifiedMunicipalPlaces.get(slug);
-  return match ? "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(match[0]) + "&destination_place_id=" + match[1] : "";
+  return match ? "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(match[0]) + (match[1] ? "&destination_place_id=" + encodeURIComponent(match[1]) : "") : "";
 }
 
 function normalizePlace(value) {
