@@ -12,5 +12,4 @@ crodis-web-main
 *.md
 *.txt
 !robots.txt
-!scripts/catalogos-servicios.mjs
 talleres-temporal/
