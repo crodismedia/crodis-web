@@ -295,6 +295,10 @@
 </style><style>
 #formulario-buscador-publico #sugerencias-poblacion{top:50px!important}
 @media(max-width:750px){#formulario-buscador-publico #sugerencias-poblacion{top:54px!important;max-height:min(220px,30vh)!important}}
+
+/* Navegación ampliada: mantener las tres categorías accesibles sin desbordamientos. */
+@media(min-width:1051px){.cabecera-contenido{flex-wrap:wrap!important}.menu{flex-wrap:wrap!important;justify-content:center;gap:12px!important}.menu a{white-space:nowrap!important}}
+@media(max-width:1050px){.menu-movil-panel{max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain}.menu-movil-panel a{padding:10px 15px!important}}
 </style></head>
 
 <body class="tm-fondo-azul">
@@ -314,6 +318,9 @@
     <nav class="menu" aria-label="Navegación principal">
         <a href="/">Inicio</a>
         <a href="/talleres.html">Talleres Valencia</a>
+        <a href="/talleres-oficiales.html">Talleres oficiales</a>
+        <a href="/recambios-oficiales.html">Recambios oficiales</a>
+        <a href="/recambios.html">Recambios</a>
         <a href="/desguaces.html">Desguaces</a>
         <a href="/matriculas.html">Matrículas</a>
         
@@ -331,6 +338,9 @@
     <nav class="menu-movil-panel" id="menu-movil-panel" aria-label="Navegación móvil">
         <a href="/">Inicio</a>
         <a href="/talleres.html">Talleres Valencia</a>
+        <a href="/talleres-oficiales.html">Talleres oficiales</a>
+        <a href="/recambios-oficiales.html">Recambios oficiales</a>
+        <a href="/recambios.html">Recambios</a>
         <a href="/desguaces.html">Desguaces</a>
         <a href="/matriculas.html">Matrículas</a>
         

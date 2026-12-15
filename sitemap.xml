@@ -67,4 +67,19 @@
         <priority>0.6</priority>
     </url>
 
+    <url>
+        <loc>https://www.tallermap.es/talleres-oficiales.html</loc>
+        <lastmod>2026-12-15</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.tallermap.es/recambios-oficiales.html</loc>
+        <lastmod>2026-12-15</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.tallermap.es/recambios.html</loc>
+        <lastmod>2026-12-15</lastmod>
+        <priority>0.8</priority>
+    </url>
 </urlset>
