@@ -361,7 +361,10 @@ function improveWorkshopPage(html){
     }
     return null;
   };
-  if(html.includes('id="tm-horario-estado"'))return {html,kind:"existing"};
+  if(html.includes('id="tm-horario-estado"')){
+    const next=html.replace(/(\/js\/tm-horario-estado\.js)\?v=[^"']*/g,"$1?v=20261215-2");
+    return {html:next,kind:next===html?"existing":"updated"};
+  }
   const photo=locate("taller-foto"),actions=locate("taller-acciones");
   if(!photo||!actions||!/<\/body\s*>/i.test(html)||!/<article\b[^>]*\bid\s*=\s*["']ficha-taller["']/i.test(html))return {html,kind:"unsupported"};
   const badge='<p id="tm-horario-estado" role="status" style="display:inline-block;margin:8px 0 2px;padding:7px 12px;border-radius:20px;font-size:0.9rem;font-weight:650;background:#edf0f3;color:#344054">Horario sin confirmar</p>\n';
@@ -371,7 +374,7 @@ function improveWorkshopPage(html){
   }else{
     out=html.slice(0,actions.start)+badge+html.slice(actions.start);
   }
-  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261215-1"></script>\n</body>');
+  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261215-2"></script>\n</body>');
   return {html:out,kind:"updated"};
 }
 function workshopStatus(){
@@ -401,7 +404,14 @@ function workshopStatus(){
     schedule.set(day,intervals);
   }
   if(!valid||schedule.size!==7){badge.textContent="Horario sin confirmar";return;}
-  const formatter=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+  // Fiestas laborales comunes a toda la Comunitat Valenciana (no incluye fiestas locales).
+  // Navidad de 2026: BOE-A-2025-21667. Calendario 2027: BOE-A-2026-21254.
+  const holidays=new Set([
+    "2026-12-25",
+    "2027-01-01","2027-01-06","2027-03-19","2027-03-26","2027-03-29","2027-05-01",
+    "2027-10-09","2027-10-12","2027-11-01","2027-12-06","2027-12-08","2027-12-25"
+  ]);
+  const formatter=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",year:"numeric",month:"2-digit",day:"2-digit",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
   const days=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
   const dayLength=1440,week=7*dayLength;
   const labels=new Map(Array.from(rows,dt=>[dayNames.indexOf(fold(dt.textContent)),dt]));
@@ -435,13 +445,12 @@ function workshopStatus(){
   }
   const pad=n=>String(n).padStart(2,"0");
   const clock=t=>pad(Math.floor(t%dayLength/60))+":"+pad(t%60);
-  function localMinute(date){
-    const p=Object.fromEntries(formatter.formatToParts(date).map(x=>[x.type,x.value]));
-    return ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday)*dayLength+time(p.hour,p.minute);
-  }
+  const localParts=date=>Object.fromEntries(formatter.formatToParts(date).map(x=>[x.type,x.value]));
+  const minuteFromParts=p=>["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday)*dayLength+time(p.hour,p.minute);
+  const localMinute=date=>minuteFromParts(localParts(date));
   let highlighted=-1;
   function update(){
-    const date=new Date(),now=localMinute(date),day=Math.floor(now/dayLength);
+    const date=new Date(),parts=localParts(date),now=minuteFromParts(parts),day=Math.floor(now/dayLength);
     if(day<0)return;
     if(highlighted!==day){
       for(const [d,dt] of labels){
@@ -456,9 +465,23 @@ function workshopStatus(){
       const word=target===day?"hoy":target===day+1?"mañana":"el "+days[target%7];
       return word+" a las "+clock(t);
     };
+    // Sum calendar days to the Madrid date, not 24-hour intervals to the clock instant.
+    const holidayAt=t=>{
+      const offset=Math.floor(t/dayLength)-day;
+      const key=new Date(Date.UTC(+parts.year,+parts.month-1,+parts.day+offset)).toISOString().slice(0,10);
+      return holidays.has(key);
+    };
     const active=merged.find(([a,b])=>a<=now&&now<b);
+    const next=active?null:merged.find(([a])=>a>now);
     let text,bg="#fee2e2",color="#991b1b";
-    if(active){
+    if(holidayAt(now)){
+      text="Festivo · Confirma el horario con el taller";
+      bg="#ffedd5";color="#9a3412";
+    }else if(next&&holidayAt(next[0])){
+      const nextDay=Math.floor(next[0]/dayLength);
+      const label=nextDay===day+1?"Mañana es festivo":"El "+days[nextDay%7]+" es festivo";
+      text="Cerrado ahora · "+label+". Confirma la próxima apertura";
+    }else if(active){
       const end=active[1];
       let left=end-now;
       // On a Madrid clock change, use elapsed minutes for the countdown.
@@ -474,11 +497,11 @@ function workshopStatus(){
         bg="#ffedd5";color="#9a3412";
       }else{
         const close=Math.floor(end/dayLength)===day?"a las "+clock(end):when(end);
-        text=end-now>=week?"Abierto las 24 horas":"Abierto · Cierra "+close;
+        text=end-now>=week?"Abierto las 24 horas":holidayAt(end)?
+          "Abierto ahora · Confirma el horario del festivo":"Abierto · Cierra "+close;
         bg="#dcfce7";color="#166534";
       }
     }else{
-      const next=merged.find(([a])=>a>now);
       const pause=next&&next[0]<(day+1)*dayLength&&merged.some(([,b])=>b>day*dayLength&&b<=now);
       text=!next?"Cerrado · Sin apertura semanal indicada":pause?
         "Cerrado · Vuelve a abrir a las "+clock(next[0]):"Cerrado · Abre "+when(next[0]);
