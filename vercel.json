@@ -3095,6 +3095,11 @@
       ],
       "destination": "/talleres/taller-auto-sports-miramar-s-c-miramar-7ce6e012",
       "permanent": true
+    },
+    {
+      "source": "/talleres/taller-auto-kos-castello-de-la-plana-fd8cd1ea",
+      "destination": "/talleres/talleres-auto-munoz-s-l-castello-de-la-plana-2f6f2bb6",
+      "permanent": true
     }
   ]
 }
