@@ -371,7 +371,7 @@ function improveWorkshopPage(html){
   }else{
     out=html.slice(0,actions.start)+badge+html.slice(actions.start);
   }
-  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261212-1"></script>\n</body>');
+  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261215-1"></script>\n</body>');
   return {html:out,kind:"updated"};
 }
 function workshopStatus(){
@@ -402,16 +402,91 @@ function workshopStatus(){
   }
   if(!valid||schedule.size!==7){badge.textContent="Horario sin confirmar";return;}
   const formatter=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+  const days=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  const dayLength=1440,week=7*dayLength;
+  const labels=new Map(Array.from(rows,dt=>[dayNames.indexOf(fold(dt.textContent)),dt]));
+  const style=document.createElement("style");
+  style.textContent=`
+    #ficha-taller .taller-horario-visible .tm-dia-actual {
+      background:rgba(0,0,0,.19); border-radius:6px; box-shadow:0 0 0 3px rgba(0,0,0,.12)
+    }
+    #ficha-taller .taller-horario-visible dt[aria-current="date"]::after {
+      content:"Hoy"; display:inline-block; margin-inline-start:.45em; background:#fff;
+      color:#06542e; padding:1px 6px; font-size:.78em; border-radius:5px; line-height:1.35
+    }
+    #tm-horario-estado {max-width:100%;box-sizing:border-box;white-space:normal;line-height:1.45}
+  `;
+  document.head.append(style);
+  // Repeat the week on both sides to join overnight and adjacent shifts.
+  const ranges=[];
+  for(const [d,shifts] of schedule){
+    for(const [a,b] of shifts){
+      for(const delta of [-week,0,week]){
+        const base=delta+d*dayLength;
+        ranges.push([base+a,base+b+(b<a?dayLength:0)]);
+      }
+    }
+  }
+  const merged=[];
+  for(const [a,b] of ranges.sort((x,y)=>x[0]-y[0])){
+    const last=merged[merged.length-1];
+    if(last&&a<=last[1])last[1]=Math.max(last[1],b);
+    else merged.push([a,b]);
+  }
+  const pad=n=>String(n).padStart(2,"0");
+  const clock=t=>pad(Math.floor(t%dayLength/60))+":"+pad(t%60);
+  function localMinute(date){
+    const p=Object.fromEntries(formatter.formatToParts(date).map(x=>[x.type,x.value]));
+    return ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday)*dayLength+time(p.hour,p.minute);
+  }
+  let highlighted=-1;
   function update(){
-    const parts=Object.fromEntries(formatter.formatToParts(new Date()).map(x=>[x.type,x.value]));
-    const day=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(parts.weekday);
+    const date=new Date(),now=localMinute(date),day=Math.floor(now/dayLength);
     if(day<0)return;
-    const now=time(parts.hour,parts.minute);
-    const open=schedule.get(day).some(([a,b])=>now>=a&&(b<a||now<b))||schedule.get((day+6)%7).some(([a,b])=>b<a&&now<b);
-    const text=open?"● Abierto ahora":"● Cerrado ahora";
+    if(highlighted!==day){
+      for(const [d,dt] of labels){
+        if(dt.parentElement.tagName==="DIV")dt.parentElement.classList.toggle("tm-dia-actual",d===day);
+        if(d===day)dt.setAttribute("aria-current","date");
+        else dt.removeAttribute("aria-current");
+      }
+      highlighted=day;
+    }
+    const when=t=>{
+      const target=Math.floor(t/dayLength);
+      const word=target===day?"hoy":target===day+1?"mañana":"el "+days[target%7];
+      return word+" a las "+clock(t);
+    };
+    const active=merged.find(([a,b])=>a<=now&&now<b);
+    let text,bg="#fee2e2",color="#991b1b";
+    if(active){
+      const end=active[1];
+      let left=end-now;
+      // On a Madrid clock change, use elapsed minutes for the countdown.
+      if(day===0&&now<240&&localMinute(new Date(date.getTime()+1800000))!==now+30){
+        left=Infinity;
+        for(let i=1;i<=30;i++){
+          const minute=localMinute(new Date(date.getTime()+i*60000));
+          if(!merged.some(([a,b])=>a<=minute&&minute<b)){left=i;break;}
+        }
+      }
+      if(left<=30){
+        text="Cierra pronto · "+(left===1?"Queda 1 minuto":"Quedan "+left+" minutos");
+        bg="#ffedd5";color="#9a3412";
+      }else{
+        const close=Math.floor(end/dayLength)===day?"a las "+clock(end):when(end);
+        text=end-now>=week?"Abierto las 24 horas":"Abierto · Cierra "+close;
+        bg="#dcfce7";color="#166534";
+      }
+    }else{
+      const next=merged.find(([a])=>a>now);
+      const pause=next&&next[0]<(day+1)*dayLength&&merged.some(([,b])=>b>day*dayLength&&b<=now);
+      text=!next?"Cerrado · Sin apertura semanal indicada":pause?
+        "Cerrado · Vuelve a abrir a las "+clock(next[0]):"Cerrado · Abre "+when(next[0]);
+    }
+    text="● "+text;
     if(badge.textContent!==text)badge.textContent=text;
-    badge.style.background=open?"#dcfce7":"#fee2e2";
-    badge.style.color=open?"#166534":"#991b1b";
+    badge.style.background=bg;
+    badge.style.color=color;
     badge.title="Según el horario semanal publicado. Puede variar en festivos.";
   }
   update();
