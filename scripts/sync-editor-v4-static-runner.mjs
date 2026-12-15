@@ -55,3 +55,6 @@ try{
 // Regenerar las dos altas verificadas de Antella y Torres Torres (13/12/2026).
 
 // Regenerar alta de Remolques Abargues en Ludiente (13/12/2026).
+
+// Conservar insignias al regenerar fichas estáticas.
+await import('./sync-insignias-fichas.mjs');
