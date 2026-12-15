@@ -12,3 +12,4 @@ crodis-web-main
 *.md
 *.txt
 !robots.txt
+talleres-temporal/
