@@ -42,25 +42,3 @@ for (const dir of fs.readdirSync('talleres',{withFileTypes:true})) {
   updated++
 }
 console.log('Catálogos de servicios añadidos:',updated)
-
-import crypto from 'node:crypto'
-
-const hash=(type,b)=>crypto.createHash('sha1').update(type+' '+b.length+'\0').update(b).digest()
-const tree=rows=>hash('tree',Buffer.concat(rows.flatMap(([n,sha])=>[Buffer.from(n+'\0'),sha])))
-const rows=[['100644 _GENERACION.txt',Buffer.from('6e2d4f68068fd23829dba2a8b084442dc52e7a40','hex')]]
-const all=fs.readdirSync('talleres-temporal').filter(s=>s!=='_GENERACION.txt')
-const urls=[...fs.readFileSync('sitemap-talleres.xml','utf8').matchAll(/<loc>https:\/\/www.tallermap.es\/talleres\/([^<\/]+)\/?<\/loc>/g)].map(m=>m[1])
-const bits=Buffer.alloc(Math.ceil(urls.length/8))
-let checked=0,problems=[]
-for(const slug of all){
- const raw=fs.readFileSync('talleres-temporal/'+slug+'/index.html')
- rows.push(['40000 '+slug,tree([['100644 index.html',hash('blob',raw)]])])
- if(slug==='crodis-media-agres-0a86fded')continue
- const html=fs.readFileSync('talleres/'+slug+'/index.html','utf8')
- const i=urls.indexOf(slug)
- if(i<0||!html.includes('https://www.tallermap.es/talleres/'+slug+'"')||!html.includes('hasOfferCatalog')){problems.push(slug);continue}
- bits[i>>3]|=1<<(i%8);checked++
-}
-rows.sort((a,b)=>Buffer.compare(Buffer.from(a[0].split(' ')[1]+(a[0].startsWith('4')?'/':'')),Buffer.from(b[0].split(' ')[1]+(b[0].startsWith('4')?'/':''))))
-console.log('TREE',tree(rows).toString('hex'),all.length,checked,urls.length,problems.length,problems.slice(0,8).join(','))
-console.log('BITS',bits.toString('base64'))
