@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node scripts/optimize-municipio-seo.mjs && rm scripts/optimize-municipio-seo.mjs",
+  "buildCommand": "node revisar.mjs && rm revisar.mjs && node scripts/optimize-municipio-seo.mjs && rm scripts/optimize-municipio-seo.mjs",
   "outputDirectory": ".",
   "redirects": [
     {
