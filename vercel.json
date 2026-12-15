@@ -2891,6 +2891,210 @@
       "source": "/talleres-temporal/:slug(victor-saavedra-morilla-ibi-47822e9d|victor-taller-mecanic-l-olleria-fa9f4d18|viferauto-aldaia-fdba7d5a|vikars-by-realnet-s-l-vila-real-d524d564|vilacolors-2000-s-l-vila-real-d56f6a38|vilamarina-benissa-d2c2a359|vilauto-benissa-2d8cbec5|vilavella-motors-s-l-la-vilavella-6d750a3a|vilcar-reparacion-de-automoviles-vila-real-10f91d43|villa-llorens-vila-real-05ff2468|villa-neumaticos-nules-1240d406|villafranca-automocion-vilafranca-698bc651|villena-automocion-s-l-valencia-4755316c|villena-motors-bunol-80b8fd69|villenamovil-villena-6946f7ac|villenauto-compraventa-y-taller-villena-b5482ca2|vimauto-motor-sport-torrent-1387301b|vinamotors-2020-vinaros-05b8f299|vinauto-vinaros-eed0ccae|virauto-oliva-79033570|vircam-autosport-mislata-aafbe0e3|viro-automocion-elche-elche-48dfae0a|visa-sport-orihuela-959313aa|visauto-mercedes-benz-cocentaina-cocentaina-8bd9cf40|visauto-mercedes-benz-gandia-gandia-84501a1d|visauto-trucks-mercedes-benz-el-real-de-gandia-01077b3f|viuda-de-ismael-plancha-s-l-tavernes-de-la-valldigna-bfa9f32c|viva-autos-repair-centre-formentera-del-segura-90e82529|vival-taller-valencia-manises-faa04a00|vivar-auto-finestrat-finestrat-78065c87|vivo-automocion-benidorm-fd6943f2|vj-mecamovil-s-l-valencia-0f29d09e|volvo-vedat-castellon-castello-de-la-plana-0abefcf9|vs-motorsport-valencia-23ce39a4|vtelevauto-vallada-c404120d|vulcanizados-cabrera-s-l-elche-56f00a03|vulcanizados-sala-hermanos-alcala-de-xivert-48581b27|vulcanizados-serret-vinaros-de8e9810|vulco-neumaticos-f-j-gil-2-elche-53c607cc|vxr-motors-castello-de-la-plana-a433b7ce|wagen-center-s-c-elche-728e8d5a|white-coast-classics-altea-add26438|willem-cars-la-marina-3b3daa53|wolf-mecanic-s-l-alicante-d8a3ffd9|xa-vi-alcoy-alcoy-0e2dd7f6|xapa-color-d-autos-s-l-onda-ab1b0177|xapa-i-pintura-andres-sabater-oliva-e08bdeb4|xapa-motor-la-llosa-e2fcdc25|xapa-puig-el-puig-de-santa-maria-394ca31f|xdrive-automocion-san-vicente-del-raspeig-2440bed1|xeraco-motor-xeraco-31984ff1|xeresa-truck-service-s-l-xeresa-bef58855|xermans-tormos-s-l-tavernes-de-la-valldigna-8078fd98|xijo-sl-betera-327a96ab|xirau-servicios-c-b-ibi-349552c9|xtrak-neumaticos-s-l-quart-de-poblet-b8459e23|xuano-chapa-y-pintura-montserrat-80c85ee2|xuquer-auto-s-l-cullera-335e0179|xuquer-vehiculos-industriales-carcaixent-f5ef2324|xuso-automoviles-novelda-bf98e1a6|xvenir-carrera-s-l-u-silla-78c814f7|yasmin-cars-taller-castello-de-la-plana-6c0fde7f|yerca-s-l-quart-de-poblet-c34a36e4|zapata-garage-vinaros-689ed41a|zona-tecnicar-elche-c0f29f87|zonauto-pilar-de-la-horadada-4584fed3|zr-performance-valencia-albal-f67206c1)/",
       "destination": "/talleres/:slug",
       "permanent": true
+    },
+    {
+      "source": "/municipios/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "nombre",
+          "value": "Box(?: |\\+|%20)44(?: |\\+|%20)Motor"
+        },
+        {
+          "type": "query",
+          "key": "telefono",
+          "value": "699910516"
+        }
+      ],
+      "destination": "/talleres/box-44-motor-monforte-del-cid-e999e24a",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "0eefa009-5bf3-4685-b328-72b3513939ec"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "bolt-motor-company-alzira-0eefa009"
+        }
+      ],
+      "destination": "/talleres/bolt-motor-company-alzira-0eefa009",
+      "permanent": true
+    },
+    {
+      "source": "/municipios/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "nombre",
+          "value": "Maintenancar(?: |\\+|%20)S\\.L\\."
+        },
+        {
+          "type": "query",
+          "key": "telefono",
+          "value": "966554127"
+        }
+      ],
+      "destination": "/talleres/maintenancar-s-l-ibi-ee763e20",
+      "permanent": true
+    },
+    {
+      "source": "/municipios/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "nombre",
+          "value": "Talleres(?: |\\+|%20)Torres(?: |\\+|%20)y(?: |\\+|%20)Fons"
+        },
+        {
+          "type": "query",
+          "key": "direccion",
+          "value": "Carretera(?: |\\+|%20)X(?:à|%C3%A0)bia,(?: |\\+|%20)local(?: |\\+|%20)4,(?: |\\+|%20)Gata(?: |\\+|%20)de(?: |\\+|%20)Gorgos,(?: |\\+|%20)Alicante"
+        }
+      ],
+      "destination": "/talleres/torres-y-fons-s-c-p-gata-de-gorgos-8fac67b7",
+      "permanent": true
+    },
+    {
+      "source": "/municipios/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "nombre",
+          "value": "Talleres(?: |\\+|%20)Alvarado(?: |\\+|%20)(?:&|%26)(?: |\\+|%20)Santiago(?: |\\+|%20)C\\.B\\."
+        },
+        {
+          "type": "query",
+          "key": "telefono",
+          "value": "965565593"
+        }
+      ],
+      "destination": "/talleres/talleres-alvarado-santiago-c-b-onil-22758e68",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "567736ed-d4fb-4d6f-88f3-92c412fb97b9"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "talleres-juan-lahuerta-onil-567736ed"
+        }
+      ],
+      "destination": "/talleres/talleres-juan-lahuerta-onil-567736ed",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "df4ea422-4c7e-4b4b-a486-627e74ef6503"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "patferauto-s-l-enguera-df4ea422"
+        }
+      ],
+      "destination": "/talleres/patferauto-s-l-enguera-df4ea422",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "fd280ab9-9ed5-4d53-b8c2-d69fd2338dcc"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "garbena-s-l-ibi-fd280ab9"
+        }
+      ],
+      "destination": "/talleres/garbena-s-l-ibi-fd280ab9",
+      "permanent": true
+    },
+    {
+      "source": "/municipios/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "nombre",
+          "value": "Renault(?: |\\+|%20)Talleres(?: |\\+|%20)Alberto"
+        },
+        {
+          "type": "query",
+          "key": "telefono",
+          "value": "965728500"
+        }
+      ],
+      "destination": "/talleres/renault-talleres-alberto-guardamar-del-segura-3296e846",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "0a381912-f7c2-4b70-8e71-d6c1fc4beaf0"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "talleres-gomez-enguera-0a381912"
+        }
+      ],
+      "destination": "/talleres/talleres-gomez-enguera-0a381912",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "39976c0c-0889-4831-aadb-dcffa8559789"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "arabi-gomez-j-gata-de-gorgos-39976c0c"
+        }
+      ],
+      "destination": "/talleres/arabi-gomez-j-gata-de-gorgos-39976c0c",
+      "permanent": true
+    },
+    {
+      "source": "/pages/taller.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "7ce6e012-2ca3-434a-b125-08be6a13fe59"
+        },
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "taller-auto-sports-miramar-s-c-miramar-7ce6e012"
+        }
+      ],
+      "destination": "/talleres/taller-auto-sports-miramar-s-c-miramar-7ce6e012",
+      "permanent": true
     }
   ]
 }
