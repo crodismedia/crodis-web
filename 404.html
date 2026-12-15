@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada | TallerMap</title>
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="/favicon.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#131d19;background:#f6f8f6;font:16px/1.5 system-ui,sans-serif}
+header{background:#101612;color:white}
+nav,main{width:min(92%,860px);margin:auto}
+nav,.brand,.row,form{display:flex;align-items:center;gap:12px}
+nav,.row{justify-content:space-between}
+nav{height:74px}
+a{color:#14603f;text-underline-offset:4px}
+nav a,.row{text-decoration:none}
+nav a{color:white;font-size:15px}
+.brand{font-size:23px;letter-spacing:-.7px;font-weight:750}
+main{padding:clamp(28px,6vh,68px) 0}
+section{padding:clamp(20px,4vw,36px);background:white;border:1px solid #dfe6e0;border-radius:20px}
+small{display:inline-block;font-size:13px;font-weight:730;letter-spacing:.08em;color:#206442}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-.04em;margin:10px 0}
+p{margin:0 0 24px;color:#516058}
+h2{font-size:21px;margin:26px 0 12px}
+label{display:block;font-weight:650;margin-bottom:8px}
+input,button{font:inherit;border-radius:10px;padding:13px 15px}
+input{flex:1;min-width:0;width:100%;border:1px solid #809189}
+button{color:#101c14;background:#85ed64;font-weight:700;cursor:pointer;border:1px solid #73d653}
+button:hover{background:#73e94e}
+:focus-visible{outline:3px solid #347fc4;outline-offset:3px}
+.row{background:white;padding:14px 18px;border:1px solid #dfe6e0;border-radius:12px;margin:8px 0;color:#17221a}
+.row:hover{border-color:#408757}
+.row:after{content:"→";color:#166441;font-size:22px}
+.row span{display:block;color:#526459;font-size:14px}
+#results:empty{display:none}
+#results{margin-top:12px}
+footer{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-weight:600}
+@media(max-width:520px){form{flex-direction:column}button{width:100%}nav{height:64px}.brand{font-size:20px}nav a{font-size:14px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Principal"><a href="/" class="brand"><img src="/favicon.svg" width="40" height="40" alt="">TallerMap</a><a href="/">Volver al inicio</a></nav></header>
+<main>
+<section>
+<small>ERROR 404</small>
+<h1>No encontramos esta página</h1>
+<p>Puede que haya cambiado de dirección o que ya no esté disponible.</p>
+<form id="search" role="search" action="/municipios/" hidden style="display:none">
+<div style="flex:1;width:100%"><label for="place">Busca talleres por municipio o código postal</label>
+<input id="place" type="search" placeholder="Ej. Cabanes o 12180" autocomplete="off" required maxlength="90"></div>
+<button style="align-self:end">Buscar talleres</button>
+</form>
+<div id="results" aria-live="polite"></div>
+</section>
+<div id="near" hidden><h2 id="heading"></h2><div id="cards"></div><a id="all"></a></div>
+<footer><a href="/municipios/">Ver municipios</a><a href="/desguaces.html">Buscar desguaces</a><a href="/">Volver al inicio</a></footer>
+</main>
+<script src="/js/catalogo-municipios-estatico.js"></script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const places=(window.TallerMapMunicipiosEstaticos||[]).filter(p=>/^\/municipios\/[a-z0-9-]+-\d{5}\.html$/.test(p.ruta));
+const names=p=>[p.nombre,...p.aliases,p.ruta.slice(12,-11)].map(norm).filter(Boolean);
+const province=p=>({'03':'Alicante','12':'Castellón','46':'Valencia'})[p.codigo.slice(0,2)]||'';
+function row(url,title,info){
+ const a=document.createElement('a'),box=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');
+ a.className='row';a.href=url;b.textContent=title;s.textContent=info;box.append(b,s);a.append(box);return a;
+}
+const form=byId('search'),input=byId('place'),results=byId('results');
+if(places.length){form.hidden=false;form.style.removeProperty('display')}
+function search(submit){
+ const q=norm(input.value);results.replaceChildren();
+ if(!q){if(submit)results.textContent='Escribe un municipio o un código postal.';return}
+ const exact=places.filter(p=>names(p).includes(q)||p.postales.includes(q));
+ const found=exact.length?exact:places.filter(p=>names(p).some(n=>n.includes(q))||p.postales.some(c=>c.startsWith(q)));
+ if(submit&&found.length===1){location.assign(found[0].ruta);return}
+ if(!found.length)results.textContent='No encontramos talleres para esa búsqueda. Prueba con otro municipio o consulta el directorio.';
+ if(found.length>8)results.textContent='Mostramos los primeros 8 resultados. Escribe más letras para acotar la búsqueda.';
+ for(const p of found.slice(0,8))results.append(row(p.ruta,p.nombre,province(p)));
+}
+input.addEventListener('input',()=>search(false));
+form.addEventListener('submit',e=>{e.preventDefault();search(true)});
+async function nearby(){
+ const path=location.pathname;
+ const slug=path.match(/^\/talleres(?:-temporal)?\/([a-z0-9-]+)-[a-f0-9]{8}(?:\/(?:index\.html)?)?$/)?.[1];
+ if(!slug)return;
+ const candidates=places.map(p=>({p,len:Math.max(0,...names(p).map(n=>n.replaceAll(' ','-')).filter(n=>slug.endsWith('-'+n)).map(n=>n.length))})).filter(m=>m.len).sort((a,b)=>b.len-a.len);
+ if(!candidates.length||candidates[1]?.len===candidates[0].len)return;
+ const p=candidates[0].p;
+ const response=await fetch(p.ruta,{redirect:'error'});
+ if(!response.ok)return;
+ const template=document.createElement('template');template.innerHTML=await response.text();
+ const cards=byId('cards');
+ for(const card of template.content.querySelectorAll('article.taller-card')){
+  const link=card.querySelector('h3 a.enlace-ficha-taller'),href=link?.getAttribute('href');
+  if(!/^\/talleres\/[a-z0-9-]+$/.test(href)||href===path)continue;
+  cards.append(row(href,link.textContent.trim(),card.querySelector('.ubicacion')?.textContent.trim()||p.nombre));
+  if(cards.childElementCount===3)break;
+ }
+ if(!cards.childElementCount)return;
+ byId('heading').textContent='Talleres en '+p.nombre;
+ byId('all').href=p.ruta;byId('all').textContent='Ver todos los talleres de '+p.nombre;
+ byId('near').hidden=false;
+}
+nearby().catch(()=>{});
+</script>
+</body></html>
