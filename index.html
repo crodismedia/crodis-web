@@ -378,6 +378,89 @@ body.tm-fondo-azul #formulario-buscador-publico .boton:disabled {opacity:.65!imp
   }
 }
 </style>
+<style id="tm-buscador-diseno-transparente">
+/* Solo el buscador de la portada: mismo lenguaje visual que los accesos rápidos. */
+body.tm-fondo-azul #formulario-buscador-publico {
+  background:rgba(6,19,33,.72)!important;
+  border:1px solid rgba(126,199,244,.55)!important;
+  border-radius:12px!important;
+  color:#ecf4ff!important;
+  box-shadow:none!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico>.campo-busqueda {
+  background:transparent!important;
+  border-color:rgba(126,199,244,.22)!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .campo-busqueda label {
+  color:#ecf4ff!important;
+  font-weight:600!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .campo-busqueda small,
+body.tm-fondo-azul #formulario-buscador-publico #estado-buscador-portada,
+body.tm-fondo-azul #formulario-buscador-publico #estado-ubicacion {
+  color:#d7efff!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico #estado-buscador-portada a {
+  color:#69d5ff!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico #poblacion,
+body.tm-fondo-azul #formulario-buscador-publico #servicio {
+  background:rgba(6,19,33,.55)!important;
+  color:#ecf4ff!important;
+  border:1px solid rgba(126,199,244,.55)!important;
+  border-radius:12px!important;
+  color-scheme:dark;
+}
+body.tm-fondo-azul #formulario-buscador-publico #poblacion::placeholder {
+  color:#c0d0e0!important;
+  opacity:1;
+}
+body.tm-fondo-azul #formulario-buscador-publico #poblacion:focus,
+body.tm-fondo-azul #formulario-buscador-publico #servicio:focus-visible {
+  border-color:#69d5ff!important;
+  outline:2px solid #69d5ff!important;
+  outline-offset:2px;
+}
+body.tm-fondo-azul #formulario-buscador-publico #servicio option,
+body.tm-fondo-azul #formulario-buscador-publico #servicio optgroup {
+  background:#08243a;
+  color:#ecf4ff;
+}
+body.tm-fondo-azul #formulario-buscador-publico .boton,
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-boton {
+  color:#69d5ff!important;
+  border-color:rgba(126,199,244,.55)!important;
+  background:transparent!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .boton:hover,
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-boton:hover {
+  background:rgba(105,213,255,.10)!important;
+  border-color:#69d5ff!important;
+}
+/* Listas abiertas: superficie sólida para leer todas las opciones. */
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-panel {
+  background:#08243a!important;
+  border-color:rgba(126,199,244,.55)!important;
+  color:#ecf4ff!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-categoria {
+  color:#69d5ff!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-opcion {
+  background:#08243a!important;
+  color:#ecf4ff!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-opcion:focus,
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-opcion:hover {
+  background:#164561!important;
+}
+@media(max-width:750px){
+  body.tm-fondo-azul #formulario-buscador-publico>.campo-busqueda {
+    padding-top:6px!important;
+    padding-bottom:10px!important;
+  }
+}
+</style>
 </head>
 
 <body class="tm-fondo-azul">
