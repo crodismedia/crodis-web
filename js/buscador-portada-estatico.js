@@ -227,6 +227,7 @@
   const destination = item => {
     const url = new URL(item.ruta, window.location.origin);
     if (service.value) url.searchParams.set("servicio", service.value);
+    if (document.getElementById("tm-abiertos")?.getAttribute("aria-pressed") === "true") url.searchParams.set("abiertos", "1");
     url.hash = "talleres";
     return `${url.pathname}${url.search}${url.hash}`;
   };
@@ -358,6 +359,44 @@
   };
 
   locationButton.addEventListener("click", locateMunicipality);
+  document.getElementById("tm-cerca")?.addEventListener("click", () => {
+    document.getElementById("tm-abiertos")?.setAttribute("aria-pressed", "false");
+    locationButton.click();
+    locationButton.scrollIntoView({block:"center"});
+  });
+  const openButton = document.getElementById("tm-abiertos");
+  openButton?.addEventListener("click", () => {
+    const active = openButton.getAttribute("aria-pressed") !== "true";
+    openButton.setAttribute("aria-pressed", String(active));
+    setStatus(active ? "Abiertos ahora: indica tu población o utiliza tu ubicación." : "Filtro de abiertos ahora desactivado.");
+    input.focus();
+  });
+  document.getElementById("tm-gruas")?.addEventListener("click", () => {
+    const option = Array.from(service.options).find(o => o.value === "grua-asistencia");
+    if (option) service.value = option.value;
+    openButton?.setAttribute("aria-pressed", "false");
+    setStatus("Indica tu población o utiliza tu ubicación para buscar asistencia y grúas.");
+    input.focus();
+  });
+  const favButton = document.getElementById("tm-favoritos");
+  const favPanel = document.getElementById("tm-favoritos-lista");
+  function renderFavorites() {
+    if (!favPanel) return;
+    favPanel.replaceChildren();
+    let entries;
+    try { entries = JSON.parse(localStorage.getItem("tm-favoritos-v1") || "{}"); } catch { favPanel.textContent = "No se puede acceder a los favoritos de este navegador."; return; }
+    const items = Object.entries(entries).filter(([url,name]) => /^\/talleres\/[a-z0-9%_-]+(?:\.html)?$/i.test(url) && typeof name === "string");
+    if (!items.length) { favPanel.textContent = "Todavía no tienes favoritos. Busca un taller por población y pulsa Guardar favorito."; return; }
+    const list = document.createElement("ul");
+    items.forEach(([url,name]) => {
+      const li = document.createElement("li"), link = document.createElement("a"), remove = document.createElement("button");
+      link.href = url; link.textContent = name; remove.type = "button"; remove.textContent = "Quitar";
+      remove.addEventListener("click", () => { try { delete entries[url]; localStorage.setItem("tm-favoritos-v1",JSON.stringify(entries)); renderFavorites(); } catch { favPanel.textContent="No se pudo actualizar el favorito."; } });
+      li.append(link,remove); list.append(li);
+    }); favPanel.append(list);
+  }
+  favButton?.addEventListener("click", () => { if (!favPanel) return; favPanel.hidden = !favPanel.hidden; favButton.setAttribute("aria-expanded",String(!favPanel.hidden)); if (!favPanel.hidden) renderFavorites(); });
+  window.addEventListener("pageshow", () => { if (favPanel && !favPanel.hidden) renderFavorites(); });
 
   input.addEventListener("input", () => {
     locationStatus.textContent = "";
@@ -398,6 +437,11 @@
     const term = input.value.trim();
 
     if (!term) {
+      if (document.getElementById("tm-abiertos")?.getAttribute("aria-pressed") === "true") {
+        setStatus("Indica una población o utiliza tu ubicación para ver los talleres abiertos.");
+        input.focus();
+        return;
+      }
       const selectedService = String(service.value || "").trim();
       if (!selectedService) {
         window.location.assign("/municipios/");

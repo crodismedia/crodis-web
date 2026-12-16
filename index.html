@@ -302,7 +302,19 @@
 /* Navegación ampliada: mantener las tres categorías accesibles sin desbordamientos. */
 @media(min-width:1051px){.cabecera-contenido{flex-wrap:wrap!important}.menu{flex-wrap:wrap!important;justify-content:center;gap:12px!important}.menu a{white-space:nowrap!important}}
 @media(max-width:1050px){.menu-movil-panel{max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain}.menu-movil-panel a{padding:10px 15px!important}}
-</style></head>
+</style><style>
+.tm-utilidades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:min(760px,calc(100% - 32px));margin:12px auto 0}
+.tm-utilidades>a,.tm-utilidades>button{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 6px;border:1px solid #cbd9e6;border-radius:10px;background:#fff;color:#12344b;font:600 .9rem/1.25 inherit;font-family:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer}
+.tm-utilidades>button[aria-pressed=true]{background:#e2f5ee;border-color:#207b60;color:#125541}
+.tm-utilidades :focus-visible{outline:2px solid #0074b6;outline-offset:3px}
+#tm-favoritos-lista{grid-column:1/-1;background:#fff;border:1px solid #cbd9e6;border-radius:10px;padding:12px;color:#12344b}
+#tm-favoritos-lista[hidden]{display:none}
+#tm-favoritos-lista li{margin:8px 0}
+#tm-favoritos-lista button{margin-left:8px;cursor:pointer}
+.tm-utilidades+.hero{padding-top:20px!important}
+@media(max-width:520px){.tm-utilidades{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}}
+</style>
+</head>
 
 <body class="tm-fondo-azul">
 
@@ -408,6 +420,16 @@
 <div class="tm-total-talleres" aria-label="Talleres publicados en TallerMap">
     <strong id="tm-total-talleres">4.794</strong>
 </div>
+
+<nav class="tm-utilidades" aria-label="Accesos rápidos">
+  <button type="button" id="tm-cerca">📍 Cerca de mí</button>
+  <button type="button" id="tm-abiertos" aria-pressed="false">🕒 Abiertos ahora</button>
+  <a href="/talleres-oficiales.html">✓ Talleres oficiales</a>
+  <button type="button" id="tm-gruas">🚚 Asistencia y grúas</button>
+  <button type="button" id="tm-favoritos" aria-expanded="false" aria-controls="tm-favoritos-lista">♡ Mis favoritos</button>
+  <a href="/pages/contacto.html">⚑ Comunicar un error</a>
+  <div id="tm-favoritos-lista" hidden></div>
+</nav>
 
 <section class="hero">
     <div class="contenedor hero-contenido">
@@ -654,7 +676,7 @@
 
 <script defer src="js/catalogo-municipios-estatico.js?v=20260904-1"></script>
 
-<script defer src="js/buscador-portada-estatico.js?v=20261012-1"></script>
+<script defer src="js/buscador-portada-estatico.js?v=20261216-2"></script>
 
 <script defer src="/js/carrusel-insignias-portada-estatico.js?v=20261012-1"></script>
 
