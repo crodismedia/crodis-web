@@ -1445,6 +1445,115 @@ function buildTargetedRanking(){
 }
 buildTargetedRanking();
 
+
+/* Search Console query/page overlap, 2026-09-15 to 2026-12-14.
+ * Separate city/province intent; use real published cards for local service searches.
+ * Never consolidate distinct businesses or invent a specialty. */
+function resolveSearchIntentOverlap(){
+ const root=process.cwd(),origin="https://www.tallermap.es";
+ const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+ const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){const n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
+ const plain=s=>dec(String(s??"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
+ const norm=s=>plain(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+ const attr=(s,k)=>{const a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(m=>m[1].toLowerCase()===k);return a?dec(a[2]??a[3]??a[4]):""};
+ const file=p=>path.join(root,p.slice(1)+(p.endsWith(".html")?"":"/index.html"));
+ const exists=p=>fs.existsSync(file(p))&&fs.statSync(file(p)).isFile();
+ const read=p=>fs.readFileSync(file(p),"utf8");
+ const linked=(p,t)=>{if(!exists(p))throw Error("Missing destination "+p);return '<a href="'+esc(p)+'">'+esc(t)+'</a>'};
+ const li=a=>'<ul style="padding-left:1.4rem;line-height:1.7">'+a.map(x=>'<li>'+x+'</li>').join("")+'</ul>';
+ const cities=[
+ ["valencia-46250.html","Valencia capital","Valencia","valencia"],
+ ["alacant-alicante-03014.html","Alicante capital","Alicante","alicante"],
+ ["castello-de-la-plana-castellon-de-la-plana-12040.html","Castellón de la Plana","Castellón","castellon"]
+ ];
+ // Queries explicitly observed in GSC; group local variants instead of creating doorway pages.
+ const focus=[
+ ["alcoi-alcoy-03009.html","Chapa y pintura",/^(chapa(?: y)? pintura|carroceria)$/],
+ ["elx-elche-03065.html","Talleres en Torrellano",null,/(\btorrellano\b)/],
+ ["benetusser-46054.html","Mecánica general",/^mecanica general$/],
+ ["vinaros-12138.html","Mecánica general",/^mecanica general$/],
+ ["monover-monovar-03089.html","Mecánica general",/^mecanica general$/],
+ ["gandia-46131.html","Equilibrado de ruedas",/^equilibrado(?: de)? ruedas$/],
+ ["cheste-46109.html","Chapa y pintura",/^(chapa(?: y)? pintura|carroceria)$/],
+ ["banyeres-de-mariola-03021.html","Descarbonización del motor",/^descarbonizacion(?: de)? motor$/],
+ ["banyeres-de-mariola-03021.html","Talleres de motos",/^(motos|motocicletas|reparacion(?: de)? motos|mecanica(?: de)? motos)$/],
+ ["betera-46070.html","Mantenimiento programado",/^(revision y )?mantenimiento programado$/],
+ ["sedavi-46223.html","Mecánica general",/^mecanica general$/],
+ ["sax-03123.html","Mecánica general",/^mecanica general$/],
+ ["benidorm-03031.html","Cambio de aceite y filtros",/^cambio(?: de)? aceite(?: y)? filtros$/],
+ ["castello-de-la-plana-castellon-de-la-plana-12040.html","Chapa y pintura",/^(chapa(?: y)? pintura|carroceria)$/],
+ ["castello-de-la-plana-castellon-de-la-plana-12040.html","Mecánica general",/^mecanica general$/],
+ ["alacant-alicante-03014.html","Mecánica general",/^mecanica general$/],
+ ["valencia-46250.html","Mecánica general",/^mecanica general$/]
+ ];
+ const markStart="<!-- tm-intent-scope:start -->",markEnd="<!-- tm-intent-scope:end -->";
+ const strip=h=>h.replace(/<!-- tm-intent-scope:start -->[\s\S]*?<!-- tm-intent-scope:end -->\r?\n?/g,"");
+ const insert=(h,body)=>{h=strip(h);if((h.match(/<\/main\s*>/gi)||[]).length!==1)throw Error("Expected one main");return h.replace(/<\/main\s*>/i,m=>markStart+'\n<section class="seccion" id="tm-intent-scope" aria-labelledby="tm-intent-scope-title"><div class="contenedor">'+body+'</div></section>\n'+markEnd+'\n'+m)};
+ const safe=(h,p)=>{const tags=[...h.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,"rel").toLowerCase().split(/\s+/).includes("canonical"));return tags.length===1&&attr(tags[0],"href")===origin+p&&!([...h.matchAll(/<meta\b[^>]*>/gi)].some(m=>attr(m[0],"name").toLowerCase()==="robots"&&/\bnoindex\b/i.test(attr(m[0],"content"))))};
+ const metadata=(h,title,desc,h1)=>{
+  if((h.match(/<title\b[^>]*>[\s\S]*?<\/title\s*>/gi)||[]).length!==1||(h.match(/<h1\b[^>]*>[\s\S]*?<\/h1\s*>/gi)||[]).length!==1)throw Error("Unexpected heading or title count");
+  h=h.replace(/<title\b[^>]*>[\s\S]*?<\/title\s*>/i,"<title>"+esc(title)+"</title>").replace(/(<h1\b[^>]*>)[\s\S]*?(<\/h1\s*>)/i,(_,a,b)=>a+esc(h1)+b);
+  let d=0;
+  h=h.replace(/<meta\b[^>]*>/gi,m=>{const n=attr(m,"name").toLowerCase(),p=attr(m,"property").toLowerCase();if(n==="description"){d++;return '<meta name="description" content="'+esc(desc)+'">'}if(["og:title","og:description"].includes(p))return '<meta property="'+p+'" content="'+esc(p==="og:title"?title:desc)+'">';if(["twitter:title","twitter:description"].includes(n))return '<meta name="'+n+'" content="'+esc(n==="twitter:title"?title:desc)+'">';return m});if(d!==1)throw Error("Unexpected description count");
+  h=h.replace(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi,(m,a,b)=>{if(attr(a,"type")!=="application/ld+json")return m;try{const data=JSON.parse(b);let changed=false;function visit(n){if(Array.isArray(n)){n.forEach(visit);return}if(!n||typeof n!=="object")return;if([n["@type"]].flat().some(t=>["WebPage","CollectionPage","SearchResultsPage"].includes(t))){n.name=h1;n.description=desc;changed=true}if(n["@graph"])visit(n["@graph"])}visit(data);return changed?"<script"+a+">\n"+JSON.stringify(data).replace(/</g,"\\u003c")+"\n</script>":m}catch{return m}});
+  return h;
+ };
+ const getCards=h=>{
+  const out=[];
+  for(const m of h.matchAll(/<article\b[^>]*class=["'][^"']*\btaller-card\b[^"']*["'][^>]*>[\s\S]*?<\/article\s*>/gi)){
+   const a=m[0].match(/<h3\b[^>]*>\s*(<a\b[^>]*>)([\s\S]*?)<\/a\s*>/i);
+   if(!a)continue;const p=attr(a[1],"href").replace(/\/$/,"");if(!/^\/talleres\/[a-z0-9-]+$/.test(p)||!exists(p))continue;
+   const addr=plain(m[0].match(/<p\b[^>]*class=["'][^"']*\bubicacion\b[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)?.[1]??"");
+   const tags=m[0].match(/<div\b[^>]*class=["'][^"']*\bespecialidades\b[^"']*["'][^>]*>([\s\S]*?)<\/div\s*>/i)?.[1]??"";
+   const keys=[...tags.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(x=>norm(x[1]));
+   out.push({p,name:plain(a[2]),addr,keys});
+  }
+  return [...new Map(out.map(x=>[x.p,x])).values()];
+ };
+ const group=new Map();for(const f of focus){if(!group.has(f[0]))group.set(f[0],[]);group.get(f[0]).push(f)}
+ for(const c of cities)if(!group.has(c[0]))group.set(c[0],[]);
+ const updates=[],unsupported=[],detail=[];let links=0;
+ for(const [f,topics] of group){
+  const p="/municipios/"+f,r=results.find(x=>x.file===f);if(!r||!exists(p))throw Error("Missing municipality "+f);
+  let h=read(p);if(!safe(h,p))throw Error("Invalid canonical "+p);
+  const city=cities.find(c=>c[0]===f),cards=getCards(h);if(!cards.length)throw Error("No workshop cards "+p);
+  const name=city?city[1]:r.name;
+  let inner='<h2 id="tm-intent-scope-title">'+esc(city?"Buscar talleres por servicio en "+name:"Localiza talleres por especialidad en "+name)+'</h2>';
+  if(city){const [,cityLabel,province,slug]=city;
+   const h1="Talleres mecánicos en "+cityLabel,title="Talleres en "+cityLabel+": "+cards.length+" fichas | TallerMap",desc="Consulta "+cards.length+" talleres de "+cityLabel+". Compara especialidades, direcciones, teléfonos y horarios publicados. Directorio local de TallerMap.";
+   h=metadata(h,title,desc,h1);
+   const intro='<strong>'+esc(cards.length+" talleres en "+cityLabel)+'</strong>. Selecciona un servicio para consultar talleres de esta ciudad y sus datos de contacto. Si buscas en otros municipios, consulta '+linked("/provincias/"+slug+".html","el directorio de toda la provincia de "+province)+'.';
+   let seen=0;h=h.replace(/<p\b[^>]*>[\s\S]*?<\/p\s*>/gi,m=>{const op=m.match(/^<p\b[^>]*>/i)[0];if(!attr(op,"class").split(/\s+/).includes("municipio-intro"))return m;seen++;return op+intro+"</p>"});if(seen!==1)throw Error("Missing municipality intro");
+   inner+='<p>Este listado corresponde a '+esc(cityLabel)+', no a toda la provincia. Para comparar localidades diferentes utiliza '+linked("/provincias/"+slug+".html","el listado provincial de "+province)+'.</p>';
+  }
+  let sections=0;
+  for(const [,label,re,locality] of topics){
+   const matched=cards.filter(c=>(!locality||locality.test(norm(c.addr)))&&(!re||c.keys.some(k=>re.test(k))));
+   if(!matched.length){unsupported.push({municipality:f,topic:label});continue}
+   sections++;
+   inner+='<h3>'+esc(locality?label:label+" en "+name)+'</h3><p>'+esc(matched.length+" fichas "+(locality?"con dirección publicada en Torrellano":"con esta especialidad publicada"))+'. Consulta los datos de cada negocio y confirma la disponibilidad.</p>'+li(matched.slice(0,8).map(c=>linked(c.p,c.name)+(c.addr?" — "+esc(c.addr):"")));
+  }
+  if(!city&&!sections)continue;
+  if(/\bid=["']talleres["']/.test(h))inner+='<p><a href="#talleres">Ver todos los talleres de '+esc(name)+'</a></p>';
+  const out=insert(h,inner);if(insert(out,inner)!==out||!safe(out,p))throw Error("Failed checks "+p);
+  updates.push({p,out});links+=(inner.match(/<a\b/g)||[]).length;detail.push({p,sections});
+ }
+ for(const [f,city,province,slug] of cities){
+  const p="/provincias/"+slug+".html",cityPath="/municipios/"+f;
+  let h=read(p);if(!safe(h,p))throw Error("Invalid provincial canonical "+p);
+  const h1="Talleres por municipios de la provincia de "+province,title=h1+" | TallerMap",desc="Directorio provincial de talleres en "+province+". Elige un municipio para consultar sus establecimientos y servicios. Incluye la capital y otras localidades.";
+  h=metadata(h,title,desc,h1);
+  const lead='<p id="tm-province-scope">Esta página abarca toda la provincia de '+esc(province)+'. Si buscas únicamente en la ciudad, consulta '+linked(cityPath,"talleres mecánicos en "+city)+'. Para otras localidades, elige el municipio en el listado inferior.</p>';
+  h=h.replace(/<p id="tm-province-scope">[\s\S]*?<\/p>\r?\n?/g,"");
+  h=h.replace(/<\/h1\s*>/i,m=>m+"\n"+lead+"\n");
+  if(!safe(h,p))throw Error("Provincial validation failed "+p);
+  updates.push({p,out:h});links++;detail.push({p,sections:1});
+ }
+ if(!process.argv.includes("--dry-run"))for(const x of updates)fs.writeFileSync(file(x.p),x.out,"utf8");
+ console.log("SEARCH INTENT OVERLAP SUMMARY "+JSON.stringify({validated:updates.length,capitalProvince:6,contextualLinks:links,detail,unsupported}));
+}
+resolveSearchIntentOverlap();
+
 // Published content and contextual links verified against deployment 3rAtBswojWogDVfiJZxGeCSQP7ig.
 function applyVerifiedSitemapLastmod() {
   // Applies after all static HTML generators. The dated snapshot is opt-in:
