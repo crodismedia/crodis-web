@@ -58,3 +58,5 @@ try{
 
 // Conservar insignias al regenerar fichas estáticas.
 await import('./sync-insignias-fichas.mjs');
+
+// Publicar altas verificadas de Neumáticos Matola y Boxes Truck y actualizar Gruacar / Talleres Rafa Molina (16/12/2026).
