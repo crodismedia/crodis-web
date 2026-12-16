@@ -304,10 +304,13 @@
 @media(max-width:1050px){.menu-movil-panel{max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain}.menu-movil-panel a{padding:10px 15px!important}}
 </style><style>
 .tm-utilidades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:min(760px,calc(100% - 32px));margin:12px auto 0}
-.tm-utilidades>a,.tm-utilidades>button{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 6px;border:1px solid #cbd9e6;border-radius:10px;background:#fff;color:#12344b;font:600 .9rem/1.25 inherit;font-family:inherit;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer}
-.tm-utilidades>button[aria-pressed=true]{background:#e2f5ee;border-color:#207b60;color:#125541}
+.tm-utilidades>a,.tm-utilidades>button{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 14px;box-sizing:border-box;border:1px solid rgba(126,199,244,.55);border-radius:12px;background:#08243a;color:#69d5ff;font-family:inherit;font-size:clamp(.85rem,2.9vw,1.05rem);font-weight:600;line-height:1.35;text-decoration:none;cursor:pointer}
+.tm-utilidades>a:hover,.tm-utilidades>button:hover{background:#10364f;border-color:#69d5ff;color:#b9edff}
+.tm-utilidades>button[aria-pressed=true],.tm-utilidades>button[aria-expanded=true]{background:#123d57;border-color:#69d5ff;color:#fff;box-shadow:inset 0 0 0 1px #69d5ff}
 .tm-utilidades :focus-visible{outline:2px solid #0074b6;outline-offset:3px}
-#tm-favoritos-lista{grid-column:1/-1;background:#fff;border:1px solid #cbd9e6;border-radius:10px;padding:12px;color:#12344b}
+#tm-favoritos-lista{grid-column:1/-1;background:#08243a;border:1px solid rgba(126,199,244,.55);border-radius:12px;padding:12px;color:#fff}
+#tm-favoritos-lista a{color:#69d5ff}
+#tm-favoritos-lista button{background:#10364f;color:#69d5ff;border:1px solid rgba(126,199,244,.55);border-radius:8px;padding:5px 9px}
 #tm-favoritos-lista[hidden]{display:none}
 #tm-favoritos-lista li{margin:8px 0}
 #tm-favoritos-lista button{margin-left:8px;cursor:pointer}
