@@ -1881,6 +1881,8 @@ function installAnalyticsCoverage(){
    }
   }
  }
+ // Include municipalities not listed in the indexable sitemap; do not alter their robots directives.
+ for(const r of results)paths.add("municipios/"+r.file);
  const updates=[],missing=[];let added=0,versioned=0;
  const scriptRe=/<script\b[^>]*\bsrc\s*=\s*["'][^"']*\/?js\/cookie-consent\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script\s*>/gi;
  const recRe=/<script\b[^>]*\bsrc\s*=\s*["'][^"']*\/?js\/reclamacion-link\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script\s*>/gi;
