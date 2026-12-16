@@ -357,6 +357,27 @@ body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-boton {
 }
 body.tm-fondo-azul #formulario-buscador-publico .boton:disabled {opacity:.65!important;cursor:wait}
 </style>
+<style id="tm-servicios-lista-completa">
+@media(max-width:750px){
+  /* El listado completo queda en el flujo de la página y se recorre sin recortes. */
+  #formulario-buscador-publico .servicio-movil-panel:not([hidden]){
+    position:static!important;
+    width:100%;
+    max-height:none!important;
+    height:auto!important;
+    overflow:visible!important;
+    margin-top:8px;
+    box-sizing:border-box;
+    border-radius:12px;
+  }
+  #formulario-buscador-publico .servicio-movil-panel[hidden]{display:none!important}
+  #formulario-buscador-publico .servicio-movil-opcion{min-height:44px;overflow-wrap:anywhere}
+  #formulario-buscador-publico .servicio-movil-categoria{white-space:normal}
+  #formulario-buscador-publico #servicio:not(:has(+ .servicio-movil-wrapper)){
+    position:static!important;width:100%!important;height:auto!important;opacity:1!important;pointer-events:auto!important
+  }
+}
+</style>
 </head>
 
 <body class="tm-fondo-azul">
@@ -513,12 +534,99 @@ body.tm-fondo-azul #formulario-buscador-publico .boton:disabled {opacity:.65!imp
 
                     <select id="servicio" name="servicio">
                         <option value="">Todos los servicios</option>
-                        <option value="mecanica-general">Mecánica general</option>
-                        <option value="chapa-pintura">Chapa y pintura</option>
-                        <option value="neumaticos">Neumáticos</option>
-                        <option value="diagnosis-electronica">Diagnosis electrónica</option>
-                        <option value="aire-acondicionado">Aire acondicionado</option>
-                        <option value="hibridos-electricos">Híbridos y eléctricos</option>
+                        <optgroup label="MECÁNICA Y MANTENIMIENTO">
+                            <option value="cadena-distribucion">Cadena de distribución</option>
+                            <option value="caja-cambios">Caja de cambios</option>
+                            <option value="caja-cambios-automatica-dsg">Caja de cambios automática / DSG</option>
+                            <option value="cambio-aceite-filtros">Cambio de aceite y filtros</option>
+                            <option value="correa-distribucion">Correa de distribución</option>
+                            <option value="descarbonizacion-motor">Descarbonización de motor</option>
+                            <option value="embrague">Embrague</option>
+                            <option value="escape-catalizador">Escape y catalizador</option>
+                            <option value="filtro-particulas-dpf-fap">Filtro de partículas DPF/FAP</option>
+                            <option value="frenos">Frenos</option>
+                            <option value="inyeccion-diesel">Inyección diésel</option>
+                            <option value="inyeccion-gasolina">Inyección gasolina</option>
+                            <option value="mantenimiento-flotas">Mantenimiento de flotas</option>
+                            <option value="mecanica-general">Mecánica general</option>
+                            <option value="mecanica-rapida">Mecánica rápida</option>
+                            <option value="reparacion-motor">Reparación de motor</option>
+                            <option value="pre-itv">Revisión Pre-ITV</option>
+                            <option value="mantenimiento-programado">Revisión y mantenimiento programado</option>
+                            <option value="sistema-refrigeracion">Sistema de refrigeración</option>
+                            <option value="sistema-scr-adblue">Sistema SCR / AdBlue</option>
+                            <option value="turbo">Turbo</option>
+                        </optgroup>
+                        <optgroup label="NEUMÁTICOS, DIRECCIÓN Y SUSPENSIÓN">
+                            <option value="alineacion-direccion">Alineación y dirección</option>
+                            <option value="equilibrado-ruedas">Equilibrado de ruedas</option>
+                            <option value="neumaticos">Neumáticos</option>
+                            <option value="reparacion-llantas">Reparación de llantas</option>
+                            <option value="direccion">Sistema de dirección</option>
+                            <option value="suspension-amortiguadores">Suspensión y amortiguadores</option>
+                        </optgroup>
+                        <optgroup label="ELECTRICIDAD Y DIAGNOSIS">
+                            <option value="alternador-motor-arranque">Alternador y motor de arranque</option>
+                            <option value="baterias">Baterías</option>
+                            <option value="centralitas-electronica">Centralitas y electrónica</option>
+                            <option value="diagnosis-electronica">Diagnosis electrónica</option>
+                            <option value="electricidad-automovil">Electricidad del automóvil</option>
+                            <option value="llaves-codificacion">Llaves y codificación</option>
+                            <option value="reprogramacion-centralita">Reprogramación de centralita</option>
+                            <option value="sistemas-adas">Sistemas ADAS y ayudas a la conducción</option>
+                            <option value="tacografo">Tacógrafo</option>
+                        </optgroup>
+                        <optgroup label="CARROCERÍA Y CRISTALES">
+                            <option value="chapa-pintura">Chapa y pintura</option>
+                            <option value="desabollado-sin-pintura">Desabollado sin pintura</option>
+                            <option value="lunas-cristales">Lunas y cristales</option>
+                            <option value="pulido-restauracion-faros">Pulido y restauración de faros</option>
+                            <option value="carroceria">Reparación de carrocería</option>
+                            <option value="tapiceria">Tapicería</option>
+                            <option value="tintado-lunas">Tintado de lunas</option>
+                        </optgroup>
+                        <optgroup label="CLIMATIZACIÓN">
+                            <option value="aire-acondicionado">Aire acondicionado</option>
+                            <option value="calefaccion-climatizacion">Calefacción y climatización</option>
+                        </optgroup>
+                        <optgroup label="HÍBRIDOS Y ELÉCTRICOS">
+                            <option value="baterias-alta-tension">Baterías de alta tensión</option>
+                            <option value="cargadores-vehiculo-electrico">Cargadores para vehículo eléctrico</option>
+                            <option value="hibridos-electricos">Vehículos híbridos y eléctricos</option>
+                        </optgroup>
+                        <optgroup label="VEHÍCULOS ESPECIALES">
+                            <option value="autocaravanas">Autocaravanas</option>
+                            <option value="furgonetas">Furgonetas</option>
+                            <option value="motocicletas">Motocicletas</option>
+                            <option value="vehiculos-4x4">Vehículos 4x4</option>
+                            <option value="vehiculos-clasicos">Vehículos clásicos</option>
+                            <option value="vehiculos-industriales">Vehículos industriales</option>
+                        </optgroup>
+                        <optgroup label="PERSONALIZACIÓN Y MULTIMEDIA">
+                            <option value="equipos-sonido">Equipos de sonido y audio para automóvil</option>
+                            <option value="iluminacion-automovil">Iluminación y sistemas LED</option>
+                            <option value="multimedia-navegacion">Pantallas, multimedia y navegación</option>
+                            <option value="tuning-personalizacion">Tuning y personalización</option>
+                            <option value="vinilos-rotulacion">Vinilos y rotulación</option>
+                            <option value="wrapping">Wrapping integral y cambio de color</option>
+                        </optgroup>
+                        <optgroup label="OTROS SERVICIOS">
+                            <option value="gestion-traslado-itv">Gestión y traslado a ITV</option>
+                            <option value="grua-asistencia">Grúa y asistencia en carretera</option>
+                            <option value="homologaciones">Homologaciones</option>
+                            <option value="instalacion-glp">Instalación y mantenimiento GLP</option>
+                            <option value="lavado-detailing">Lavado y detailing</option>
+                            <option value="montaje-accesorios">Montaje de accesorios</option>
+                            <option value="recogida-entrega">Recogida y entrega del vehículo</option>
+                        </optgroup>
+                        <optgroup label="CONCESIONARIO Y COMPRAVENTA">
+                            <option value="garantia-oficial">Garantía oficial y campañas de marca</option>
+                            <option value="recambios-originales">Recambios originales</option>
+                            <option value="tasacion-vehiculos">Tasación de vehículos</option>
+                            <option value="vehiculo-sustitucion">Vehículo de sustitución</option>
+                            <option value="venta-vehiculos-ocasion">Venta de vehículos de ocasión</option>
+                            <option value="venta-vehiculos-nuevos">Venta de vehículos nuevos</option>
+                        </optgroup>
                     </select>
                 </div>
             </div>
@@ -723,7 +831,7 @@ body.tm-fondo-azul #formulario-buscador-publico .boton:disabled {opacity:.65!imp
 
 <script defer src="/js/carrusel-insignias-portada-estatico.js?v=20261012-1"></script>
 
-  <script src="js/servicio-selector-movil.js"></script>
+  <script src="js/servicio-selector-movil.js?v=20261216-2"></script>
 </body>
 </html>
 
