@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-16",
+  "actualizados": 0,
+  "candidatos": [
+    {
+      "id": "751f9b12-bc48-492c-b604-e6837c19e516",
+      "nombre": "Talleres Sayfer",
+      "decision": "propuesta de desactivación por actividad ajena a automoción",
+      "fuentes": [
+        "https://www.iberinform.es/empresa/843407/talleres-sayfer",
+        "https://empresite.eleconomista.es/TALLERES-SAYFER.html",
+        "https://www.cylex.es/la-pobla-de-farnals/talleres-sayfer-s-l--12463272.html"
+      ]
+    },
+    {
+      "id": "26ea45d5-2e6e-433e-89ac-fbd267703389",
+      "nombre": "Taller Stolz Bétera",
+      "decision": "no importar horario de sede distinta",
+      "fuentes": [
+        "https://talleresvalenciastolz.com/taller-mecanico-valencia-contacto/",
+        "https://www.cylex.es/betera/talleres-mec%C3%A1nicos/"
+      ]
+    }
+  ]
+}
