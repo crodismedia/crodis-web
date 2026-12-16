@@ -145,6 +145,13 @@ select {
     transform: scaleX(1);
 }
 
+/* En móviles el padding del menú se reduce: evitar la raya sobre el texto. */
+@media (max-width: 1050px), (hover: none) {
+    .menu a::after {
+        display: none;
+    }
+}
+
 .acciones-cabecera {
     display: flex;
     align-items: center;
