@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-16",
+  "actualizados": 0,
+  "candidatos": [
+    {
+      "id": "26ea45d5-2e6e-433e-89ac-fbd267703389",
+      "nombre": "Taller Stolz",
+      "motivo": "Identidad coincide; horario no corroborado",
+      "fuentes": [
+        "https://www.cylex.es/betera/talleres-mec%C3%A1nicos/"
+      ],
+      "estado": "pendiente_confirmacion"
+    },
+    {
+      "id": "25d92b91-6996-4ab0-925a-c937b678b12e",
+      "nombre": "Carrocerías Arenal",
+      "motivo": "Identidad coincide; horario no publicado; revisar situación registral",
+      "fuentes": [
+        "https://carfy.es/talleres/castellon/castellon-de-la-plana-castello-de-la-plana/carrocerias-arenal-s-l-6551",
+        "https://empresite.eleconomista.es/CARROCERIAS-ARENAL.html"
+      ],
+      "estado": "pendiente_confirmacion"
+    },
+    {
+      "id": "aecc0d04-d864-46ea-817d-2d4d5e0db077",
+      "nombre": "Crespo Martí",
+      "motivo": "Identidad coincide; horario no corroborado",
+      "fuentes": [
+        "https://www.axesor.es/Informes-Empresas/8060547/CRESPO_MARTI_CHAPA_Y_PINTURA_SOCIEDAD_LIMITADA.html"
+      ],
+      "estado": "pendiente_confirmacion"
+    },
+    {
+      "id": "751f9b12-bc48-492c-b604-e6837c19e516",
+      "nombre": "Talleres Sayfer",
+      "motivo": "Posible actividad ajena a automoción; revisar clasificación",
+      "fuentes": [
+        "https://www.cylex.es/la-pobla-de-farnals/talleres-sayfer-s-l--12463272.html",
+        "https://www.cylex.es/la-pobla-de-farnals/carpinteros-y-carpinter%C3%ADas/"
+      ],
+      "estado": "pendiente_confirmacion"
+    }
+  ],
+  "mensaje_propietario": "Buenos días, desde TallerMap queremos confirmar su actividad de reparación de vehículos y su horario semanal, incluidos sábados y domingos. Gracias."
+}
