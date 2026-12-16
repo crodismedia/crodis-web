@@ -60,8 +60,20 @@ if (urls.length > 50000) {
   throw new Error(`El sitemap tendría ${urls.length} URLs y supera el límite de 50.000.`);
 }
 
+// El contador de portada refleja exactamente las fichas del sitemap generado.
+// Se conserva HTML estático: sin solicitudes extra del navegador ni credenciales.
+const homeFile = path.join(ROOT, 'index.html');
+const home = fs.readFileSync(homeFile, 'utf8');
+const counter = /(<strong id="tm-total-talleres">)[^<]*(<\/strong>)/g;
+if ([...home.matchAll(counter)].length !== 1) {
+  throw new Error('No se encuentra un único contador de talleres en la portada.');
+}
+const total = String(urls.length).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const updatedHome = home.replace(counter, (_match, start, end) => start + total + end);
 const xml = buildSitemap(urls);
 fs.writeFileSync(OUTPUT, xml, 'utf8');
+if (updatedHome !== home) fs.writeFileSync(homeFile, updatedHome, 'utf8');
+console.log(`✅ Contador estático de portada: ${total} talleres publicados.`);
 
 console.log(`✅ sitemap-talleres.xml regenerado con ${urls.length} fichas reales.`);
 console.log(`📄 ${path.relative(ROOT, OUTPUT)}`);
