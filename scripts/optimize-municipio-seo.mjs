@@ -667,9 +667,63 @@ const CTR_TARGETS_20261216 = [
   "https://www.tallermap.es/talleres/kia-orihuela-marcos-automocion-orihuela-d798d223"
 ];
 
+// Second cohort: GSC 2026-09-15 to 2026-12-14; CTR below 0.5%, excluding the first 69 URLs.
+const CTR_TARGETS_20261216_B2 = [
+  "https://www.tallermap.es/talleres/talleres-ck-motor-manises-7b93fdf3",
+  "https://www.tallermap.es/municipios/leliana-46116.html",
+  "https://www.tallermap.es/talleres/serramovil-audi-elche-elche-2d1946cf",
+  "https://www.tallermap.es/talleres/car-center-elche-elche-c5c6aa3a",
+  "https://www.tallermap.es/talleres/neumaticos-capella-s-l-sueca-cd5defa9",
+  "https://www.tallermap.es/talleres/talleres-perolo-valencia-15146fa8",
+  "https://www.tallermap.es/talleres/confortauto-la-boutique-del-neumatico-alicante-920f8480",
+  "https://www.tallermap.es/talleres/valeriauto-s-l-finestrat-d60e12de",
+  "https://www.tallermap.es/talleres/repromaster-performance-la-pobla-de-vallbona-1518a011",
+  "https://www.tallermap.es/talleres/taller-salvador-vercher-tavernes-de-la-valldigna-e8663b04",
+  "https://www.tallermap.es/talleres/talleres-serpival-s-l-l-quart-de-poblet-b7f8a22f",
+  "https://www.tallermap.es/talleres/talleres-gomez-e-hijos-valencia-9c5ee521",
+  "https://www.tallermap.es/talleres/taller-oficial-toyota-sakurauto-valencia-907c85e1",
+  "https://www.tallermap.es/talleres/chapa-y-pintura-juan-luis-minana-fuster-s-l-bellreguard-868a5024",
+  "https://www.tallermap.es/talleres/carter-cash-alicante-alicante-91e6e6ea",
+  "https://www.tallermap.es/talleres/talleres-fersiu-valencia-d4560401",
+  "https://www.tallermap.es/talleres/talleres-jovi-navarro-s-l-massanassa-37ff223c",
+  "https://www.tallermap.es/municipios/silla-46230.html",
+  "https://www.tallermap.es/talleres/electromecanica-torregrosa-s-l-san-vicente-del-raspeig-01b0db08",
+  "https://www.tallermap.es/talleres/tecnirodes-burjassot-84679606",
+  "https://www.tallermap.es/talleres/electric-doctor-valencia-valencia-fdd17b51",
+  "https://www.tallermap.es/talleres/iturbi-valencia-2e5c6539",
+  "https://www.tallermap.es/talleres/autocenter-sanviroda-san-vicente-del-raspeig-4638fc33",
+  "https://www.tallermap.es/talleres/hermanos-terres-urios-s-l-benifaio-be58d70e",
+  "https://www.tallermap.es/desguace/desguaces-penichet-s-l-finestrat",
+  "https://www.tallermap.es/talleres/talleres-ilicitana-de-camiones-ford-trucks-alicante-elche-d28e4eac",
+  "https://www.tallermap.es/talleres/talleres-martos-valencia-a81e7206",
+  "https://www.tallermap.es/talleres/taller-mecanico-vimarauto-s-l-lliria-ef422d8a",
+  "https://www.tallermap.es/talleres/talleres-lm-de-la-rosa-s-l-la-vall-d-uixo-fca7ba7a",
+  "https://www.tallermap.es/talleres/midas-maestro-rodrigo-valencia-8fe28d11",
+  "https://www.tallermap.es/talleres/neumaticos-oltrauto-xativa-6251d1eb",
+  "https://www.tallermap.es/talleres/electro-auto-cano-elche-07dae5ac",
+  "https://www.tallermap.es/talleres/talleres-juvibal-s-l-segorbe-e6447465",
+  "https://www.tallermap.es/talleres/ondara-tyres-ondara-285aea51",
+  "https://www.tallermap.es/talleres/j-j-canet-gandia-bc10d95b",
+  "https://www.tallermap.es/talleres/autolunes-mjm-aldaia-160448b2",
+  "https://www.tallermap.es/talleres/motor-work-benissa-448e6e60",
+  "https://www.tallermap.es/talleres/talleres-llusofe-s-l-benicarlo-1e632dcb",
+  "https://www.tallermap.es/municipios/ondara-03095.html",
+  "https://www.tallermap.es/talleres/talleres-mariano-martinez-s-l-valencia-36d77153",
+  "https://www.tallermap.es/talleres/feu-vert-alicante-alicante-7ffc606b",
+  "https://www.tallermap.es/talleres/talleres-seron-s-l-sedavi-33333e5d",
+  "https://www.tallermap.es/talleres/eurotaller-setabenses-xativa-e7c9c52d",
+  "https://www.tallermap.es/talleres/talleres-barrachina-segorbe-c05d0c9b",
+  "https://www.tallermap.es/desguace/centro-descontaminacion-sueca-s-l-sueca",
+  "https://www.tallermap.es/talleres/imperauto-land-rover-gandia-gandia-5e29e87b",
+  "https://www.tallermap.es/talleres/mg-marcos-automocion-pista-de-silla-massanassa-32992b45",
+  "https://www.tallermap.es/talleres/econauto-automocion-valencia-1fd0fa66",
+  "https://www.tallermap.es/talleres/cobelsa-toyota-castellon-castello-de-la-plana-7b48ecc8",
+  "https://www.tallermap.es/talleres/coscollar-automocion-aldaia-45b14252"
+];
+
 function buildTargetedCtr(){
  const updates=[],skipped=[],seen=new Set();
- for(const url of CTR_TARGETS_20261216){
+ for(const url of [...CTR_TARGETS_20261216,...CTR_TARGETS_20261216_B2]){
   const route=new URL(url).pathname.slice(1);
   const file=path.join(process.cwd(),route.endsWith(".html")?route:route+"/index.html");
   try{
@@ -680,6 +734,6 @@ function buildTargetedCtr(){
   }catch(e){skipped.push({url,reason:String(e.message??e)});}
  }
  if(!process.argv.includes("--dry-run"))for(const p of updates)if(p.changed)fs.writeFileSync(p.file,p.html,"utf8");
- console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,skipped}));
+ console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length+CTR_TARGETS_20261216_B2.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,cohort2:{targets:CTR_TARGETS_20261216_B2.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B2.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},skipped}));
 }
 buildTargetedCtr();
