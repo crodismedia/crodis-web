@@ -721,9 +721,63 @@ const CTR_TARGETS_20261216_B2 = [
   "https://www.tallermap.es/talleres/coscollar-automocion-aldaia-45b14252"
 ];
 
+// Third cohort: GSC 2026-09-15 to 2026-12-14; CTR below 0.5%, excluding the first 119 URLs.
+const CTR_TARGETS_20261216_B3 = [
+  "https://www.tallermap.es/talleres/talleres-capivara-motrio-elche-4a8b994b",
+  "https://www.tallermap.es/talleres/ecotaller-algemesi-algemesi-9c4078d6",
+  "https://www.tallermap.es/desguace/desguace-rufete-san-vicente-del-raspeig",
+  "https://www.tallermap.es/talleres/elite-auto-agullo-alcoy-alcoy-4a59aa11",
+  "https://www.tallermap.es/talleres/marcelino-gato-martin-e-hijos-benissa-a3238e88",
+  "https://www.tallermap.es/talleres/taller-man-automocion-ribersa-s-l-cox-1135d9fc",
+  "https://www.tallermap.es/talleres/talleres-felix-alfafar-s-l-alfafar-0ec63dc7",
+  "https://www.tallermap.es/talleres/reparaciones-domincar-s-l-catarroja-58c97f3e",
+  "https://www.tallermap.es/talleres/talleres-sayma-vistalacant-alicante-628bc06c",
+  "https://www.tallermap.es/talleres/confortauto-auto-rex-beniparrell-beniparrell-54fe56e4",
+  "https://www.tallermap.es/talleres/taller-america-altea-cars-altea-874d229c",
+  "https://www.tallermap.es/municipios/san-isidro-03904.html",
+  "https://www.tallermap.es/talleres/carroceria-autotecnica-paiporta-fc82111c",
+  "https://www.tallermap.es/talleres/andres-zamora-e-hijos-puerto-de-sagunto-f157b86d",
+  "https://www.tallermap.es/talleres/denikey-electronica-del-automovil-ondara-e60b5985",
+  "https://www.tallermap.es/talleres/taller-pardo-morales-elda-5c24256e",
+  "https://www.tallermap.es/talleres/talleres-ricar-camino-mar-alboraia-f00cbe13",
+  "https://www.tallermap.es/talleres/talleres-apv-1948-s-l-sedavi-04cf9bf6",
+  "https://www.tallermap.es/talleres/selcus-wheels-rafelbunyol-3aca040a",
+  "https://www.tallermap.es/talleres/taller-iron-service-f-c-quart-de-poblet-4484d1c5",
+  "https://www.tallermap.es/talleres/chapalcoy-reparaciones-alcoi-7ac1054e",
+  "https://www.tallermap.es/talleres/citroen-at-saiss-motor-s-l-ontinyent-a01dab75",
+  "https://www.tallermap.es/talleres/norauto-castellon-la-salera-castello-de-la-plana-5201da41",
+  "https://www.tallermap.es/desguace/delfincar-villena",
+  "https://www.tallermap.es/talleres/taller-marhuenda-elche-86992d7e",
+  "https://www.tallermap.es/talleres/taller-mecanico-mascarell-la-nucia-066ccd6a",
+  "https://www.tallermap.es/talleres/automecanica-del-pilar-vinaros-0e0a997f",
+  "https://www.tallermap.es/talleres/plancha-y-pintura-marquina-s-l-la-pobla-de-vallbona-fa676126",
+  "https://www.tallermap.es/talleres/talleres-avian-s-l-valencia-202001fe",
+  "https://www.tallermap.es/talleres/confortauto-neumaticos-soledad-carrus-elche-5a163e9b",
+  "https://www.tallermap.es/talleres/norauto-burjassot-burjassot-ce6679ec",
+  "https://www.tallermap.es/talleres/salva-denia-denia-bba79160",
+  "https://www.tallermap.es/talleres/xvenir-carrera-s-l-u-silla-78c814f7",
+  "https://www.tallermap.es/desguace/monserrate-cortes-hernandez-bigastro",
+  "https://www.tallermap.es/talleres/albalauto-albal-e331d159",
+  "https://www.tallermap.es/talleres/norauto-elche-elche-5de13a6c",
+  "https://www.tallermap.es/talleres/talleres-motorworks-san-miguel-de-salinas-aa89aca5",
+  "https://www.tallermap.es/talleres/talleres-aparisi-betera-80eca9b5",
+  "https://www.tallermap.es/talleres/talleres-candido-martinez-albal-ab3bad21",
+  "https://www.tallermap.es/municipios/montserrat-46172.html",
+  "https://www.tallermap.es/talleres/feu-vert-xativa-xativa-2ef7037d",
+  "https://www.tallermap.es/talleres/talleres-rautto-valencia-d0b59f4b",
+  "https://www.tallermap.es/talleres/chapa-y-pintura-vegauto-sax-0b07741b",
+  "https://www.tallermap.es/talleres/trans-grua-bocha-s-l-el-real-de-gandia-edca343b",
+  "https://www.tallermap.es/talleres/neumaticos-benicarlo-benicarlo-015995b9",
+  "https://www.tallermap.es/talleres/talleres-rubens-alicante-12b43d83",
+  "https://www.tallermap.es/talleres/efren-mecanica-y-neumaticos-torrevieja-fe87facb",
+  "https://www.tallermap.es/talleres/taller-oficial-kia-marcos-automocion-valencia-abff8a31",
+  "https://www.tallermap.es/municipios/alginet-46031.html",
+  "https://www.tallermap.es/talleres/talleres-almussafes-s-l-almussafes-17a7623b"
+];
+
 function buildTargetedCtr(){
  const updates=[],skipped=[],seen=new Set();
- for(const url of [...CTR_TARGETS_20261216,...CTR_TARGETS_20261216_B2]){
+ for(const url of [...CTR_TARGETS_20261216,...CTR_TARGETS_20261216_B2,...CTR_TARGETS_20261216_B3]){
   const route=new URL(url).pathname.slice(1);
   const file=path.join(process.cwd(),route.endsWith(".html")?route:route+"/index.html");
   try{
@@ -734,6 +788,6 @@ function buildTargetedCtr(){
   }catch(e){skipped.push({url,reason:String(e.message??e)});}
  }
  if(!process.argv.includes("--dry-run"))for(const p of updates)if(p.changed)fs.writeFileSync(p.file,p.html,"utf8");
- console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length+CTR_TARGETS_20261216_B2.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,cohort2:{targets:CTR_TARGETS_20261216_B2.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B2.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},skipped}));
+ console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length+CTR_TARGETS_20261216_B2.length+CTR_TARGETS_20261216_B3.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,cohort2:{targets:CTR_TARGETS_20261216_B2.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B2.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort3:{targets:CTR_TARGETS_20261216_B3.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B3.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},skipped}));
 }
 buildTargetedCtr();
