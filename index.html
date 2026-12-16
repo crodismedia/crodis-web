@@ -33,6 +33,9 @@
     <link rel="stylesheet" href="/css/carrusel-insignias-portada.css?v=20261012-1">
 
 <style>
+    .tm-total-talleres{position:relative;z-index:2;margin:12px auto 0;padding:8px 14px;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;border:1px solid rgba(126,199,244,.55);border-radius:12px;background:#08243a;color:#fff;text-align:center;font-size:clamp(.95rem,3.8vw,1.15rem);font-weight:600;line-height:1.35}
+    .tm-total-talleres strong{color:#69d5ff;font-size:1.25em;font-weight:800;font-variant-numeric:tabular-nums}
+    .tm-total-talleres + .hero{padding-top:24px!important}
     a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #fff!important;outline-offset:2px!important;box-shadow:0 0 0 6px #071a33!important}
     .solo-lectores{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
     .saltar-contenido{position:fixed;top:10px;left:10px;z-index:2147483647;padding:10px 14px;color:#fff;background:#071a33;border-radius:8px;transform:translateY(-160%);transition:transform .15s ease;text-decoration:none;font-weight:800}
@@ -401,6 +404,10 @@
     </div>
   </div>
 </section>
+
+<div class="tm-total-talleres" aria-label="Talleres publicados en TallerMap">
+    <strong id="tm-total-talleres">4.794</strong> talleres publicados
+</div>
 
 <section class="hero">
     <div class="contenedor hero-contenido">
