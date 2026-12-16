@@ -43,7 +43,8 @@
     }
   }
 
-  const sesion=sessionId();
+  let sesion='';
+  function consentimiento(){return window.TallerMapCookies?.hasAnalyticsConsent()===true;}
 
   function cuerpoEvento(evento){
     return JSON.stringify({
@@ -55,6 +56,8 @@
   }
 
   function registrar(evento){
+    if(!consentimiento())return;
+    if(!sesion)sesion=sessionId();
     const body=cuerpoEvento(evento);
 
     try{
@@ -82,7 +85,14 @@
     }
   }
 
-  registrarVista();
+  let vistaRegistrada=false;
+  function vistaConConsentimiento(){
+    if(vistaRegistrada||!consentimiento())return;
+    vistaRegistrada=true;
+    registrarVista();
+  }
+  window.addEventListener('tallermap:analytics-consent',vistaConConsentimiento);
+  vistaConConsentimiento();
 
   document.addEventListener('click',function(event){
     const target=event.target instanceof Element?event.target.closest('a'):null;
