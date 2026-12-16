@@ -106,13 +106,13 @@
 
         analyticsLoaded = true;
         window['ga-disable-' + MEASUREMENT_ID] = false;
-        loadTagManager();
         window.gtag('consent', 'update', {
             analytics_storage: 'granted',
             ad_storage: 'denied',
             ad_user_data: 'denied',
             ad_personalization: 'denied'
         });
+        loadTagManager();
         window.dataLayer.push({
             event: ANALYTICS_CONSENT_EVENT
         });
@@ -225,8 +225,9 @@
 
         if (choice === ACCEPTED) {
             loadAnalytics();
-        } else if (!choice) {
-            openPreferences();
+        } else {
+            clearAnalyticsCookies();
+            if (!choice) openPreferences();
         }
     }
 
