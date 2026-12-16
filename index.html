@@ -317,6 +317,46 @@
 .tm-utilidades+.hero{padding-top:20px!important}
 @media(max-width:520px){.tm-utilidades{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}}
 </style>
+<style id="tm-portada-botones-transparentes">
+/* Unificar los botones de la portada; conservar contraste sobre superficies claras. */
+body.tm-fondo-azul .boton,
+body.tm-fondo-azul .selector-provincia,
+body.tm-fondo-azul .menu-movil-registro,
+body.tm-fondo-azul .menu-movil-label,
+body.tm-fondo-azul .servicio-movil-boton,
+body.tm-fondo-azul #tm-favoritos-lista button {
+  background:transparent!important;
+  border:1px solid rgba(126,199,244,.55)!important;
+  border-radius:12px!important;
+  color:#69d5ff!important;
+  box-shadow:none!important;
+  text-shadow:none;
+  font-weight:600;
+}
+body.tm-fondo-azul .selector-provincia p,
+body.tm-fondo-azul .selector-provincia span {color:#d7efff!important}
+body.tm-fondo-azul .selector-provincia strong {color:#69d5ff}
+body.tm-fondo-azul .boton:hover,
+body.tm-fondo-azul .selector-provincia:hover,
+body.tm-fondo-azul .menu-movil-registro:hover,
+body.tm-fondo-azul .menu-movil-label:hover,
+body.tm-fondo-azul .servicio-movil-boton:hover,
+body.tm-fondo-azul #tm-favoritos-lista button:hover {
+  background:rgba(105,213,255,.10)!important;
+  border-color:#69d5ff!important;
+  transform:none;
+}
+/* Buscador y cabecera tienen fondo claro: azul oscuro para conservar legibilidad. */
+body.tm-fondo-azul .cabecera .boton,
+body.tm-fondo-azul .cabecera .menu-movil-registro,
+body.tm-fondo-azul .cabecera .menu-movil-label,
+body.tm-fondo-azul #formulario-buscador-publico .boton,
+body.tm-fondo-azul #formulario-buscador-publico .servicio-movil-boton {
+  color:#14547b!important;
+  border-color:rgba(20,84,123,.55)!important;
+}
+body.tm-fondo-azul #formulario-buscador-publico .boton:disabled {opacity:.65!important;cursor:wait}
+</style>
 </head>
 
 <body class="tm-fondo-azul">
