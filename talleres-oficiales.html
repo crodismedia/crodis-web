@@ -38,6 +38,38 @@ body.tm-fondo-azul #form-oficiales .acciones-busqueda button:hover{background:rg
 body.tm-fondo-azul #form-oficiales :is(input,select,button):focus-visible{outline:2px solid #69d5ff!important;outline-offset:2px;border-color:#69d5ff!important}
 @media(max-width:600px){body.tm-fondo-azul main>.intro h1{font-size:clamp(24px,6.5vw,32px);line-height:1.2}body.tm-fondo-azul main>.intro label{margin:12px 0 6px}body.tm-fondo-azul #form-oficiales .acciones-busqueda button{flex:1 1 120px;padding:10px 12px}}
 </style>
+<style id="tm-oficiales-menu-portada">
+body.tm-fondo-azul .cabecera .cabecera-contenido{min-height:70px!important;gap:14px!important}
+body.tm-fondo-azul .cabecera .marca{gap:10px!important}
+body.tm-fondo-azul .cabecera .marca-icono{width:40px!important;height:40px!important;box-shadow:none!important}
+body.tm-fondo-azul .cabecera .marca-texto strong{font-size:21px!important}
+body.tm-fondo-azul .cabecera .marca-texto small{display:none!important}
+body.tm-fondo-azul .cabecera .acciones-cabecera .boton,body.tm-fondo-azul .cabecera .menu-movil-registro{background:transparent!important;color:#14547b!important;border:1px solid rgba(20,84,123,.55)!important;border-radius:12px!important;box-shadow:none!important}
+body.tm-fondo-azul .cabecera .solo-lectores{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
+@media(min-width:1051px){body.tm-fondo-azul .cabecera .menu{gap:12px!important}body.tm-fondo-azul .cabecera .menu a{padding:18px 0!important;font-size:13px!important}}
+@media(max-width:1050px){
+body.tm-fondo-azul>header.cabecera{position:relative!important;top:auto!important;z-index:1000!important;overflow:visible!important}
+body.tm-fondo-azul .cabecera .cabecera-contenido{position:relative;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;min-height:64px!important;gap:10px!important}
+body.tm-fondo-azul .cabecera .menu{display:none!important}
+body.tm-fondo-azul .cabecera .acciones-cabecera{display:none!important}
+body.tm-fondo-azul .cabecera .menu-movil-control{display:block!important;position:absolute;width:1px;height:1px;opacity:0}
+body.tm-fondo-azul .cabecera .menu-movil-label{display:grid!important;place-items:center;flex:0 0 48px;width:48px;height:48px;margin-left:auto;position:relative;cursor:pointer;background:transparent!important;color:#14547b!important;border:1px solid rgba(20,84,123,.55)!important;border-radius:12px!important;box-shadow:none!important}
+body.tm-fondo-azul .cabecera .menu-movil-control:focus-visible+.menu-movil-label{outline:2px solid #1457d9;outline-offset:3px}
+body.tm-fondo-azul .cabecera .menu-movil-icono,body.tm-fondo-azul .cabecera .menu-movil-icono::before,body.tm-fondo-azul .cabecera .menu-movil-icono::after{display:block;width:23px;height:3px;background:#14547b;border-radius:5px;content:""}
+body.tm-fondo-azul .cabecera .menu-movil-icono{position:relative}
+body.tm-fondo-azul .cabecera .menu-movil-icono::before{position:absolute;top:-7px;left:0}
+body.tm-fondo-azul .cabecera .menu-movil-icono::after{position:absolute;top:7px;left:0}
+body.tm-fondo-azul .cabecera .menu-movil-control:checked+.menu-movil-label .menu-movil-icono{background:transparent}
+body.tm-fondo-azul .cabecera .menu-movil-control:checked+.menu-movil-label .menu-movil-icono::before{top:0;transform:rotate(45deg)}
+body.tm-fondo-azul .cabecera .menu-movil-control:checked+.menu-movil-label .menu-movil-icono::after{top:0;transform:rotate(-45deg)}
+body.tm-fondo-azul .cabecera .menu-movil-panel{display:none!important;position:absolute!important;top:100%!important;left:0;right:0;z-index:1001;max-height:calc(100dvh - 70px);overflow-y:auto;overscroll-behavior:contain;background:#fff!important;padding:12px 18px 20px;gap:4px;box-shadow:0 18px 30px rgba(20,36,64,.15);border:1px solid #dfe6ef}
+body.tm-fondo-azul .cabecera .menu-movil-control:checked~.menu-movil-panel{display:grid!important}
+body.tm-fondo-azul .cabecera .menu-movil-panel a{display:block!important;color:#071a33!important;padding:11px 12px!important;border-radius:10px;font-weight:600;text-decoration:none}
+body.tm-fondo-azul .cabecera .menu-movil-panel a[aria-current=page]{background:#eaf2ff;font-weight:700}
+body.tm-fondo-azul .cabecera .menu-movil-panel a:focus-visible{outline:2px solid #1457d9;outline-offset:-2px}
+body.tm-fondo-azul .cabecera .menu-movil-panel .menu-movil-registro{color:#14547b!important;text-align:center;margin-top:6px}
+}
+</style>
 </head><body class="tm-fondo-azul"><header class="cabecera">
     <div class="contenedor cabecera-contenido">
         <a href="/" class="marca">
@@ -55,6 +87,7 @@ body.tm-fondo-azul #form-oficiales :is(input,select,button):focus-visible{outlin
         <a href="/recambios-oficiales.html">Recambios originales</a>
         <a href="/recambios.html">Recambios</a>
         <a href="/desguaces.html">Desguaces</a>
+        <a href="/matriculas.html">Matrículas</a>
         <a href="/pages/sobre-nosotros.html">Sobre nosotros</a>
         <a href="/pages/contacto.html">Contacto</a>
     </nav>
@@ -73,6 +106,7 @@ body.tm-fondo-azul #form-oficiales :is(input,select,button):focus-visible{outlin
         <a href="/recambios-oficiales.html">Recambios originales</a>
         <a href="/recambios.html">Recambios</a>
         <a href="/desguaces.html">Desguaces</a>
+        <a href="/matriculas.html">Matrículas</a>
         <a href="/pages/sobre-nosotros.html">Sobre nosotros</a>
         <a href="/pages/contacto.html">Contacto</a>
         <a class="menu-movil-registro" href="/pages/registro.html">Registrar taller</a>
@@ -333,4 +367,4 @@ body.tm-fondo-azul #form-oficiales :is(input,select,button):focus-visible{outlin
 
 <article class="taller" data-marcas="Mercedes-Benz" data-provincia="alicante"><h2>Visauto Mercedes-Benz Dénia</h2><div class="tm-insignias-fabricante" aria-label="Marcas de servicio oficial registradas"><span class="tm-insignia-fabricante tm-con-logo"><img class="tm-logo-fabricante" src="https://cdn.jsdelivr.net/gh/vehiclespecs/brand-logos@3f0929e70e0a9a2a502063edc4b3e5c0146cba74/mercedes-benz-logo.svg" alt="" width="44" height="32" loading="lazy" decoding="async" onerror="this.hidden=true"><span>Servicio oficial: Mercedes-Benz</span></span></div><p>Partida Madrigueres Sud, 6-B · 03700 · Dénia · Alicante</p><div class="enlaces"><a href="tel:965787800">Llamar</a><a href="/talleres/visauto-mercedes-benz-denia-denia-3ca2dd47">Ver ficha</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Partida%20Madrigueres%20Sud%2C%206-B%2C%2003700%2C%20D%C3%A9nia%2C%20Alicante%2C%20Espa%C3%B1a" target="_blank" rel="noopener">Cómo llegar</a></div></article>
 
-<article class="taller" data-marcas="Mercedes-Benz" data-provincia="valencia"><h2>Visauto Mercedes-Benz Gandia</h2><div class="tm-insignias-fabricante" aria-label="Marcas de servicio oficial registradas"><span class="tm-insignia-fabricante tm-con-logo"><img class="tm-logo-fabricante" src="https://cdn.jsdelivr.net/gh/vehiclespecs/brand-logos@3f0929e70e0a9a2a502063edc4b3e5c0146cba74/mercedes-benz-logo.svg" alt="" width="44" height="32" loading="lazy" decoding="async" onerror="this.hidden=true"><span>Servicio oficial: Mercedes-Benz</span></span></div><p>Carrer del Transport, 42 · 46702 · Gandia · Valencia</p><div class="enlaces"><a href="tel:+34962866915">Llamar</a><a href="/talleres/visauto-mercedes-benz-gandia-gandia-84501a1d">Ver ficha</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrer%20del%20Transport%2C%2042%2C%2046702%2C%20Gandia%2C%20Valencia%2C%20Espa%C3%B1a" target="_blank" rel="noopener">Cómo llegar</a></div></article></div><p id="sin-resultados" hidden>No se encontraron establecimientos.</p></main><footer class="pie"><div class="contenedor"><p>© 2026 TallerMap · CRODIS Media</p><a href="/pages/contacto.html">Contacto</a></div></footer><script>(()=>{const form=document.getElementById("form-oficiales"),q=document.getElementById("buscar-taller"),p=document.getElementById("provincia-oficial"),b=document.getElementById("marca-oficial"),items=[...document.querySelectorAll(".listado>.taller")],status=document.getElementById("resultado"),empty=document.getElementById("sin-resultados");const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();function render(){const words=norm(q.value).trim().split(/\s+/).filter(Boolean);let n=0;for(const el of items){const marks=el.dataset.marcas.split("|").filter(Boolean);const ok=(!p.value||el.dataset.provincia===p.value)&&(!b.value||(b.value==="__sin_marca__"?!marks.length:marks.includes(b.value)))&&words.every(w=>norm(el.textContent).includes(w));el.hidden=!ok;if(ok)n++}status.textContent=n+" establecimientos";empty.hidden=n!==0}form.addEventListener("submit",e=>{e.preventDefault();render()});q.addEventListener("input",render);p.addEventListener("change",render);b.addEventListener("change",render);form.addEventListener("reset",()=>setTimeout(render,0));render()})();</script></body></html>
+<article class="taller" data-marcas="Mercedes-Benz" data-provincia="valencia"><h2>Visauto Mercedes-Benz Gandia</h2><div class="tm-insignias-fabricante" aria-label="Marcas de servicio oficial registradas"><span class="tm-insignia-fabricante tm-con-logo"><img class="tm-logo-fabricante" src="https://cdn.jsdelivr.net/gh/vehiclespecs/brand-logos@3f0929e70e0a9a2a502063edc4b3e5c0146cba74/mercedes-benz-logo.svg" alt="" width="44" height="32" loading="lazy" decoding="async" onerror="this.hidden=true"><span>Servicio oficial: Mercedes-Benz</span></span></div><p>Carrer del Transport, 42 · 46702 · Gandia · Valencia</p><div class="enlaces"><a href="tel:+34962866915">Llamar</a><a href="/talleres/visauto-mercedes-benz-gandia-gandia-84501a1d">Ver ficha</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrer%20del%20Transport%2C%2042%2C%2046702%2C%20Gandia%2C%20Valencia%2C%20Espa%C3%B1a" target="_blank" rel="noopener">Cómo llegar</a></div></article></div><p id="sin-resultados" hidden>No se encontraron establecimientos.</p></main><footer class="pie"><div class="contenedor"><p>© 2026 TallerMap · CRODIS Media</p><a href="/pages/contacto.html">Contacto</a></div></footer><script>(()=>{const form=document.getElementById("form-oficiales"),q=document.getElementById("buscar-taller"),p=document.getElementById("provincia-oficial"),b=document.getElementById("marca-oficial"),items=[...document.querySelectorAll(".listado>.taller")],status=document.getElementById("resultado"),empty=document.getElementById("sin-resultados");const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();function render(){const words=norm(q.value).trim().split(/\s+/).filter(Boolean);let n=0;for(const el of items){const marks=el.dataset.marcas.split("|").filter(Boolean);const ok=(!p.value||el.dataset.provincia===p.value)&&(!b.value||(b.value==="__sin_marca__"?!marks.length:marks.includes(b.value)))&&words.every(w=>norm(el.textContent).includes(w));el.hidden=!ok;if(ok)n++}status.textContent=n+" establecimientos";empty.hidden=n!==0}form.addEventListener("submit",e=>{e.preventDefault();render()});q.addEventListener("input",render);p.addEventListener("change",render);b.addEventListener("change",render);form.addEventListener("reset",()=>setTimeout(render,0));render()})();</script><script id="tm-oficiales-menu-accesible">(()=>{const c=document.getElementById("menu-movil-control"),p=document.getElementById("menu-movil-panel");if(!c||!p)return;const sync=()=>c.setAttribute("aria-expanded",String(c.checked));c.addEventListener("change",sync);document.addEventListener("keydown",e=>{if(e.key==="Escape"&&c.checked){c.checked=false;sync();c.focus()}});p.addEventListener("click",e=>{if(e.target.closest("a[href]")){c.checked=false;sync()}});sync()})();</script></body></html>
