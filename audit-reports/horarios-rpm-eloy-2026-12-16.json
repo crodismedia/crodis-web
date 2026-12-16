@@ -1,0 +1,17 @@
+{
+  "registros": [
+    [
+      "1cc2ca16-9f0b-484d-b6a6-6f5f3b5246ec",
+      "RPM Motor",
+      "L–J 08:00–13:30 y 15:30–19:00; V 08:00–14:00; S–D cerrado",
+      "https://tallerguia.es/rpm-motor-alcoi/"
+    ],
+    [
+      "01a09009-023d-4c29-865e-44323331b46e",
+      "Taller Eloy",
+      "L–J 08:30–13:30 y 15:30–19:30; V 08:00–15:00; S–D cerrado",
+      "https://saboritcb.es/taller-eloy/"
+    ]
+  ],
+  "pendiente": "Truck Garage 46: horario oficial de logística, no específico de taller"
+}
