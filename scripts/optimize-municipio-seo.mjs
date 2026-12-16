@@ -1570,6 +1570,45 @@ function applyCompetitorOpportunitySnippets(){
 }
 applyCompetitorOpportunitySnippets();
 
+
+/* Voluntary, accessible badge; external embed is plain HTML, no JS, tracking or forced followed links. */
+function installVoluntaryBadge(){
+ const root=process.cwd(), origin="https://www.tallermap.es";
+ const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+ const attr=(s,k)=>{const a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?(a[2]??a[3]??a[4]):""};
+ const urls=[...new Set([...fs.readFileSync(path.join(root,"sitemap-talleres.xml"),"utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1].trim()))];
+ const style="display:inline-flex;align-items:center;gap:8px;max-width:100%;box-sizing:border-box;padding:12px 16px;border:1px solid #166534;border-radius:10px;background:#f0fdf4;color:#14532d;font:600 15px/1.35 system-ui,sans-serif;text-decoration:none";
+ const label='<span aria-hidden="true" style="font-size:20px;line-height:1">⌖</span><span>Encuéntranos en <strong>TallerMap</strong></span>';
+ const copyScript='<script>(function(){var b=document.getElementById("tm-badge-copy"),t=document.getElementById("tm-badge-code"),s=document.getElementById("tm-badge-status");if(!b||!t||!s)return;b.hidden=false;b.addEventListener("click",async function(){try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(t.value);s.textContent="Código copiado.";return}}catch(e){}t.focus();t.select();try{t.setSelectionRange(0,t.value.length);if(document.execCommand("copy")){s.textContent="Código copiado.";return}}catch(e){}s.textContent="Selecciona y copia el código manualmente.";});})();</script>';
+ const strip=h=>h.replace(/<!-- tm-voluntary-badge:start -->[\s\S]*?<!-- tm-voluntary-badge:end -->\r?\n?/g,"");
+ function transformBadge(html,url){
+  const h=strip(html);
+  const links=[...h.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,"rel").toLowerCase().split(/\s+/).includes("canonical"));
+  if(links.length!==1||attr(links[0],"href").replace(/\/$/,"")!==url)throw Error("Canonical mismatch");
+  if([...h.matchAll(/<meta\b[^>]*>/gi)].some(m=>attr(m[0],"name").toLowerCase()==="robots"&&/\bnoindex\b/i.test(attr(m[0],"content"))))throw Error("Noindex");
+  if((h.match(/<\/main\s*>/gi)||[]).length!==1)throw Error("Expected one main");
+  const snippet='<a href="'+esc(url)+'" rel="nofollow" style="'+style+'">'+label+'</a>';
+  const plain='<a href="'+esc(url)+'">Nuestra ficha en TallerMap</a>';
+  const details='<section id="tm-voluntary-badge" class="ficha-contexto" aria-labelledby="tm-badge-title" style="margin-top:24px;min-width:0"><details><summary id="tm-badge-title" style="cursor:pointer;font-weight:600">¿Eres el propietario? Comparte tu ficha en tu web</summary><div style="padding-top:14px;min-width:0"><p>Si quieres, añade esta insignia gratuita a la web de tu taller. Enlaza directamente con esta ficha de TallerMap. Es totalmente voluntaria y no afecta a tu inclusión ni a tu posición en el directorio. No representa una certificación ni una recomendación comercial.</p><p><span style="'+style+'">'+label+'</span></p><label for="tm-badge-code"><strong>Código HTML de la insignia</strong></label><textarea id="tm-badge-code" readonly rows="5" spellcheck="false" style="display:block;width:100%;max-width:100%;box-sizing:border-box;margin:8px 0;padding:10px;font:13px/1.5 monospace;resize:vertical">'+esc(snippet)+'</textarea><button type="button" class="boton" id="tm-badge-copy" hidden>Copiar código HTML</button><p id="tm-badge-status" role="status" aria-live="polite"></p><p>Pega el código en un bloque HTML de tu web. También puedes compartir la dirección de tu ficha directamente con un enlace de texto, si lo prefieres.</p><label for="tm-badge-plain">Enlace de texto opcional</label><textarea id="tm-badge-plain" readonly rows="2" spellcheck="false" style="display:block;width:100%;max-width:100%;box-sizing:border-box;margin-top:8px;padding:8px;font:13px/1.5 monospace;resize:vertical">'+esc(plain)+'</textarea><p>No necesitas instalar scripts ni crear una cuenta. Puedes retirar el enlace cuando quieras.</p></div></details>'+copyScript+'</section>';
+  return h.replace(/<\/main\s*>/i,m=>"<!-- tm-voluntary-badge:start -->\n"+details+"\n<!-- tm-voluntary-badge:end -->\n"+m);
+ }
+ const updates=[],skipped=[];
+ for(const raw of urls){
+  try{
+   const u=new URL(raw);
+   if(u.origin!==origin||!/^\/talleres\/[a-z0-9-]+\/?$/.test(u.pathname)||u.search||u.hash)throw Error("Unexpected workshop URL");
+   const url=origin+u.pathname.replace(/\/$/,"");
+   const file=path.join(root,u.pathname.replace(/^\/|\/$/g,""),"index.html");
+   const html=fs.readFileSync(file,"utf8"),next=transformBadge(html,url);
+   if(transformBadge(next,url)!==next||strip(next)!==strip(html))throw Error("Idempotency or preservation check failed");
+   updates.push({file,next,changed:next!==html});
+  }catch(e){skipped.push({url:raw,reason:String(e.message??e)});}
+ }
+ if(!process.argv.includes("--dry-run"))for(const p of updates)if(p.changed)fs.writeFileSync(p.file,p.next,"utf8");
+ console.log("VOLUNTARY BADGE SUMMARY "+JSON.stringify({targets:urls.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,skipped}));
+}
+installVoluntaryBadge();
+
 // Published content and contextual links verified against deployment 3rAtBswojWogDVfiJZxGeCSQP7ig.
 function applyVerifiedSitemapLastmod() {
   // Applies after all static HTML generators. The dated snapshot is opt-in:
