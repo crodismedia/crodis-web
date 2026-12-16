@@ -1,0 +1,26 @@
+{
+  "fecha": "2026-12-16",
+  "candidatos": [
+    {
+      "id": "1cc2ca16-9f0b-484d-b6a6-6f5f3b5246ec",
+      "nombre": "RPM Motor Alcoy",
+      "estado": "recuperar horario exacto y fuentes antes de escritura"
+    },
+    {
+      "id": "01a09009-023d-4c29-865e-44323331b46e",
+      "nombre": "Taller Eloy",
+      "estado": "pendiente corroboración"
+    },
+    {
+      "id": "ebdced11-a586-42fa-97e7-b510cde914d2",
+      "nombre": "Truck Garage 46",
+      "estado": "pendiente fin de semana"
+    },
+    {
+      "id": "1481b8c9-2380-4474-b56d-494044a1ae07",
+      "nombre": "Motovicio",
+      "estado": "discrepancias pendientes"
+    }
+  ],
+  "actualizados": 0
+}
