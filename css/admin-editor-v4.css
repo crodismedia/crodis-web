@@ -31,3 +31,32 @@ input.v4-valid,select.v4-valid,textarea.v4-valid{background:#f0fdf4;border-color
 @media(max-width:1100px){.v4-wrap{grid-template-columns:320px minmax(0,1fr)}.v4-horario-titulos,.v4-dia-partido{grid-template-columns:100px repeat(4,minmax(76px,1fr)) 64px}}
 @media(max-width:900px){.v4-wrap{grid-template-columns:1fr}.v4-list{max-height:38vh}.v4-top{position:static}.v4-savebar{position:static}.v4-grid{grid-template-columns:1fr}.v4-full{grid-column:auto}.v4-horario-titulos{display:none}.v4-dia-partido{grid-template-columns:100px 1fr 1fr}.v4-dia-partido .v4-t1,.v4-dia-partido .v4-t2{margin-top:2px}.v4-dia-partido label{grid-column:2/-1}}
 @media(max-width:560px){.v4-wrap{width:min(100% - 12px,1500px);margin-top:6px}.v4-pad{padding:12px}.v4-top{padding:10px;align-items:flex-start;flex-direction:column}.v4-kpis{grid-template-columns:1fr 1fr}.v4-actions .v4-btn{flex:1 1 auto}.v4-horario-importador-acciones{align-items:stretch;flex-direction:column}.v4-horario-importador-acciones .v4-btn{width:100%}.v4-dia-partido{grid-template-columns:1fr 1fr}.v4-dia-partido>strong{grid-column:1/-1}.v4-dia-partido label{grid-column:1/-1}.v4-savebar{margin:14px -12px -12px;padding:12px;align-items:stretch;flex-direction:column}.v4-savebar .v4-actions{width:100%}.v4-install-banner{width:calc(100% - 12px);margin-top:6px;align-items:stretch;flex-direction:column}.v4-install-actions{width:100%}.v4-install-actions .v4-btn{flex:1}.v4-install-close{position:absolute;right:12px}}
+
+/* Android / pantallas táctiles */
+@media(max-width:900px){
+.v4-wrap{width:calc(100% - 16px);min-width:0;margin-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+.v4-wrap>*{min-width:0}
+.v4-top{padding:12px max(12px,env(safe-area-inset-right,0px)) 12px max(12px,env(safe-area-inset-left,0px))}
+.v4-top nav{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.v4-btn,.v4-install-close{min-height:48px;touch-action:manipulation;white-space:normal;text-align:center}
+.v4-field input,.v4-field select,.v4-field textarea,.v4-dia-partido input[type=time],.v4-horario-importador textarea{font-size:16px;min-height:48px;min-width:0;max-width:100%}
+.v4-field label,.v4-service,.v4-dia label{font-size:.9rem}
+.v4-item{min-height:64px;grid-template-columns:28px minmax(0,1fr) auto}
+.v4-item button{min-height:48px}
+.v4-wrap input[type=checkbox]{width:22px;height:22px;flex-shrink:0;accent-color:var(--v4-blue)}
+.v4-service{min-height:48px;align-items:center}
+.v4-actions{gap:8px}.v4-actions .v4-btn{flex:1 1 135px}
+.v4-savebar{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+.v4-csv-preview,.v4-list{overscroll-behavior:contain}
+.v4-csv-row,#tm-audit-status{overflow-wrap:anywhere}
+#tm-audit-progress{height:18px}
+.v4-install-close{position:static}
+}
+@media(max-width:560px){
+.v4-top nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+.v4-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+.v4-kpis>div{padding:8px;min-width:0}
+.v4-dia-partido{grid-template-columns:repeat(2,minmax(0,1fr))}
+.v4-services{grid-template-columns:1fr}
+.v4-savebar .v4-actions .v4-btn{flex:1 1 100%}
+}
