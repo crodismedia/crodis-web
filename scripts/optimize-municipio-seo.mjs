@@ -1,3 +1,4 @@
+import vm from 'node:vm';
 import { createHash } from 'node:crypto';
 import fs from "node:fs";
 import path from "node:path";
@@ -1817,6 +1818,87 @@ function applyVerifiedRecoverySnippets(){
  console.log("RANK RECOVERY SUMMARY "+JSON.stringify({targets:Object.keys(RANK_RECOVERY_20261216).length,validated:updates.length,metadataChanged:updates.filter(x=>x.changed).length,urls:updates.map(x=>x.url)}));
 }
 applyVerifiedRecoverySnippets();
+
+
+function installAnalyticsCoverage(){
+ const root=process.cwd(),origin="https://www.tallermap.es";
+ const version="20261216-analytics-1";
+ const code=fs.readFileSync(path.join(root,"js/cookie-consent.js"),"utf8");
+ const statsCode=fs.readFileSync(path.join(root,"js/reclamacion-link.js"),"utf8");
+ new vm.Script(statsCode);
+ // Test the production event dispatcher with a minimal simulated browser,
+ // keeping all measurement calls local to this test.
+ function test(choice,pathname){
+  const events={},winEvents={},scripts=[],dataLayer=[],stored=new Map(),session={};
+  if(choice)stored.set("tallermap_cookie_consent_v1",JSON.stringify({version:"1.0",choice}));
+  const document={readyState:"loading",cookie:"",head:{appendChild(n){scripts.push(n)}},querySelector(){return null},getElementById(){return null},querySelectorAll(){return []},createElement(){return {dataset:{}}},addEventListener(n,f){(events[n]??=[]).push(f)}};
+  const window={location:{pathname,origin,hostname:"www.tallermap.es",reload(){}},localStorage:{getItem:k=>stored.get(k)??null,setItem:(k,v)=>stored.set(k,v)},dataLayer,addEventListener(n,f){(winEvents[n]??=[]).push(f)},dispatchEvent(e){for(const f of winEvents[e.type]??[])f(e)},setTimeout(){}};
+  vm.runInNewContext(code,{document,window,URL,Event:class{constructor(type){this.type=type}}},{timeout:2000});
+  if(choice)for(const f of events.DOMContentLoaded??[])f();
+  function anchor(href,opts={}){
+   const el={id:opts.id??"",classList:{contains:k=>k===opts.cls},textContent:opts.label??"",getAttribute:k=>k==="href"?href:"",querySelectorAll:()=>[],closest(sel){if(sel==="#tm-badge-copy")return opts.copy?el:null;if(sel==="a[href]")return opts.copy?null:el;return null}};
+   return el;
+  }
+  const fire=(n,target,trusted=true)=>{for(const f of events[n]??[])f({target,isTrusted:trusted,preventDefault(){}})};
+  const calls=()=>dataLayer.filter(x=>x[0]==="event").map(x=>({name:x[1],params:x[2]}));
+  return {fire,anchor,calls,scripts,window,stored,winEvents};
+ }
+ const fixture="/talleres/taller-de-prueba-12345678";
+ const exercise=t=>{
+  t.fire("click",t.anchor("tel:600123456"));
+  t.fire("click",t.anchor("https://www.google.com/maps/dir/?destination=Private"));
+  t.fire("click",t.anchor("https://example.com/private",{cls:"accion-web",label:"Web"}));
+  t.fire("click",t.anchor("/talleres/otro-taller-12345678"));
+  t.fire("click",t.anchor("/solicitar-pieza.html?desguace=demo"));
+  t.fire("click",t.anchor("mailto:private@example.com",{id:"reclamar-ficha"}));
+  t.fire("click",t.anchor("",{copy:true}));
+  t.fire("submit",{id:"buscador-municipio",closest:()=>null,querySelector:()=>({value:"neumaticos",options:[{value:"neumaticos"}]})});
+ };
+ const denied=test("rejected",fixture),unknown=test(null,fixture),accepted=test("accepted",fixture);
+ exercise(denied);exercise(unknown);exercise(accepted);
+ const expected=["click_llamar","click_como_llegar","click_web","click_ficha","solicitar_pieza","reclamar_ficha","copiar_insignia","buscar_taller"];
+ if(denied.calls().length||unknown.calls().length||denied.scripts.some(s=>s.dataset.tallermapTagManager)||unknown.scripts.some(s=>s.dataset.tallermapTagManager))throw Error("Consent gate failed");
+ if(accepted.calls().map(x=>x.name).join("|")!==expected.join("|"))throw Error("Unexpected analytics events "+JSON.stringify(accepted.calls()));
+ if(accepted.scripts.filter(s=>s.dataset.tallermapTagManager).length!==1)throw Error("Google Tag Manager duplication");
+ if(JSON.stringify(accepted.calls()).match(/600123456|Private|private@example|example\.com\/private|desguace=demo/))throw Error("Sensitive parameter leak");
+ accepted.fire("click",accepted.anchor("tel:600123456"),false);
+ if(accepted.calls().length!==8)throw Error("Synthetic event tracked");
+ accepted.stored.set("tallermap_cookie_consent_v1",JSON.stringify({version:"1.0",choice:"rejected"}));
+ for(const f of accepted.winEvents.storage??[])f({key:"tallermap_cookie_consent_v1"});
+ exercise(accepted);
+ if(accepted.calls().length!==8||accepted.window.TallerMapCookies.hasAnalyticsConsent())throw Error("Revocation failed");
+ const paths=new Set(["index.html","talleres.html","talleres-oficiales.html","recambios-oficiales.html","desguaces.html","solicitar-pieza.html","pages/cookies.html","provincias/index.html","municipios/index.html","servicios/index.html"]);
+ for(const name of ["sitemap.xml","sitemap-talleres.xml","sitemap-desguaces.xml","sitemap-municipios.xml","sitemap-provincias.xml","servicios/sitemap.xml"]){
+  const full=path.join(root,name);if(!fs.existsSync(full))continue;
+  const xml=fs.readFileSync(full,"utf8");
+  for(const m of xml.matchAll(/<loc>(.*?)<\/loc>/g)){
+   const u=new URL(m[1].trim());
+   if(u.origin!==origin||u.search||u.hash)continue;
+   const p=u.pathname;
+   if(p==="/"||/^\/(?:talleres|desguace|municipios|provincias|servicios|guias)(?:\/|$)/.test(p)){
+    if(/\.xml$/i.test(p))continue;
+    paths.add(p==="/"?"index.html":p.slice(1).replace(/\/$/,"")+(p.endsWith(".html")?"":"/index.html"));
+   }
+  }
+ }
+ const updates=[],missing=[];let added=0,versioned=0;
+ const scriptRe=/<script\b[^>]*\bsrc\s*=\s*["'][^"']*\/?js\/cookie-consent\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script\s*>/gi;
+ const recRe=/<script\b[^>]*\bsrc\s*=\s*["'][^"']*\/?js\/reclamacion-link\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script\s*>/gi;
+ for(const p of paths){
+  const full=path.join(root,p);if(!fs.existsSync(full)||!fs.statSync(full).isFile()){missing.push(p);continue}
+  const h=fs.readFileSync(full,"utf8");let next=h;
+  const matches=[...h.matchAll(scriptRe)];if(matches.length>1)throw Error("Duplicate cookie script "+p);
+  const tag='<script defer src="/js/cookie-consent.js?v='+version+'"></script>';
+  if(matches.length){next=next.replace(scriptRe,tag);versioned++;}
+  else{if(!/<\/body\s*>/i.test(next))throw Error("Missing body "+p);next=next.replace(/<\/body\s*>/i,m=>tag+"\n"+m);added++;}
+  next=next.replace(recRe,m=>m.replace(/(\bsrc\s*=\s*)["'][^"']+["']/i,(_,a)=>a+'"/js/reclamacion-link.js?v='+version+'"'));
+  if([...next.matchAll(scriptRe)].length!==1)throw Error("Analytics coverage "+p);
+  if(next!==h)updates.push({full,next});
+ }
+ if(!process.argv.includes("--dry-run"))for(const x of updates)fs.writeFileSync(x.full,x.next,"utf8");
+ console.log("ANALYTICS CONSENT SUMMARY "+JSON.stringify({eventTests:8,preConsentEvents:0,deniedEvents:0,revocationTest:"passed",tagManagerInstances:1,targets:paths.size,covered:paths.size-missing.length,updated:updates.length,added,versioned,missing}));
+}
+installAnalyticsCoverage();
 
 // Published content and contextual links verified against deployment 3rAtBswojWogDVfiJZxGeCSQP7ig.
 function applyVerifiedSitemapLastmod() {
