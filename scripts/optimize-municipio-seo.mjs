@@ -829,9 +829,63 @@ const CTR_TARGETS_20261216_B4 = [
   "https://www.tallermap.es/talleres/talleres-orchill-valencia-c0884625"
 ];
 
+// Fifth cohort: GSC 2026-09-15 to 2026-12-14; CTR below 0.5%, excluding the first 219 URLs.
+const CTR_TARGETS_20261216_B5 = [
+  "https://www.tallermap.es/talleres/talleres-queral-s-l-almassora-c3eed451",
+  "https://www.tallermap.es/talleres/tallers-pinorro-s-l-u-guadassuar-5bb26ad2",
+  "https://www.tallermap.es/talleres/taller-l-c-tuning-torrevieja-c8f6c2c8",
+  "https://www.tallermap.es/talleres/autosuspension-eduardo-s-l-elche-1aa76b78",
+  "https://www.tallermap.es/talleres/domingo-aparisi-s-l-valencia-e89c191e",
+  "https://www.tallermap.es/talleres/automocion-gimeno-guardamar-del-segura-2164148b",
+  "https://www.tallermap.es/talleres/automoviles-moncar-moncada-363b67c8",
+  "https://www.tallermap.es/talleres/servi-auto-diesel-oliva-gandia-13a12898",
+  "https://www.tallermap.es/talleres/vivo-automocion-benidorm-fd6943f2",
+  "https://www.tallermap.es/talleres/guti-garage-s-l-manises-572e4a68",
+  "https://www.tallermap.es/talleres/motormap-performance-aldaia-d4770166",
+  "https://www.tallermap.es/talleres/tamo-motors-aldaia-470c94df",
+  "https://www.tallermap.es/talleres/talleres-rocauto-valencia-f780203a",
+  "https://www.tallermap.es/desguace/desguace-elostion-onil",
+  "https://www.tallermap.es/desguace/recuperaciones-y-desguaces-braceli-s-l-u-alicante",
+  "https://www.tallermap.es/talleres/neumaticos-zr-denia-f40776ff",
+  "https://www.tallermap.es/talleres/talleres-el-peke-benejuzar-4b1362f5",
+  "https://www.tallermap.es/talleres/talleres-iniesta-paiporta-paiporta-f51514b6",
+  "https://www.tallermap.es/talleres/neumaticos-david-s-l-la-pobla-de-vallbona-1f5d83a3",
+  "https://www.tallermap.es/talleres/coseplauto-s-l-l-meliana-27224132",
+  "https://www.tallermap.es/talleres/automarfe-s-l-la-pobla-de-farnals-d005d6b4",
+  "https://www.tallermap.es/talleres/autotrac-vinaros-vinaros-1fa25475",
+  "https://www.tallermap.es/talleres/talleres-thiviers-xabia-5f87e146",
+  "https://www.tallermap.es/talleres/talleres-velazquez-elda-elda-d6126b3e",
+  "https://www.tallermap.es/talleres/electrosonido-oscar-alejandro-puerto-de-sagunto-c23052f1",
+  "https://www.tallermap.es/talleres/feu-vert-cocentaina-cocentaina-c4045df9",
+  "https://www.tallermap.es/talleres/renault-trucks-olgan-oliva-0f9422ce",
+  "https://www.tallermap.es/talleres/taller-oficial-kgm-ssangval-automocion-valencia-2e048a0f",
+  "https://www.tallermap.es/talleres/fernando-of-benitatxell-el-poble-nou-de-benitatxell-65a09b03",
+  "https://www.tallermap.es/talleres/automoviles-jamar-s-l-paiporta-7909fd89",
+  "https://www.tallermap.es/talleres/costa-motor-el-campello-95674c6a",
+  "https://www.tallermap.es/talleres/midas-benicarlo-benicarlo-07916ba7",
+  "https://www.tallermap.es/talleres/taller-autoalex-paterna-811ae49c",
+  "https://www.tallermap.es/talleres/alfa-neumaticos-mecanica-alicante-c2019fc9",
+  "https://www.tallermap.es/talleres/automecanica-jj-benicassim-benicassim-8baa6814",
+  "https://www.tallermap.es/talleres/talleres-berenguer-escriva-s-l-orba-dc0e668f",
+  "https://www.tallermap.es/talleres/tecnixapa-alcoi-alcoi-f77de684",
+  "https://www.tallermap.es/talleres/autotaller-ruiz-s-l-torrellano-bcf43737",
+  "https://www.tallermap.es/talleres/autocober-sagunto-0689e452",
+  "https://www.tallermap.es/talleres/neumaticos-valdivieso-s-l-ibi-3263db6e",
+  "https://www.tallermap.es/talleres/vicente-y-alfredo-molina-guerrero-elche-5c117312",
+  "https://www.tallermap.es/talleres/auto-eduardo-y-ramon-peniscola-2d119d2c",
+  "https://www.tallermap.es/talleres/coevi-aldaia-9e9766a9",
+  "https://www.tallermap.es/talleres/diesel-jaiper-santa-pola-1e69c894",
+  "https://www.tallermap.es/talleres/talleres-javier-montolio-segorbe-c54fce9e",
+  "https://www.tallermap.es/talleres/talleres-torcas-valencia-e9171624",
+  "https://www.tallermap.es/talleres/gtr-automocion-valencia-8c3a8471",
+  "https://www.tallermap.es/talleres/talleres-bucli-s-l-alboraya-6940cdc6",
+  "https://www.tallermap.es/talleres/autobox-burriana-2013-s-l-borriana-ed56fa02",
+  "https://www.tallermap.es/talleres/euromaster-valencia-peris-y-valero-valencia-884e383e"
+];
+
 function buildTargetedCtr(){
  const updates=[],skipped=[],seen=new Set();
- for(const url of [...CTR_TARGETS_20261216,...CTR_TARGETS_20261216_B2,...CTR_TARGETS_20261216_B3,...CTR_TARGETS_20261216_B4]){
+ for(const url of [...CTR_TARGETS_20261216,...CTR_TARGETS_20261216_B2,...CTR_TARGETS_20261216_B3,...CTR_TARGETS_20261216_B4,...CTR_TARGETS_20261216_B5]){
   const route=new URL(url).pathname.slice(1);
   const file=path.join(process.cwd(),route.endsWith(".html")?route:route+"/index.html");
   try{
@@ -842,6 +896,6 @@ function buildTargetedCtr(){
   }catch(e){skipped.push({url,reason:String(e.message??e)});}
  }
  if(!process.argv.includes("--dry-run"))for(const p of updates)if(p.changed)fs.writeFileSync(p.file,p.html,"utf8");
- console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length+CTR_TARGETS_20261216_B2.length+CTR_TARGETS_20261216_B3.length+CTR_TARGETS_20261216_B4.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,cohort2:{targets:CTR_TARGETS_20261216_B2.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B2.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort3:{targets:CTR_TARGETS_20261216_B3.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B3.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort4:{targets:CTR_TARGETS_20261216_B4.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B4.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},skipped}));
+ console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length+CTR_TARGETS_20261216_B2.length+CTR_TARGETS_20261216_B3.length+CTR_TARGETS_20261216_B4.length+CTR_TARGETS_20261216_B5.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,cohort2:{targets:CTR_TARGETS_20261216_B2.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B2.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort3:{targets:CTR_TARGETS_20261216_B3.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B3.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort4:{targets:CTR_TARGETS_20261216_B4.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B4.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort5:{targets:CTR_TARGETS_20261216_B5.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B5.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},skipped}));
 }
 buildTargetedCtr();
