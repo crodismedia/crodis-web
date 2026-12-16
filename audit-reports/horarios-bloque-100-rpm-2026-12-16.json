@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-16",
+  "actualizados": [
+    {
+      "id": "139b6342-b9eb-481a-a076-c6153f25dcd0",
+      "horario": "L-V 07:00–15:00; S-D cerrado",
+      "fuentes": [
+        "https://saboritcb.es/talleres-rpm-llutxent/",
+        "https://coparking.ch/es/Spain/taller-reparacion-coches/talleres-rpm-llutxent-59565"
+      ]
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Taller Eloy",
+      "motivo": "una sola fuente"
+    },
+    {
+      "nombre": "Truck Garage 46",
+      "motivo": "fin de semana no confirmado y discrepancia con directorio"
+    }
+  ]
+}
