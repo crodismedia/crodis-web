@@ -3100,6 +3100,411 @@
       "source": "/talleres/taller-auto-kos-castello-de-la-plana-fd8cd1ea",
       "destination": "/talleres/talleres-auto-munoz-s-l-castello-de-la-plana-2f6f2bb6",
       "permanent": true
+    },
+    {
+      "source": "/talleres/alteauto-s-l-altea-1e0746db/",
+      "destination": "/talleres/alteauto-s-l-altea-1e0746db",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/auto-esteller-s-l-vinaros-fc0fc0cf/",
+      "destination": "/talleres/auto-esteller-s-l-vinaros-fc0fc0cf",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/auto-omar-castello-de-la-plana-7afada35/",
+      "destination": "/talleres/auto-omar-castello-de-la-plana-7afada35",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/auto-taller-camper-s-l-rafelbunyol-a6a50e82/",
+      "destination": "/talleres/auto-taller-camper-s-l-rafelbunyol-a6a50e82",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/autodicar-s-l-castello-de-la-plana-58127548/",
+      "destination": "/talleres/autodicar-s-l-castello-de-la-plana-58127548",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/automocion-car-clinic-paiporta-dff12745/",
+      "destination": "/talleres/automocion-car-clinic-paiporta-dff12745",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/automotorplus-elche-492baa6a/",
+      "destination": "/talleres/automotorplus-elche-492baa6a",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/autos-marcos-calpe-calpe-ff2cafed/",
+      "destination": "/talleres/autos-marcos-calpe-calpe-ff2cafed",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/autotaller-ruiz-s-l-torrellano-bcf43737/",
+      "destination": "/talleres/autotaller-ruiz-s-l-torrellano-bcf43737",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/autotrac-vinaros-vinaros-1fa25475/",
+      "destination": "/talleres/autotrac-vinaros-vinaros-1fa25475",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/bernauto-servicios-multimarca-vehiculos-elche-1019c3ba/",
+      "destination": "/talleres/bernauto-servicios-multimarca-vehiculos-elche-1019c3ba",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/bnb-garage-benaguasil-b958e647/",
+      "destination": "/talleres/bnb-garage-benaguasil-b958e647",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/chapa-autos-2000-alicante-7313dc2b/",
+      "destination": "/talleres/chapa-autos-2000-alicante-7313dc2b",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/chapa-y-pintura-juan-luis-minana-fuster-s-l-bellreguard-868a5024/",
+      "destination": "/talleres/chapa-y-pintura-juan-luis-minana-fuster-s-l-bellreguard-868a5024",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/chapa-y-pintura-vegauto-sax-0b07741b/",
+      "destination": "/talleres/chapa-y-pintura-vegauto-sax-0b07741b",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/christian-motorsport-alaquas-01adbc6b/",
+      "destination": "/talleres/christian-motorsport-alaquas-01adbc6b",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/colors-automocio-xabia-cbf3d8f5/",
+      "destination": "/talleres/colors-automocio-xabia-cbf3d8f5",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/confortauto-neumaticos-soledad-gandia-acacdf0e/",
+      "destination": "/talleres/confortauto-neumaticos-soledad-gandia-acacdf0e",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/diesel-jaiper-santa-pola-1e69c894/",
+      "destination": "/talleres/diesel-jaiper-santa-pola-1e69c894",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/electric-doctor-valencia-valencia-fdd17b51/",
+      "destination": "/talleres/electric-doctor-valencia-valencia-fdd17b51",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/electro-auto-cano-elche-07dae5ac/",
+      "destination": "/talleres/electro-auto-cano-elche-07dae5ac",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/elite-auto-agullo-alcoy-alcoy-4a59aa11/",
+      "destination": "/talleres/elite-auto-agullo-alcoy-alcoy-4a59aa11",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/enrique-solae-e-hijos-s-l-nules-ecaa570c/",
+      "destination": "/talleres/enrique-solae-e-hijos-s-l-nules-ecaa570c",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/glassdrive-altea-altea-349b5a9f/",
+      "destination": "/talleres/glassdrive-altea-altea-349b5a9f",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/hidalgo-alicante-522c933b/",
+      "destination": "/talleres/hidalgo-alicante-522c933b",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/imperauto-land-rover-gandia-gandia-5e29e87b/",
+      "destination": "/talleres/imperauto-land-rover-gandia-gandia-5e29e87b",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/jc-motor-elx-s-c-elche-865a8bb9/",
+      "destination": "/talleres/jc-motor-elx-s-c-elche-865a8bb9",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/juan-sempere-blanes-e-hijos-s-l-renault-banyeres-de-mariola-a527b95e/",
+      "destination": "/talleres/juan-sempere-blanes-e-hijos-s-l-renault-banyeres-de-mariola-a527b95e",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/man-truck-bus-service-jordi-motors-tavernes-de-la-valldigna-9f8e1e48/",
+      "destination": "/talleres/man-truck-bus-service-jordi-motors-tavernes-de-la-valldigna-9f8e1e48",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/midas-alcoy-cotes-baixes-alcoi-b3a8a488/",
+      "destination": "/talleres/midas-alcoy-cotes-baixes-alcoi-b3a8a488",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/midas-benicarlo-benicarlo-07916ba7/",
+      "destination": "/talleres/midas-benicarlo-benicarlo-07916ba7",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/midas-maestro-rodrigo-valencia-8fe28d11/",
+      "destination": "/talleres/midas-maestro-rodrigo-valencia-8fe28d11",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/motomania-elda-elda-fe49491a/",
+      "destination": "/talleres/motomania-elda-elda-fe49491a",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/motor-la-marina-benidorm-52b5ca63/",
+      "destination": "/talleres/motor-la-marina-benidorm-52b5ca63",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/motor-sport-naquera-s-l-naquera-e04ab712/",
+      "destination": "/talleres/motor-sport-naquera-s-l-naquera-e04ab712",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/moyja-chapa-y-pintura-elche-5bf45acc/",
+      "destination": "/talleres/moyja-chapa-y-pintura-elche-5bf45acc",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/neumaticos-galindo-s-l-torrevieja-2d07149f/",
+      "destination": "/talleres/neumaticos-galindo-s-l-torrevieja-2d07149f",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/neumaticos-jimenez-xirivella-xirivella-e2392a0e/",
+      "destination": "/talleres/neumaticos-jimenez-xirivella-xirivella-e2392a0e",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/neumaticos-levante-s-l-alicante-960e52f5/",
+      "destination": "/talleres/neumaticos-levante-s-l-alicante-960e52f5",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/neumaticos-marcos-orihuela-orihuela-b43ef192/",
+      "destination": "/talleres/neumaticos-marcos-orihuela-orihuela-b43ef192",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/neumaticos-zr-denia-f40776ff/",
+      "destination": "/talleres/neumaticos-zr-denia-f40776ff",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/nissan-germans-gelida-vinaros-vinaros-6042ebef/",
+      "destination": "/talleres/nissan-germans-gelida-vinaros-vinaros-6042ebef",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/norauto-aldaia-aldaia-8af1ca0e/",
+      "destination": "/talleres/norauto-aldaia-aldaia-8af1ca0e",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/ondara-tyres-ondara-285aea51/",
+      "destination": "/talleres/ondara-tyres-ondara-285aea51",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/professionalbox-sant-joan-d-alacant-3fcd4bf2/",
+      "destination": "/talleres/professionalbox-sant-joan-d-alacant-3fcd4bf2",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/remabapi-s-l-onda-e2ff2e5d/",
+      "destination": "/talleres/remabapi-s-l-onda-e2ff2e5d",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/rodrimotor-chilches-xilxes-b179a251/",
+      "destination": "/talleres/rodrimotor-chilches-xilxes-b179a251",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/scavalencia-gandia-gandia-5f424a3f/",
+      "destination": "/talleres/scavalencia-gandia-gandia-5f424a3f",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/skoda-plauto-paterna-paterna-2cdf994a/",
+      "destination": "/talleres/skoda-plauto-paterna-paterna-2cdf994a",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/srv-garage-manises-b36a9763/",
+      "destination": "/talleres/srv-garage-manises-b36a9763",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/swan-autos-la-marina-san-fulgencio-b9d69dd5/",
+      "destination": "/talleres/swan-autos-la-marina-san-fulgencio-b9d69dd5",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/taller-autogeber-san-antonio-de-benageber-961255dc/",
+      "destination": "/talleres/taller-autogeber-san-antonio-de-benageber-961255dc",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/taller-autos-martin-massamagrell-c94d2078/",
+      "destination": "/talleres/taller-autos-martin-massamagrell-c94d2078",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/taller-gyg-calpe-calp-42af110b/",
+      "destination": "/talleres/taller-gyg-calpe-calp-42af110b",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/taller-motor-stage-elche-47a12314/",
+      "destination": "/talleres/taller-motor-stage-elche-47a12314",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/taller-oficial-kia-marcos-automocion-valencia-abff8a31/",
+      "destination": "/talleres/taller-oficial-kia-marcos-automocion-valencia-abff8a31",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-apv-1948-s-l-sedavi-04cf9bf6/",
+      "destination": "/talleres/talleres-apv-1948-s-l-sedavi-04cf9bf6",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-benidorm-benidorm-688521b6/",
+      "destination": "/talleres/talleres-benidorm-benidorm-688521b6",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-candido-martinez-albal-ab3bad21/",
+      "destination": "/talleres/talleres-candido-martinez-albal-ab3bad21",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-conrado-puerto-de-sagunto-205145e2/",
+      "destination": "/talleres/talleres-conrado-puerto-de-sagunto-205145e2",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-ferauto-alzira-alzira-a98e9cc2/",
+      "destination": "/talleres/talleres-ferauto-alzira-alzira-a98e9cc2",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-leon-valencia-4fb0e923/",
+      "destination": "/talleres/talleres-leon-valencia-4fb0e923",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-lm-de-la-rosa-s-l-la-vall-d-uixo-fca7ba7a/",
+      "destination": "/talleres/talleres-lm-de-la-rosa-s-l-la-vall-d-uixo-fca7ba7a",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-martinez-dolores-245a3aca/",
+      "destination": "/talleres/talleres-martinez-dolores-245a3aca",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-portauto-puerto-de-sagunto-e67c5091/",
+      "destination": "/talleres/talleres-portauto-puerto-de-sagunto-e67c5091",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-r-silva-automocion-aldaia-c437c4ec/",
+      "destination": "/talleres/talleres-r-silva-automocion-aldaia-c437c4ec",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-rubens-alicante-12b43d83/",
+      "destination": "/talleres/talleres-rubens-alicante-12b43d83",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-salva-godella-df42d003/",
+      "destination": "/talleres/talleres-salva-godella-df42d003",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-san-pascual-valencia-8f422196/",
+      "destination": "/talleres/talleres-san-pascual-valencia-8f422196",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-sayma-vistalacant-alicante-628bc06c/",
+      "destination": "/talleres/talleres-sayma-vistalacant-alicante-628bc06c",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-torri-chelva-bb707db0/",
+      "destination": "/talleres/talleres-torri-chelva-bb707db0",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-trullas-s-l-alginet-ca3f6978/",
+      "destination": "/talleres/talleres-trullas-s-l-alginet-ca3f6978",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/talleres-vilamarxant-bosch-car-service-vilamarxant-bd40c0d6/",
+      "destination": "/talleres/talleres-vilamarxant-bosch-car-service-vilamarxant-bd40c0d6",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/tallers-ladida-marines-5320c31e/",
+      "destination": "/talleres/tallers-ladida-marines-5320c31e",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/tallerxxi-talleres-pemauto-villena-b51d96e9/",
+      "destination": "/talleres/tallerxxi-talleres-pemauto-villena-b51d96e9",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/tecnicar-workshop-cullera-10508780/",
+      "destination": "/talleres/tecnicar-workshop-cullera-10508780",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/tecnodiesel-alcoi-alcoi-487e7640/",
+      "destination": "/talleres/tecnodiesel-alcoi-alcoi-487e7640",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/top-vinilo-beniparrell-f908a351/",
+      "destination": "/talleres/top-vinilo-beniparrell-f908a351",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/valles-automocion-l-alcora-490308a3/",
+      "destination": "/talleres/valles-automocion-l-alcora-490308a3",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/wagen-center-s-c-elche-728e8d5a/",
+      "destination": "/talleres/wagen-center-s-c-elche-728e8d5a",
+      "permanent": true
+    },
+    {
+      "source": "/talleres/xvenir-carrera-s-l-u-silla-78c814f7/",
+      "destination": "/talleres/xvenir-carrera-s-l-u-silla-78c814f7",
+      "permanent": true
     }
   ]
 }
