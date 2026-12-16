@@ -9,16 +9,18 @@
     const STORAGE_KEY = 'tallermap_cookie_consent_v1';
     const POLICY_VERSION = '1.0';
     const TAG_MANAGER_ID = 'GTM-KCZJZT7T';
+    const MEASUREMENT_ID = 'G-787BJMRCE7';
     const ANALYTICS_CONSENT_EVENT = 'tallermap_analytics_consent';
     const ACCEPTED = 'accepted';
     const REJECTED = 'rejected';
     let analyticsLoaded = false;
+    window['ga-disable-' + MEASUREMENT_ID] = true;
     let banner = null;
 
     window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || ((...args) => {
-        window.dataLayer.push(args);
-    });
+    window.gtag = window.gtag || function () {
+        window.dataLayer.push(arguments);
+    };
 
     window.gtag('consent', 'default', {
         analytics_storage: 'denied',
@@ -59,7 +61,6 @@
     }
 
     ensureConsentStyles();
-    loadTagManager();
 
     function readChoice() {
         try {
@@ -89,7 +90,7 @@
         document.cookie.split(';').forEach((cookie) => {
             const name = cookie.split('=')[0].trim();
             if (name === '_ga' || name.indexOf('_ga_') === 0) {
-                const domains = ['', window.location.hostname, '.' + window.location.hostname];
+                const domains = ['', window.location.hostname, '.' + window.location.hostname, 'tallermap.es', '.tallermap.es'];
                 domains.forEach((domain) => {
                     const domainPart = domain ? '; Domain=' + domain : '';
                     document.cookie = name + '=; Max-Age=0; Path=/' + domainPart + '; SameSite=Lax';
@@ -104,6 +105,8 @@
         }
 
         analyticsLoaded = true;
+        window['ga-disable-' + MEASUREMENT_ID] = false;
+        loadTagManager();
         window.gtag('consent', 'update', {
             analytics_storage: 'granted',
             ad_storage: 'denied',
@@ -113,6 +116,7 @@
         window.dataLayer.push({
             event: ANALYTICS_CONSENT_EVENT
         });
+        window.dispatchEvent(new Event('tallermap:analytics-consent'));
     }
 
     function hideBanner() {
@@ -127,6 +131,8 @@
             loadAnalytics();
         } else {
             const reloadWithoutAnalytics = analyticsLoaded;
+            analyticsLoaded = false;
+            window['ga-disable-' + MEASUREMENT_ID] = true;
             window.gtag('consent', 'update', {
                 analytics_storage: 'denied',
                 ad_storage: 'denied',
@@ -248,7 +254,124 @@
         });
     }
 
-    window.TallerMapCookies = { open: openPreferences };
+    function hasAnalyticsConsent() {
+        return analyticsLoaded && window['ga-disable-' + MEASUREMENT_ID] !== true;
+    }
+
+    // One delegated listener per action. Never send text entered by visitors,
+    // phone numbers, coordinates, request codes or external destination URLs.
+    const actionNames = new Set(['click_llamar','click_como_llegar','click_web','click_ficha','buscar_taller','solicitar_pieza','reclamar_ficha','copiar_insignia']);
+    const searchFormIds = new Set(['formulario-buscador-publico','buscador-municipio','form-buscar','form-oficiales']);
+    const publicHosts = new Set(['tallermap.es','www.tallermap.es']);
+    function localUrl(href) {
+        try {
+            const url = new URL(href, window.location.origin);
+            return url.protocol === 'https:' && publicHosts.has(url.hostname) ? url : null;
+        } catch (_) { return null; }
+    }
+    function fichaPath(pathname) {
+        return /^\/(?:talleres|desguace)\/[a-z0-9-]+\/?$/.test(pathname || '') ? pathname.replace(/\/$/,'') : '';
+    }
+    function currentPage() {
+        const p = window.location.pathname;
+        if (fichaPath(p)) return p.startsWith('/desguace/') ? 'desguace' : 'taller';
+        if (p === '/' || p === '/index.html') return 'portada';
+        if (p.startsWith('/municipios/')) return 'municipio';
+        if (p.startsWith('/provincias/')) return 'provincia';
+        if (p.startsWith('/servicios/')) return 'servicio';
+        if (['/talleres.html','/talleres-oficiales.html','/recambios-oficiales.html','/desguaces.html'].includes(p)) return 'directorio';
+        return '';
+    }
+    function relatedFicha(el, destination) {
+        const current = fichaPath(window.location.pathname);
+        if (destination && fichaPath(destination.pathname)) return fichaPath(destination.pathname);
+        const card = el.closest('article.taller,article.taller-card,article.desguace-card');
+        if (card) {
+            for (const a of card.querySelectorAll('a[href]')) {
+                const u = localUrl(a.getAttribute('href'));
+                if (u && fichaPath(u.pathname)) return fichaPath(u.pathname);
+            }
+        }
+        return current;
+    }
+    function recordAction(name, el, destination) {
+        if (!hasAnalyticsConsent() || !actionNames.has(name) || !publicHosts.has(window.location.hostname)) return;
+        const type = currentPage();
+        if (!type) return;
+        const params = {
+            send_to: MEASUREMENT_ID,
+            page_location: window.location.origin + window.location.pathname,
+            tipo_pagina: type
+        };
+        // A public listing slug is not a customer/session identifier.
+        const ficha = relatedFicha(el, destination);
+        const slug = ficha.split('/').pop();
+        if (slug && slug.length <= 100) params.ficha_slug = slug;
+        const municipality = window.location.pathname.match(/^\/municipios\/[a-z0-9-]+-(\d{5})\.html$/);
+        if (municipality) params.municipio_codigo = municipality[1];
+        if (name === 'buscar_taller') {
+            const select = el.querySelector('select#servicio,select[name="servicio"]');
+            if (select && /^[a-z0-9-]{1,60}$/.test(select.value) &&
+                Array.from(select.options).some(option => option.value === select.value)) {
+                params.servicio = select.value;
+            }
+        }
+        window.gtag('event', name, params);
+    }
+
+    document.addEventListener('click', event => {
+        if (!hasAnalyticsConsent() || !event.isTrusted) return;
+        const target = event.target;
+        if (!target || typeof target.closest !== 'function') return;
+        const button = target.closest('#tm-badge-copy');
+        if (button && fichaPath(window.location.pathname)) {
+            recordAction('copiar_insignia', button, null);
+            return;
+        }
+        const a = target.closest('a[href]');
+        if (!a) return;
+        const raw = String(a.getAttribute('href') || '').trim();
+        if (!raw) return;
+        const destination = localUrl(raw);
+        if (a.id === 'reclamar-ficha' || (destination && destination.pathname === '/pages/reclamar-taller.html' && fichaPath(window.location.pathname))) {
+            recordAction('reclamar_ficha', a, destination);
+        } else if (destination && destination.pathname === '/solicitar-pieza.html' && fichaPath(window.location.pathname)) {
+            recordAction('solicitar_pieza', a, destination);
+        } else if (destination && fichaPath(destination.pathname)) {
+            recordAction('click_ficha', a, destination);
+        } else if (/^tel:/i.test(raw)) {
+            if (relatedFicha(a, null)) recordAction('click_llamar', a, null);
+        } else {
+            let external;
+            try { external = new URL(raw, window.location.origin); } catch (_) { return; }
+            if (!/^https?:$/.test(external.protocol) || !relatedFicha(a, null)) return;
+            if ((external.hostname === 'www.google.com' && /^\/maps(?:\/|$)/.test(external.pathname)) ||
+                external.hostname === 'maps.google.com' || external.hostname === 'maps.app.goo.gl') {
+                recordAction('click_como_llegar', a, null);
+            } else if (!destination && (a.classList.contains('accion-web') ||
+                (a.closest('article.taller,article.taller-card,article.desguace-card,#taller-acciones,.actions') &&
+                 /^(?:p[aá]gina\s+)?web$/i.test(a.textContent.trim().replace(/^[↗\s]+/,''))))) {
+                recordAction('click_web', a, null);
+            }
+        }
+    }, true);
+
+    document.addEventListener('submit', event => {
+        const form = event.target;
+        if (!hasAnalyticsConsent() || !event.isTrusted || !form || !searchFormIds.has(form.id)) return;
+        recordAction('buscar_taller', form, null);
+    }, true);
+
+    window.addEventListener('storage', event => {
+        if (event.key === STORAGE_KEY && analyticsLoaded && readChoice() !== ACCEPTED) {
+            analyticsLoaded = false;
+            window['ga-disable-' + MEASUREMENT_ID] = true;
+            window.gtag('consent', 'update', {analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+            clearAnalyticsCookies();
+            window.location.reload();
+        }
+    });
+    window.TallerMapCookies = { open: openPreferences, hasAnalyticsConsent };
 
     initMunicipioAccentInsensitiveFilter();
 
