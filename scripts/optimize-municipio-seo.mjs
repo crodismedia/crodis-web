@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import fs from "node:fs";
 import path from "node:path";
 function transform(html,file){
@@ -1243,3 +1244,111 @@ function buildTargetedRanking(){
  console.log("TARGETED RANK SUMMARY "+JSON.stringify({targets:RANK_TARGETS_20261216.length,validated:updates.length,types:stats,contextualLinks:links,skipped}));
 }
 buildTargetedRanking();
+
+// Published content and contextual links verified against deployment 3rAtBswojWogDVfiJZxGeCSQP7ig.
+function applyVerifiedSitemapLastmod() {
+  // Applies after all static HTML generators. The dated snapshot is opt-in:
+  // never use build time and never carry a date onto changed HTML without evidence.
+  const origin = 'https://www.tallermap.es';
+  const root = process.cwd();
+  const maps = ['sitemap.xml','sitemap-municipios.xml','sitemap-provincias.xml','sitemap-talleres.xml','sitemap-desguaces.xml','servicios/sitemap.xml'];
+  const pages = [
+    ["/desguace/autodesguace-otoniel-alicante","2026-12-16","63424912906a824f3ebdb8a9ec9231b0954bfcbbac43e2e9b6e80ce884bbbdb5"],
+    ["/desguace/desguace-rufete-san-vicente-del-raspeig","2026-12-16","3eff1f9ab54a17231d6d8e16acd291dd64461641b3d5b66fe8d009e79c73ec91"],
+    ["/desguace/desguaces-la-magdalena-s-l-castello","2026-12-16","760dbb80c92ba88beae72ad16eca6f1199dbd6570aa44eb4f5ab7743e3945cac"],
+    ["/desguace/recambios-nora-san-vicente-del-raspeig","2026-12-16","fe1782a28600fae126c238d2d231064d309a313e5b822e05e1323a7729f75637"],
+    ["/desguaces.html","2026-12-16","774e25299cb5ee07da81a4025720eae0fc70ec36f9ddf00aa41ab540b1ecc246"],
+    ["/municipios/alacant-alicante-03014.html","2026-12-16","0d8480494f8417aa39da7c0bffa25f875348a09d15fe05b7a35f20b99ee509d6"],
+    ["/municipios/benidorm-03031.html","2026-12-16","f6c80267971303b72cf18b9de9f0f9f13d243d0191721e0243fa3ebdcb3be000"],
+    ["/municipios/castello-de-la-plana-castellon-de-la-plana-12040.html","2026-12-16","0fc32c71fc8c11428ad55bf2d8932d1f43939c9914e7d129ee659ba722d5840d"],
+    ["/municipios/gandia-46131.html","2026-12-16","ef5bdcd7b4c9bd04e5213d504e623ddcd2b70635dc503dd40aef8600491c58e4"],
+    ["/municipios/paiporta-46186.html","2026-12-16","97c44d1796289c9be1f64c98a69da6098120502f80f3f4a9b233d88c18f664bc"],
+    ["/municipios/san-isidro-03904.html","2026-12-16","0298a35a5fad47efb5dc2a4e628ca9ed3b4eba915fbd3ac58e68446eb6816ee0"],
+    ["/municipios/valencia-46250.html","2026-12-16","92d7ecb736540791184b5dd5b2a2463d89a2cc9498756ed2515e5488f66d59e0"],
+    ["/provincias/alicante.html","2026-12-16","118ecd7a4c26eae6463dc3841a2eef2e0abcada3ec79817b3694faa2b596803e"],
+    ["/provincias/castellon.html","2026-12-16","0eee3e44a872a5a321f92d23e76b8a80c71e1ab7530cd8aee3f3b32937561917"],
+    ["/provincias/valencia.html","2026-12-16","ce4358cbb8fd2142480e22410b34fbcd4b9b1c139fbc3baf4edae9adcd2df256"],
+    ["/servicios/cambio-aceite-filtros.html","2026-12-16","3e6476043d0935300b5d7c0d2bc9258172c6188b4c9fe9bf78225ed8f81c67ae"],
+    ["/servicios/diagnosis-electronica.html","2026-12-16","5d8246e373d2d104d23639bf1d5f7648afd109d8bb1d65eefc1a34d47f841b5f"],
+    ["/servicios/filtro-particulas-dpf-fap.html","2026-12-16","b6fb65be8fc14dc9779f3cb1e54a80741ba6b5f0e404e34913dfbd8bc647fa32"],
+    ["/servicios/turbo.html","2026-12-16","92ad7b55934185e24405211e90662ba92aa3fa18f4319d104168e08334254de5"],
+    ["/talleres/auto-ingenieria-reprogramacion-de-centralitas-san-vicente-del-raspeig-58521681","2026-12-16","d378c92c2af6b19aa7eb1c58c524034ea46da77c1cf439994dc8e34cc7358624"],
+    ["/talleres/autochapa-banyeres-s-l-banyeres-de-mariola-f18deb04","2026-12-16","a86c0a65f3d992c7a0b76905611e617d881f7a38a88a1bcce5b899e8374fab9c"],
+    ["/talleres/automoviles-andra-callosa-de-segura-96b1dbf3","2026-12-16","a4b220a1e5a2a31c680f9941dc80f8228b8a3e65fc3ff7de2ade5935e05ca084"],
+    ["/talleres/automoviles-l-horta-sud-s-l-paiporta-61529316","2026-12-16","b757a8b45baaac09b6dfbf1785f8bd4dedb13d363f6f882b508e0b528fb47b0e"],
+    ["/talleres/autotalleres-toni-s-l-benetusser-1bf58ec9","2026-12-16","f86db9b039e2f30874b01c4d0e53f1f4355f1583248d82c217221bfc74ea98bc"],
+    ["/talleres/b-b-garage-benicarlo-a6c11af0","2026-12-16","d5a0066c40ee336ac05d64d57e7b55ef128d96d13c71896ec1554138d046a227"],
+    ["/talleres/carroceria-autotecnica-paiporta-fc82111c","2026-12-16","f8456320f2584b73e7315f321ad0395ce8a7d9ff9305a747352baac33258c21b"],
+    ["/talleres/chapa-y-pintura-alzamora-alcoy-dc5a1308","2026-12-16","ad0391c32b3d88e97d9c78ffd13b43a6289e31e178fe4a391859e89530ef8390"],
+    ["/talleres/chapa-y-pintura-la-pedrera-benissa-b7629af1","2026-12-16","3f4e27b5d43c205b881cbae4b940a1da8727eb5b262e6254add0ee6f3274f08d"],
+    ["/talleres/chapalcoy-reparaciones-alcoi-7ac1054e","2026-12-16","d6d740ad0f857104643d6ac60dedd5d4e5315d71d545654602cb74dde45390d2"],
+    ["/talleres/confortauto-neumaticos-soledad-gandia-acacdf0e","2026-12-16","0e55f5d7be26581ad4134375566d5bed535357b14ec210bcbf2a93c002d65dd4"],
+    ["/talleres/elite-auto-agullo-alcoy-alcoy-4a59aa11","2026-12-16","e51a3be7305c2b1c7215046d07864a2c8d585a3bf6649cfe889c504dd10873e4"],
+    ["/talleres/euromaster-gandia-neumaticos-gandia-2-gandia-2419321d","2026-12-16","23a61f58a262f70ae4d6cd364462ee7a2565ebde5bcfcad4f81f2157f411c4bc"],
+    ["/talleres/feu-vert-alfafar-alfafar-07487c45","2026-12-16","95c6b5ab3259d1515f37d7a34d81dac21ea06123b6132fff34561ec881b23e29"],
+    ["/talleres/grupo-i-tek-alcoi-alcoi-20588dcc","2026-12-16","f6ab169af6d5e365b8352c3373346e2cc20616ffafe4f825f8df743c83539d7a"],
+    ["/talleres/mecanica-rapida-valencia-84f8d267","2026-12-16","2c4eac5ccf3932318b52761de70bf9c268c327a6f416a3fc01a944911b694d67"],
+    ["/talleres/mj-cars-foios-b40b3b1e","2026-12-16","bb4f6a4ca318f370a817bd7855b33b342107e12ff37fd5e8379dcb1bd8d597bb"],
+    ["/talleres/neumaticos-marcos-orihuela-orihuela-b43ef192","2026-12-16","2f67c711f85799ad301c8f58846ca53a096a2ac7151b79ea881ef77633f31cb2"],
+    ["/talleres/paint-car-s-l-castello-de-la-plana-9356286d","2026-12-16","8b77c37d730ff218d6a7fc2d9f00e5d07ceeb80e0d2045b238df725761789aba"],
+    ["/talleres/racar-electromecanica-y-neumaticos-vila-real-6ce087d6","2026-12-16","f66d1ad6b495109cd44dd859a11baa68a16a5f314016026c44213a1365a90837"],
+    ["/talleres/rbmotor-ibi-garage-s-l-ibi-aad2ac83","2026-12-16","2e44ee0641061195fec53de475ee28a2765391772b329d477684475d0a530a16"],
+    ["/talleres/rv-automocion-banyeres-de-mariola-6057b43f","2026-12-16","a6570d671149169f8a3dcb028bc95558e76eb73aeb48774f94a53719212f04d3"],
+    ["/talleres/sedamovil-automocion-sedavi-ef9efc8e","2026-12-16","a48714a30edb5bf45526e4b244b2bb65ef7df37dbe9b3509480a67216a445576"],
+    ["/talleres/taller-oficial-toyota-sakurauto-valencia-907c85e1","2026-12-16","6013996de38ef02b4dad20bbc43c79bd8b066a1bd652fad609e35f5f480d2dfc"],
+    ["/talleres/taller-salvador-vercher-tavernes-de-la-valldigna-e8663b04","2026-12-16","6832ce587c54e9fb384c583f87c3e1deee28509bb60af227649173b527e8942e"],
+    ["/talleres/taller-san-vicente-san-vicente-del-raspeig-78eb0447","2026-12-16","cabc598c7b0ddf9ba0ca43a4516f914e281816595adb9f6f8987d879bf9d2123"],
+    ["/talleres/taller-santos-betera-514b9be9","2026-12-16","0303604879c380af9ffa282c8266fcae407f897d601948e66488ac4efaf9fa22"],
+    ["/talleres/talleres-alfredo-rodriguez-s-l-orihuela-1afa368a","2026-12-16","376dfbab49628add94a4df02774750d5605f4f67d666788dd7baeba91d76b24b"],
+    ["/talleres/talleres-enma-godelleta-c25a9004","2026-12-16","18c7c304be8ef5fa8ef46011e814f4e8de3be4787df7d6604ae82e2c74226e01"],
+    ["/talleres/talleres-felix-alfafar-s-l-alfafar-0ec63dc7","2026-12-16","75de458c8334759ba623429a5b5e70d06170d97f1b36e209f917187f5cab629f"],
+    ["/talleres/talleres-gagomovil-quart-de-poblet-ca16bb84","2026-12-16","2fdee53448388b33d73b2ea981cb90a06fb08df3669e6c4f67628266079e1f2f"],
+    ["/talleres/talleres-josa-vinaros-e6403b59","2026-12-16","fb09c69f61fad7b68e2784798815f26b38d0a1eabd30797cec7491d0bcd289f9"],
+    ["/talleres/talleres-monzon-delgado-cheste-f27b5a50","2026-12-16","82e0f248abbcf2af9246a8dc3cd222ceb178478743fd854658bf65a002fb604a"],
+    ["/talleres/talleres-ribarroja-s-l-riba-roja-de-turia-c53dbea9","2026-12-16","4f345a84c9c24cf515fecd793f93955b7778b590f252a47731918511523348c4"],
+    ["/talleres/tecnixapa-alcoi-alcoi-f77de684","2026-12-16","02a4c8d6c5ee7ff42c97ddda1e23f041b29eae3fe141a70847e528c2f57d9268"],
+    ["/talleres/totnet-benetusser-549936fa","2026-12-16","328586a4b28ac5e24bea0c6727d92b299707add0b2b264a8cf42c742849e3323"],
+    ["/talleres/vcv-automocion-valencia-c7ee336a","2026-12-16","834cd06245ee20026d72cf34ccb9544e7ca9a92c94971f21c074a9ac1510e5fa"],
+  ];
+  const eligible = new Map(), seen = new Set(), stale = [];
+  const pathPattern = /^\/(?:municipios\/[a-z0-9-]+\.html|provincias\/[a-z0-9-]+\.html|servicios\/[a-z0-9-]+\.html|talleres\/[a-z0-9-]+|desguace\/[a-z0-9-]+|desguaces\.html)$/;
+  for (const [route, lastmod, sha256] of pages) {
+    if (!pathPattern.test(route) || seen.has(route) || !/^\d{4}-\d{2}-\d{2}$/.test(lastmod) ||
+        !/^\p{ASCII_Hex_Digit}{64}$/u.test(sha256)) throw new Error('Invalid verified lastmod record: ' + route);
+    const ts = Date.parse(lastmod);
+    if (!Number.isFinite(ts) || new Date(ts).toISOString().slice(0,10) !== lastmod || ts > Date.now()) {
+      throw new Error('Invalid verified lastmod date: ' + route);
+    }
+    seen.add(route);
+    const file = path.join(root, route.slice(1) + (route.endsWith('.html') ? '' : '/index.html'));
+    if (!fs.existsSync(file) || createHash('sha256').update(fs.readFileSync(file)).digest('hex') !== sha256) {
+      stale.push(route);
+      continue;
+    }
+    eligible.set(origin + route, lastmod);
+  }
+  const dated = new Set(), matched = new Set(), updates = [];
+  let entries = 0;
+  for (const file of maps) {
+    const full = path.join(root, file);
+    const xml = fs.readFileSync(full, 'utf8');
+    if (!/<urlset\b/.test(xml)) throw new Error('Expected sitemap URL set: ' + file);
+    const out = xml.replace(/<url>[\s\S]*?<\/url>/g, block => {
+      const loc = block.match(/<loc>([^<]+)<\/loc>/)?.[1];
+      const date = eligible.get(loc);
+      if (!date) return block;
+      matched.add(loc);
+      const previous = [...block.matchAll(/<lastmod>([^<]*)<\/lastmod>/g)];
+      if (previous.length > 1) throw new Error('Duplicate lastmod: ' + loc);
+      if (previous.length && previous[0][1].slice(0,10) >= date) return block;
+      dated.add(loc);
+      entries++;
+      if (previous.length) return block.replace(previous[0][0], '<lastmod>'+date+'</lastmod>');
+      return block.replace(/(<loc>[^<]+<\/loc>)/, '$1<lastmod>'+date+'</lastmod>');
+    });
+    if (out !== xml) updates.push({full,out});
+  }
+  if (!process.argv.includes('--dry-run')) for (const {full,out} of updates) fs.writeFileSync(full,out);
+  console.log('VERIFIED SITEMAP LASTMOD '+JSON.stringify({verified:eligible.size,dated:dated.size,entries,stale,notListed:eligible.size-matched.size}));
+}
+applyVerifiedSitemapLastmod();
