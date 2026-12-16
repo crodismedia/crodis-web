@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-16",
+  "registros": [
+    {
+      "id": "0c4c59b7-9134-4dab-b5e9-ed433a026409",
+      "horario": "L-V 08:30–13:30 y 16:00–19:30; S-D cerrado"
+    },
+    {
+      "id": "1200a948-f3e3-4e41-a0b1-89dbed07fc51",
+      "horario": "L 16:00–19:30 mañana por confirmar; M-V 08:00–13:30 y 15:30–19:30; S 08:00–12:30; D cerrado",
+      "estado": "orientativo",
+      "fuentes": [
+        "https://www.oponeo.es/montaje-de-neumaticos/la-vall-d-uixo/neumaticos-gema-llamas-s-l-1209",
+        "https://www.ruedasbaratas.com/talleres",
+        "https://neumaticos.expert/neumaticos-gema-llamas-slu"
+      ]
+    }
+  ]
+}
