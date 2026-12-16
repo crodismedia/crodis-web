@@ -535,3 +535,151 @@ function buildWorkshopExperience(){
  console.log("WORKSHOP EXPERIENCE SUMMARY "+JSON.stringify({audited:urls.length,...stats,unsupportedExamples:unsupported}));
 }
 buildWorkshopExperience();
+
+// Targeted CTR optimization, GSC 2026-09-15 to 2026-12-14.
+function improveTargetedSnippet(html,url){
+ const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+ const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){let n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
+ const clean=s=>dec(String(s??"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
+ const attr=(s,k)=>{const a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?dec(a[2]??a[3]??a[4]):""};
+ const fold=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ const head=html.match(/<head\b[^>]*>[\s\S]*?<\/head\s*>/i)?.[0];if(!head)throw Error("Missing head");
+ const canon=[...head.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,"rel").toLowerCase().split(/\s+/).includes("canonical"));if(canon.length!==1||attr(canon[0],"href").replace(/\/$/,"")!==url.replace(/\/$/,""))throw Error("Canonical mismatch");
+ const robots=[...head.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).find(t=>attr(t,"name").toLowerCase()==="robots");if(robots&&/\bnoindex\b/i.test(attr(robots,"content")))throw Error("Noindex");
+ const schemas=[...head.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)].filter(m=>attr(m[1],"type")==="application/ld+json").flatMap(m=>{try{let n=JSON.parse(m[2]);return Array.isArray(n)?n:n["@graph"]??[n]}catch{return []}});
+ let title,desc;
+ if(url.includes("/municipios/")){
+  const list=[...html.matchAll(/<div\b[^>]*>/gi)].map(m=>m[0]).find(t=>attr(t,"id")==="lista-talleres");
+  const town=list&&attr(list,"data-municipio");if(!town)throw Error("Municipality unavailable");
+  const cards=[...html.matchAll(/<article\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,"class").split(/\s+/).includes("taller-card")).length;
+  if(!cards)throw Error("No workshops in municipality");
+  const qty=cards===1?"1 taller":cards+" talleres";
+  title=[`Talleres mecánicos en ${town}: ${cards} opciones | TallerMap`,`${qty} mecánicos en ${town} | TallerMap`,`Talleres mecánicos en ${town} | TallerMap`].find(t=>t.length<=68)??`Talleres en ${town} | TallerMap`;
+  if(cards===1)title=`Taller mecánico en ${town} | TallerMap`;
+  desc=`Encuentra ${qty} en ${town}. Filtra por servicio, consulta teléfonos, horarios y direcciones disponibles y elige tu taller en TallerMap.`;
+  if(desc.length>160)desc=`${qty} en ${town}. Filtra por servicio y consulta los datos de contacto y horarios disponibles en TallerMap.`;
+ }else{
+  const business=schemas.find(s=>s&&s.name&&s.address?.addressLocality&&s.url?.replace(/\/$/,"")===url.replace(/\/$/,""));
+  if(!business)throw Error("Business schema unavailable");
+  const name=clean(business.name),town=clean(business.address.addressLocality);
+  if(!name||!town)throw Error("Missing business identity");
+  const shortName=name.replace(/,?\s+S\.?\s*L\.?\s*(?:U\.?)?$/i,"").trim();
+  const identity=fold(shortName).includes(fold(town))?shortName:`${shortName} en ${town}`;
+  const phone=Boolean(business.telephone)&&/\bhref\s*=\s*["']tel:/i.test(html);
+  const hours=Boolean(business.openingHoursSpecification?.length||business.openingHours?.length||/<ul\b[^>]*class=["'][^"']*\bhorario\b[^"']*["'][^>]*>/i.test(html));
+  let services=(business.hasOfferCatalog?.itemListElement??[]).map(x=>clean(x.itemOffered?.name??x.name)).filter(Boolean);
+  if(url.includes("/desguace/")){
+   const block=html.match(/<div\b[^>]*class=["'][^"']*\bdg-services\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1]??"";
+   services=[...block.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(m=>clean(m[1])).filter(Boolean);
+  }
+  services=[...new Set(services)].filter(s=>s.length<=42&&!/^(otros|varios|servicios)$/i.test(s));
+  const preferred=services.filter(s=>!/^(mec[aá]nica general|mantenimiento general)$/i.test(s));
+  const top=(preferred.length?preferred:services).slice(0,2).map(s=>s[0].toLowerCase()+s.slice(1));
+  const info=hours&&phone?"Horario y teléfono":phone?"Teléfono y ubicación":hours?"Horario y ubicación":"Servicios y ubicación";
+  title=[`${identity} | ${info} | TallerMap`,`${identity} | ${info}`,`${identity} | TallerMap`,`${name} | TallerMap`].find(s=>s.length<=68)??`${identity} | TallerMap`;
+  const contact=hours&&phone?"Consulta horario, teléfono y cómo llegar.":phone?"Consulta teléfono, dirección y cómo llegar.":hours?"Consulta horario, dirección y cómo llegar.":"Consulta servicios, dirección y cómo llegar.";
+  desc=[`${identity}. ${top.length?top.join(" y ").replace(/^./,c=>c.toUpperCase())+". ":""}${contact} Ficha en TallerMap.`,`${identity}. ${contact} TallerMap.`,`${name} en ${town}. ${contact}`].find(s=>s.length<=160)??`${identity}. ${contact}`;
+ }
+ if(!title||!desc||desc.length>180)throw Error("Invalid snippet length");
+ let titles=0,descs=0;
+ let next=head.replace(/<title\b[^>]*>[\s\S]*?<\/title\s*>/gi,()=>{titles++;return `<title>${esc(title)}</title>`});
+ if(titles!==1)throw Error("Unexpected title count "+titles);
+ next=next.replace(/<meta\b[^>]*>/gi,m=>{
+  const n=attr(m,"name").toLowerCase(),p=attr(m,"property").toLowerCase();
+  if(n==="description"){descs++;return `<meta name="description" content="${esc(desc)}">`}
+  if(p==="og:title"||p==="og:description"||n==="twitter:title"||n==="twitter:description"){
+   const val=(p||n).endsWith("title")?title:desc;
+   return m.replace(/(\bcontent\s*=\s*)(?:"[^"]*"|'[^']*'|[^\s>]+)/i,(_,a)=>a+`"${esc(val)}"`);
+  }return m;
+ });
+ if(descs!==1)throw Error("Unexpected description count "+descs);
+ return {html:html.replace(head,()=>next),title,desc};
+}
+const CTR_TARGETS_20261216 = [
+  "https://www.tallermap.es/municipios/valencia-46250.html",
+  "https://www.tallermap.es/talleres/norauto-aldaia-aldaia-8af1ca0e",
+  "https://www.tallermap.es/talleres/norauto-sagunto-sagunt-5da9b345",
+  "https://www.tallermap.es/talleres/norauto-la-pobla-de-vallbona-la-pobla-de-vallbona-89a0785e",
+  "https://www.tallermap.es/municipios/castello-de-la-plana-castellon-de-la-plana-12040.html",
+  "https://www.tallermap.es/talleres/aurgi-alicante-alicante-8efce4f1",
+  "https://www.tallermap.es/desguace/desguace-alegre-s-l-naquera",
+  "https://www.tallermap.es/talleres/norauto-castellon-vinaros-vinaros-8646ff72",
+  "https://www.tallermap.es/municipios/benidorm-03031.html",
+  "https://www.tallermap.es/talleres/feu-vert-san-vicente-del-raspeig-san-vicente-del-raspeig-68b1a755",
+  "https://www.tallermap.es/municipios/alacant-alicante-03014.html",
+  "https://www.tallermap.es/talleres/talleres-torrellano-elche-d380f834",
+  "https://www.tallermap.es/talleres/visauto-trucks-mercedes-benz-el-real-de-gandia-01077b3f",
+  "https://www.tallermap.es/desguace/recuperacion-y-transformacion-de-vehiculos-s-l-agullent",
+  "https://www.tallermap.es/talleres/concesionario-seat-elda-petrer-hugo-motor-petrer-ed70f023",
+  "https://www.tallermap.es/talleres/auto-ingenieria-reprogramacion-de-centralitas-san-vicente-del-raspeig-58521681",
+  "https://www.tallermap.es/talleres/aurgi-finestrat-finestrat-a173eeeb",
+  "https://www.tallermap.es/desguace/desguace-sotoca-santa-pola",
+  "https://www.tallermap.es/talleres/confortauto-mecanica-neumaticos-soledad-benidorm-benidorm-8205e7f5",
+  "https://www.tallermap.es/municipios/elx-elche-03065.html",
+  "https://www.tallermap.es/talleres/renault-talleres-alberto-guardamar-del-segura-3296e846",
+  "https://www.tallermap.es/talleres/feu-vert-petrer-petrer-95a14689",
+  "https://www.tallermap.es/talleres/taller-2-hermanos-aldaia-702c0426",
+  "https://www.tallermap.es/municipios/gandia-46131.html",
+  "https://www.tallermap.es/talleres/luansa-ondara-s-l-ondara-e63f24c3",
+  "https://www.tallermap.es/talleres/centro-de-enganche-mislata-428562ed",
+  "https://www.tallermap.es/talleres/talleres-noulas-s-l-nules-a45d403f",
+  "https://www.tallermap.es/talleres/auto-esteller-s-l-vinaros-fc0fc0cf",
+  "https://www.tallermap.es/talleres/romaypa-s-l-l-alcudia-19d5111c",
+  "https://www.tallermap.es/talleres/talleres-pami-s-l-servicio-peugeot-borriana-71d7600b",
+  "https://www.tallermap.es/talleres/talleres-de-chapa-y-pintura-el-puente-s-l-borriana-1fc5acce",
+  "https://www.tallermap.es/talleres/autos-gersan-s-l-san-fulgencio-aa8e5ecd",
+  "https://www.tallermap.es/desguace/autocat-monovar-s-l-monovar",
+  "https://www.tallermap.es/talleres/confortauto-neumaticos-soledad-gandia-acacdf0e",
+  "https://www.tallermap.es/talleres/aurgi-la-vall-d-uixo-la-vall-d-uixo-217a176e",
+  "https://www.tallermap.es/talleres/talleres-burguera-palmera-8aebb1be",
+  "https://www.tallermap.es/talleres/euromaster-gandia-neumaticos-gandia-2-gandia-2419321d",
+  "https://www.tallermap.es/talleres/mj-cars-foios-b40b3b1e",
+  "https://www.tallermap.es/talleres/confortauto-neumaticos-soledad-puerto-de-sagunto-puerto-de-sagunto-e797e4ee",
+  "https://www.tallermap.es/talleres/neumaticos-dani-alcoi-alcoi-4c586a5e",
+  "https://www.tallermap.es/talleres/feu-vert-xirivella-xirivella-f9c29d18",
+  "https://www.tallermap.es/talleres/talleres-hilario-suller-paterna-55236acf",
+  "https://www.tallermap.es/talleres/automecanica-pau-catarroja-304a152d",
+  "https://www.tallermap.es/desguace/desguasax-s-l-sax",
+  "https://www.tallermap.es/talleres/aurgi-denia-denia-b6d9c4ad",
+  "https://www.tallermap.es/talleres/confortauto-neumaticos-soledad-onda-onda-d8a1534d",
+  "https://www.tallermap.es/talleres/northgate-talleres-silla-silla-4ff876e0",
+  "https://www.tallermap.es/talleres/skoda-plauto-paterna-paterna-2cdf994a",
+  "https://www.tallermap.es/talleres/talleres-vela-chapa-y-pintura-elche-7ac9a6aa",
+  "https://www.tallermap.es/talleres/taller-oficial-toyota-xativa-xativa-a829ae34",
+  "https://www.tallermap.es/talleres/villenauto-compraventa-y-taller-villena-b5482ca2",
+  "https://www.tallermap.es/talleres/aurgi-xativa-xativa-934d1f75",
+  "https://www.tallermap.es/talleres/m-automocion-seat-castellon-castello-de-la-plana-e3032f21",
+  "https://www.tallermap.es/talleres/bosch-car-service-talleres-manuel-andreu-torrevieja-88854e3d",
+  "https://www.tallermap.es/talleres/talleres-els-poalets-la-vall-d-uixo-8f0333f1",
+  "https://www.tallermap.es/talleres/motorcasim-s-l-benicassim-d2a96bf5",
+  "https://www.tallermap.es/talleres/norauto-alicante-fortuny-alicante-25137b61",
+  "https://www.tallermap.es/talleres/nissan-germans-gelida-vinaros-vinaros-6042ebef",
+  "https://www.tallermap.es/talleres/b-b-garage-benicarlo-a6c11af0",
+  "https://www.tallermap.es/talleres/hm-motorsport-albatera-albatera-526a0a4b",
+  "https://www.tallermap.es/talleres/auto-reparacion-morales-s-l-benicassim-101de919",
+  "https://www.tallermap.es/municipios/meliana-46166.html",
+  "https://www.tallermap.es/talleres/cullerneu-s-l-cullera-1fc92773",
+  "https://www.tallermap.es/talleres/bosch-car-service-motorkuas-alaquas-7c86e6c1",
+  "https://www.tallermap.es/talleres/bosch-car-service-joaquin-crespo-gandia-6df420bf",
+  "https://www.tallermap.es/talleres/chapa-y-pintura-san-isidro-alcoi-134e78f4",
+  "https://www.tallermap.es/talleres/talleres-juan-agullo-eurotaller-elche-e34dfce6",
+  "https://www.tallermap.es/talleres/neumaticos-levante-s-l-alicante-960e52f5",
+  "https://www.tallermap.es/talleres/kia-orihuela-marcos-automocion-orihuela-d798d223"
+];
+
+function buildTargetedCtr(){
+ const updates=[],skipped=[],seen=new Set();
+ for(const url of CTR_TARGETS_20261216){
+  const route=new URL(url).pathname.slice(1);
+  const file=path.join(process.cwd(),route.endsWith(".html")?route:route+"/index.html");
+  try{
+   const html=fs.readFileSync(file,"utf8"),result=improveTargetedSnippet(html,url);
+   if(seen.has(result.title))throw Error("Duplicate title");
+   if(improveTargetedSnippet(result.html,url).html!==result.html)throw Error("Non-idempotent");
+   seen.add(result.title);updates.push({file,...result,changed:result.html!==html});
+  }catch(e){skipped.push({url,reason:String(e.message??e)});}
+ }
+ if(!process.argv.includes("--dry-run"))for(const p of updates)if(p.changed)fs.writeFileSync(p.file,p.html,"utf8");
+ console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,skipped}));
+}
+buildTargetedCtr();
