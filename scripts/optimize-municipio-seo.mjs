@@ -1058,3 +1058,188 @@ function buildTargetedCtr(){
  console.log("TARGETED CTR SUMMARY "+JSON.stringify({targets:CTR_TARGETS_20261216.length+CTR_TARGETS_20261216_B2.length+CTR_TARGETS_20261216_B3.length+CTR_TARGETS_20261216_B4.length+CTR_TARGETS_20261216_B5.length+CTR_TARGETS_20261216_B6.length,validated:updates.length,changed:updates.filter(x=>x.changed).length,cohort2:{targets:CTR_TARGETS_20261216_B2.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B2.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort3:{targets:CTR_TARGETS_20261216_B3.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B3.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort4:{targets:CTR_TARGETS_20261216_B4.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B4.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort5:{targets:CTR_TARGETS_20261216_B5.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B5.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},cohort6:{targets:CTR_TARGETS_20261216_B6.length,validated:updates.filter(x=>CTR_TARGETS_20261216_B6.some(u=>x.file.endsWith(new URL(u).pathname+(u.endsWith('.html')?'':'/index.html')))).length},skipped}));
 }
 buildTargetedCtr();
+
+// Ranking cohort: real GSC page position >20, impressions >=150, 2026-09-15 to 2026-12-14.
+const RANK_TARGETS_20261216 = [
+  "https://www.tallermap.es/municipios/valencia-46250.html",
+  "https://www.tallermap.es/municipios/castello-de-la-plana-castellon-de-la-plana-12040.html",
+  "https://www.tallermap.es/municipios/benidorm-03031.html",
+  "https://www.tallermap.es/municipios/alacant-alicante-03014.html",
+  "https://www.tallermap.es/talleres/auto-ingenieria-reprogramacion-de-centralitas-san-vicente-del-raspeig-58521681",
+  "https://www.tallermap.es/provincias/valencia.html",
+  "https://www.tallermap.es/provincias/alicante.html",
+  "https://www.tallermap.es/municipios/gandia-46131.html",
+  "https://www.tallermap.es/talleres/confortauto-neumaticos-soledad-gandia-acacdf0e",
+  "https://www.tallermap.es/talleres/euromaster-gandia-neumaticos-gandia-2-gandia-2419321d",
+  "https://www.tallermap.es/talleres/mj-cars-foios-b40b3b1e",
+  "https://www.tallermap.es/talleres/b-b-garage-benicarlo-a6c11af0",
+  "https://www.tallermap.es/servicios/cambio-aceite-filtros.html",
+  "https://www.tallermap.es/talleres/taller-salvador-vercher-tavernes-de-la-valldigna-e8663b04",
+  "https://www.tallermap.es/talleres/taller-oficial-toyota-sakurauto-valencia-907c85e1",
+  "https://www.tallermap.es/provincias/castellon.html",
+  "https://www.tallermap.es/talleres/mecanica-rapida-valencia-84f8d267",
+  "https://www.tallermap.es/desguace/desguace-rufete-san-vicente-del-raspeig",
+  "https://www.tallermap.es/talleres/elite-auto-agullo-alcoy-alcoy-4a59aa11",
+  "https://www.tallermap.es/talleres/talleres-felix-alfafar-s-l-alfafar-0ec63dc7",
+  "https://www.tallermap.es/municipios/san-isidro-03904.html",
+  "https://www.tallermap.es/talleres/carroceria-autotecnica-paiporta-fc82111c",
+  "https://www.tallermap.es/talleres/chapalcoy-reparaciones-alcoi-7ac1054e",
+  "https://www.tallermap.es/talleres/paint-car-s-l-castello-de-la-plana-9356286d",
+  "https://www.tallermap.es/servicios/turbo.html",
+  "https://www.tallermap.es/desguace/desguaces-la-magdalena-s-l-castello",
+  "https://www.tallermap.es/talleres/talleres-josa-vinaros-e6403b59",
+  "https://www.tallermap.es/talleres/autotalleres-toni-s-l-benetusser-1bf58ec9",
+  "https://www.tallermap.es/talleres/neumaticos-marcos-orihuela-orihuela-b43ef192",
+  "https://www.tallermap.es/talleres/automoviles-andra-callosa-de-segura-96b1dbf3",
+  "https://www.tallermap.es/desguaces.html",
+  "https://www.tallermap.es/desguace/recambios-nora-san-vicente-del-raspeig",
+  "https://www.tallermap.es/servicios/diagnosis-electronica.html",
+  "https://www.tallermap.es/servicios/filtro-particulas-dpf-fap.html",
+  "https://www.tallermap.es/talleres/tecnixapa-alcoi-alcoi-f77de684",
+  "https://www.tallermap.es/talleres/vcv-automocion-valencia-c7ee336a",
+  "https://www.tallermap.es/talleres/talleres-ribarroja-s-l-riba-roja-de-turia-c53dbea9",
+  "https://www.tallermap.es/talleres/talleres-gagomovil-quart-de-poblet-ca16bb84",
+  "https://www.tallermap.es/talleres/taller-san-vicente-san-vicente-del-raspeig-78eb0447",
+  "https://www.tallermap.es/talleres/rv-automocion-banyeres-de-mariola-6057b43f",
+  "https://www.tallermap.es/talleres/taller-santos-betera-514b9be9",
+  "https://www.tallermap.es/talleres/feu-vert-alfafar-alfafar-07487c45",
+  "https://www.tallermap.es/talleres/rbmotor-ibi-garage-s-l-ibi-aad2ac83",
+  "https://www.tallermap.es/talleres/talleres-enma-godelleta-c25a9004",
+  "https://www.tallermap.es/talleres/sedamovil-automocion-sedavi-ef9efc8e",
+  "https://www.tallermap.es/talleres/talleres-alfredo-rodriguez-s-l-orihuela-1afa368a",
+  "https://www.tallermap.es/municipios/paiporta-46186.html",
+  "https://www.tallermap.es/talleres/chapa-y-pintura-la-pedrera-benissa-b7629af1",
+  "https://www.tallermap.es/talleres/chapa-y-pintura-alzamora-alcoy-dc5a1308",
+  "https://www.tallermap.es/talleres/racar-electromecanica-y-neumaticos-vila-real-6ce087d6",
+  "https://www.tallermap.es/talleres/automoviles-l-horta-sud-s-l-paiporta-61529316",
+  "https://www.tallermap.es/desguace/autodesguace-otoniel-alicante",
+  "https://www.tallermap.es/talleres/autochapa-banyeres-s-l-banyeres-de-mariola-f18deb04",
+  "https://www.tallermap.es/talleres/talleres-monzon-delgado-cheste-f27b5a50",
+  "https://www.tallermap.es/talleres/grupo-i-tek-alcoi-alcoi-20588dcc",
+  "https://www.tallermap.es/talleres/totnet-benetusser-549936fa"
+];
+
+function buildTargetedRanking(){
+ const root=process.cwd(),origin="https://www.tallermap.es";
+ const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+ const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){let n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
+ const clean=s=>dec(String(s??"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
+ const attr=(s,k)=>{const a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?dec(a[2]??a[3]??a[4]):""};
+ const slug=s=>clean(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+ const local=(u,base="/")=>{try{const x=new URL(u,origin+base);return [new URL(origin).hostname,"tallermap.es"].includes(x.hostname)?x.pathname.replace(/\/$/,""):""}catch{return ""}};
+ const file=p=>path.join(root,p.replace(/^\//,"")+(p.endsWith(".html")?"":"/index.html"));
+ const exists=p=>fs.existsSync(file(p))&&fs.statSync(file(p)).isFile();
+ const read=p=>fs.readFileSync(file(p),"utf8");
+ const provinces={"03":{label:"Alicante",url:"/provincias/alicante.html"},"12":{label:"Castellón",url:"/provincias/castellon.html"},"46":{label:"Valencia",url:"/provincias/valencia.html"}};
+ const routes=new Map(),serviceLabels=new Map(),cardsByTown=new Map(),owners=new Map();
+ const servicePaths=[...fs.readFileSync(path.join(root,"servicios","sitemap.xml"),"utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>local(m[1])).filter(p=>/^\/servicios\/[a-z0-9-]+\.html$/.test(p)&&exists(p));
+ const services=new Set(servicePaths.map(p=>p.split("/").pop().slice(0,-5)));
+ const urlFor=k=>"/servicios/"+k+".html";
+ for(const r of results){
+  const route="/municipios/"+r.file;routes.set(route,r);
+  const select=r.html.match(/<select\b[^>]*\bid=["']servicio["'][^>]*>([\s\S]*?)<\/select>/i)?.[1]??"";
+  for(const m of select.matchAll(/<option\b[^>]*>([\s\S]*?)<\/option>/gi)){const key=attr(m[0].match(/^<option\b[^>]*>/i)[0],"value");if(services.has(key)&&!serviceLabels.has(key))serviceLabels.set(key,clean(m[1]));}
+  const cards=[];
+  for(const m of r.html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article\s*>/gi)){
+   const h=m[0],op=h.match(/^<article\b[^>]*>/i)[0];if(!attr(op,"class").split(/\s+/).includes("taller-card"))continue;
+   const a=h.match(/<h3\b[^>]*>\s*(<a\b[^>]*>)([\s\S]*?)<\/a\s*>/i);
+   const p=a?local(attr(a[1],"href"),route):"";
+   if(!/^\/talleres\/[^/]+$/.test(p)||!exists(p))continue;
+   const tags=h.match(/<div\b[^>]*class=["'][^"']*\bespecialidades\b[^"']*["'][^>]*>([\s\S]*?)<\/div\s*>/i)?.[1]??"";
+   const keys=[...new Set([...tags.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(x=>slug(x[1])).filter(k=>services.has(k)))];
+   const card={p,name:clean(a[2]),keys,r,route,phone:/\bhref\s*=\s*["']tel:/i.test(h)};if(!card.name)continue;
+   cards.push(card);if(!owners.has(p))owners.set(p,[]);owners.get(p).push(card);
+  }
+  cardsByTown.set(route,cards);
+ }
+ const label=k=>serviceLabels.get(k)??k.replace(/-/g," ");
+ const link=(p,t)=>{if(!exists(p))throw Error("Missing link "+p);return '<a href="'+esc(p)+'">'+esc(t)+'</a>'};
+ const list=items=>'<ul style="padding-left:1.4rem;line-height:1.8">'+items.map(s=>'<li>'+s+'</li>').join("")+'</ul>';
+ const number=(n,one,many)=>n+" "+(n===1?one:many);
+ const freq=cards=>{const counts=new Map();for(const c of cards)for(const k of c.keys)counts.set(k,(counts.get(k)??0)+1);return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));};
+ const topServices=cards=>freq(cards).slice(0,6);
+ const townLink=r=>link("/municipios/"+r.file,"Talleres en "+r.name);
+ const heading=(t)=>'<h2 id="tm-rank-context-title">'+esc(t)+'</h2>';
+ const section=(inner,kind)=>'<section id="tm-rank-context" aria-labelledby="tm-rank-context-title" class="'+(kind==="desguace"?"dg-card":kind==="talleres"?"ficha-contexto":"seccion")+'" style="margin-top:24px"><div class="contenedor">'+inner+'</div></section>';
+ const strip=h=>h.replace(/<!-- tm-rank-context:start -->[\s\S]*?<!-- tm-rank-context:end -->\r?\n?/g,"");
+ const insert=(html,body)=>{const h=strip(html);if((h.match(/<\/main\s*>/gi)||[]).length!==1)throw Error("Expected one main");return h.replace(/<\/main\s*>/i,m=>"<!-- tm-rank-context:start -->\n"+body+"\n<!-- tm-rank-context:end -->\n"+m)};
+ const schema=h=>[...h.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)].filter(m=>attr(m[1],"type")==="application/ld+json").flatMap(m=>{try{const x=JSON.parse(m[2]);return Array.isArray(x)?x:x["@graph"]??[x]}catch{return []}});
+ const canonical=(h,p)=>{const tags=[...h.matchAll(/<link\b[^>]*>/gi)].filter(m=>attr(m[0],"rel").toLowerCase().split(/\s+/).includes("canonical"));return tags.length===1&&local(attr(tags[0][0],"href"))===p&&!([...h.matchAll(/<meta\b[^>]*>/gi)].some(m=>attr(m[0],"name").toLowerCase()==="robots"&&/\bnoindex\b/i.test(attr(m[0],"content"))))};
+ const catalog=(h,b,p)=>{
+  const raw=[...(Array.isArray(b.serviceType)?b.serviceType:b.serviceType?[b.serviceType]:[]),...(b.hasOfferCatalog?.itemListElement??[]).map(x=>x.itemOffered?.name??x.name)];
+  const tag=p.startsWith("/desguace/")?"dg-services":"especialidades-destacadas";
+  const blocks=[...h.matchAll(/<div\b[^>]*class=["']([^"']*)["'][^>]*>([\s\S]*?)<\/div\s*>/gi)].filter(m=>m[1].split(/\s+/).includes(tag));
+  // Dedicated visible workshop services container is authoritative when available.
+  const visible=h.match(/<div\b[^>]*id=["']taller-servicios["'][^>]*>([\s\S]*?)<\/div\s*>/i)?.[1]??h.match(/<div\b[^>]*class=["'][^"']*\bdg-services\b[^"']*["'][^>]*>([\s\S]*?)<\/div\s*>/i)?.[1]??"";
+  const names=[...visible.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(m=>clean(m[1])).filter(Boolean);
+  return [...new Map((names.length?names:raw.map(clean)).filter(s=>s&&s.length<=100).map(s=>[slug(s),s])).values()];
+ };
+ const advice={
+ "cambio-aceite-filtros":["Aceite y filtros","Antes de pedir presupuesto, indica marca, modelo, motor, kilometraje y el tipo de aceite recomendado por el fabricante. Pregunta si se incluyen el filtro de aceite, la mano de obra y la gestión del aceite usado; los demás filtros dependen del plan de mantenimiento."],
+ "turbo":["Reparación de turbo","Indica el motor, los síntomas y si existen avisos de avería. Solicita presupuesto tras el diagnóstico y confirma si incluye desmontaje, montaje y comprobación de la causa del fallo."],
+ "diagnosis-electronica":["Diagnosis electrónica","Describe cuándo aparece el testigo o fallo, si es intermitente y qué reparaciones se han hecho. Pregunta si el presupuesto incluye lectura de códigos, pruebas y explicación del diagnóstico antes de autorizar una reparación."],
+ "filtro-particulas-dpf-fap":["Filtro de partículas DPF/FAP","Indica el motor, el kilometraje y los avisos del cuadro. Pide que se compruebe el origen del problema y que se detalle qué intervención legal y adecuada al vehículo se propone y qué incluye el presupuesto."]
+ };
+ const updates=[],skipped=[],stats={};let links=0;
+ for(const u of RANK_TARGETS_20261216){
+  const p=local(u),kind=p.split("/")[1].replace(".html","");let inner="";
+  try{
+   if(!exists(p))throw Error("Missing file");
+   const html=read(p);if(!canonical(html,p))throw Error("Canonical or indexability");
+   if(kind==="municipios"){
+    const r=routes.get(p),cards=cardsByTown.get(p);if(!r||!cards?.length)throw Error("No local cards");
+    const prov=provinces[r.code.slice(0,2)],top=topServices(cards);
+    const phone=cards.filter(c=>c.phone).length;
+    inner=heading("Servicios de mecánica y mantenimiento en "+r.name)+'<p>Este listado reúne '+esc(number(cards.length,"ficha de taller","fichas de talleres"))+' de '+esc(r.name)+'. '+esc(number(phone,"ficha tiene","fichas tienen"))+' teléfono publicado. Selecciona la especialidad en el buscador municipal para comparar talleres de coches según el trabajo que necesitas.</p>';
+    if(top.length)inner+='<h3>Especialidades con más fichas en el municipio</h3>'+list(top.map(([k,n])=>esc(label(k))+" — "+esc(number(n,"taller","talleres"))+" · "+link(urlFor(k),"Guía de "+label(k).toLowerCase())));
+    inner+='<p>Los datos corresponden a las fichas del municipio; confirma el presupuesto y la disponibilidad con cada negocio. Para ampliar la búsqueda fuera de '+esc(r.name)+', consulta '+link(prov.url,"los talleres de la provincia de "+prov.label)+'.</p>';
+   }else if(kind==="provincias"){
+    const code=Object.keys(provinces).find(k=>provinces[k].url===p);if(!code)throw Error("Unknown province");
+    const prov=provinces[code],towns=results.filter(r=>r.code.startsWith(code)&&cardsByTown.get("/municipios/"+r.file)?.length).sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,"es"));
+    const cards=[...new Map(towns.flatMap(r=>cardsByTown.get("/municipios/"+r.file)).map(c=>[c.p,c])).values()];
+    inner=heading("Talleres de coches por localidad en la provincia de "+prov.label)+'<p>Consulta '+esc(number(cards.length,"taller publicado","talleres publicados"))+' en '+esc(number(towns.length,"municipio con fichas","municipios con fichas"))+'. Esta página abarca toda la provincia, no solo su capital.</p><h3>Municipios con más talleres publicados</h3>'+list(towns.slice(0,8).map(r=>townLink(r)+" — "+esc(number(cardsByTown.get("/municipios/"+r.file).length,"taller","talleres"))));
+    inner+='<h3>Servicios disponibles en el directorio provincial</h3>'+list(topServices(cards).map(([k,n])=>link(urlFor(k),label(k))+" — "+esc(number(n,"ficha","fichas"))+" en la provincia"))+'<p>Elige primero el municipio y después el servicio para consultar la ficha, los datos de contacto y la ubicación.</p>';
+   }else if(kind==="servicios"){
+    const key=p.split("/").pop().slice(0,-5),a=advice[key];if(!a||!services.has(key))throw Error("Unknown service");
+    inner=heading("Dónde encontrar talleres de "+a[0].toLowerCase()+" por provincia")+'<p>'+esc(a[1])+'</p>';
+    for(const [code,prov] of Object.entries(provinces)){
+     const towns=results.filter(r=>r.code.startsWith(code)).map(r=>({r,cards:cardsByTown.get("/municipios/"+r.file).filter(c=>c.keys.includes(key))})).filter(x=>x.cards.length).sort((a,b)=>b.cards.length-a.cards.length||a.r.name.localeCompare(b.r.name,"es"));
+     if(!towns.length)continue;
+     const count=new Set(towns.flatMap(x=>x.cards.map(c=>c.p))).size;
+     inner+='<h3>'+esc(a[0]+" en "+prov.label)+'</h3><p>'+esc(number(count,"ficha publica","fichas publican"))+' este servicio en la provincia. Ejemplos por localidad:</p>'+list(towns.slice(0,3).map(x=>townLink(x.r)+" — "+esc(number(x.cards.length,"taller","talleres"))+": "+x.cards.slice(0,2).map(c=>link(c.p,c.name)).join(" · ")));
+    }
+    inner+='<p>La información procede de las especialidades publicadas en las fichas; no implica disponibilidad inmediata ni un precio confirmado.</p>';
+   }else if(kind==="talleres"||kind==="desguace"){
+    const b=schema(html).find(x=>x?.name&&x.address?.addressLocality&&local(x.url??"")===p);
+    if(!b)throw Error("No matching business schema");
+    const name=clean(b.name),town=clean(b.address.addressLocality),address=[clean(b.address.streetAddress),[clean(b.address.postalCode),town].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+    const names=catalog(html,b,p),mapped=names.filter(s=>services.has(slug(s)));
+    const owner=owners.get(p)??[];
+    inner=heading((kind==="desguace"?"Servicios y contacto de ":"Mecánica y servicios de ")+name+(slug(name).includes(slug(town))?"":" en "+town));
+    if(address)inner+='<p>Ubicación publicada: '+esc(address)+'.</p>';
+    if(names.length)inner+='<h3>Servicios indicados en la ficha</h3>'+list(names.map(s=>esc(s)+(kind==="talleres"&&services.has(slug(s))?" — "+link(urlFor(slug(s)),"Consultar guía del servicio"):"")));
+    if(kind==="talleres"){
+     inner+='<p>Para consultar una reparación, indica el vehículo, el kilometraje y el trabajo o síntoma concreto. Confirma con '+esc(name)+' si realiza esa intervención, qué incluye el presupuesto y cuándo puede atenderte.</p>';
+     if(owner.length===1)inner+='<p>Consulta también el directorio municipal: '+townLink(owner[0].r)+'.</p>';
+    }else{
+     inner+='<p>Si necesitas un recambio, indica marca, modelo, año y referencia de la pieza si la conoces. Consulta directamente al centro su disponibilidad, compatibilidad y condiciones.</p><p>'+link("/desguaces.html","Consultar otros desguaces de la Comunidad Valenciana")+'</p>';
+    }
+   }else if(p==="/desguaces.html"){
+    const cards=[...html.matchAll(/<article\b[^>]*class=["'][^"']*\bdesguace-card\b[^"']*["'][^>]*>[\s\S]*?<\/article\s*>/gi)];
+    const entries=cards.map(m=>{const a=m[0].match(/<h3\b[^>]*>\s*(<a\b[^>]*>)([\s\S]*?)<\/a\s*>/i);return a?{p:local(attr(a[1],"href"),"/desguaces.html"),name:clean(a[2])}:null}).filter(x=>x&&/^\/desguace\/[^/]+$/.test(x.p)&&exists(x.p));
+    const selected=entries.filter(x=>RANK_TARGETS_20261216.includes(origin+x.p));
+    inner=heading("Cómo buscar recambios usados y contactar con un desguace")+'<p>El directorio incluye '+esc(number(new Set(entries.map(x=>x.p)).size,"ficha de desguace","fichas de desguaces"))+'. Selecciona provincia, consulta el servicio indicado y confirma directamente si disponen de la pieza. Para solicitar un recambio, prepara la marca, el modelo, el año, el motor y la referencia o una foto de la pieza.</p>';
+    if(selected.length)inner+='<h3>Fichas de desguaces para consultar</h3>'+list(selected.map(x=>link(x.p,x.name)));
+   }else throw Error("Unexpected route "+p);
+   const body=section(inner,kind),out=insert(html,body);
+   if(out===html||insert(out,body)!==out||!canonical(out,p))throw Error("Transformation check failed");
+   // Preserve the full existing head, title, schema and all prior page contents.
+   if(strip(out)!==strip(html))throw Error("Unexpected change outside context section");
+   updates.push({p,out,kind});stats[kind]=(stats[kind]??0)+1;links+=(body.match(/<a\b/g)||[]).length;
+  }catch(e){skipped.push({url:u,reason:String(e.message??e)});}
+ }
+ if(updates.length!==RANK_TARGETS_20261216.length)throw Error("RANK VALIDATION FAILED "+JSON.stringify({validated:updates.length,skipped}));
+ if(!process.argv.includes("--dry-run"))for(const x of updates)fs.writeFileSync(file(x.p),x.out,"utf8");
+ console.log("TARGETED RANK SUMMARY "+JSON.stringify({targets:RANK_TARGETS_20261216.length,validated:updates.length,types:stats,contextualLinks:links,skipped}));
+}
+buildTargetedRanking();
