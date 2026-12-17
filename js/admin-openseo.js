@@ -37,8 +37,11 @@
         headers:{Authorization:'Bearer ' + data.session.access_token,'Content-Type':'application/json'},
         body:JSON.stringify({source:'openseo',page:target, severity:severity.value, auditId})
       });
-      const result = await r.json();
-      if (!r.ok) throw Error(result.error || 'No se pudo consultar OpenSEO.');
+      let result;
+      try { result = await r.json(); }
+      catch { throw Error('Servidor del Editor: HTTP ' + r.status + ' · respuesta no JSON.'); }
+      if (!r.ok) throw Error(result.error || ('Servidor del Editor: HTTP ' + r.status));
+      if (!result.audit || !Array.isArray(result.issues) || !Array.isArray(result.summary) || !Number.isSafeInteger(result.total)) throw Error('El servidor no devolvió el informe de OpenSEO. Revisa que el Editor y su API pertenezcan a la misma versión.');
       page = result.page; total = result.total; auditId = result.audit.id;
       const date = result.audit.completedAt ? new Date(result.audit.completedAt).toLocaleString('es-ES') : 'fecha no disponible';
       by('status').textContent = 'Auditoría guardada: ' + date + ' · ' + result.audit.pagesCrawled + ' páginas rastreadas · ' + total + ' incidencias del filtro · bloque ' + page;
