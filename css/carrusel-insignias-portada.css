@@ -293,3 +293,18 @@ body.tm-fondo-azul .tm-marcas .tm-marcas-ventana{padding-bottom:34px}
  body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) [aria-label="Ampliar insignia de Peugeot"] .tm-marca-sello img{filter:brightness(0) invert(1)!important}
  body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) .tm-marca-sello{-webkit-box-reflect:none}
 }
+
+/* Movimiento nativo: gesto táctil y ciclo continuo comparten la misma posición. */
+.tm-marcas.tm-marcas-nativo .tm-marcas-ventana{
+  overflow-x:auto;overflow-y:hidden;scroll-behavior:auto!important;
+  scroll-snap-type:none;scrollbar-width:none;overscroll-behavior-x:contain;
+  touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;
+}
+.tm-marcas.tm-marcas-nativo .tm-marcas-ventana::-webkit-scrollbar{display:none}
+.tm-marcas.tm-marcas-nativo .tm-marcas-tira{animation:none!important;transform:none!important;will-change:auto}
+.tm-marcas.tm-marcas-nativo .tm-marca-boton{touch-action:pan-x pan-y}
+.tm-marcas.tm-marcas-nativo .tm-marca-sello img{user-select:none;-webkit-user-drag:none}
+@media(prefers-reduced-motion:reduce){
+  .tm-marcas.tm-marcas-nativo .tm-marcas-ventana{scrollbar-width:thin}
+  .tm-marcas.tm-marcas-nativo .tm-marcas-ventana::-webkit-scrollbar{display:block;height:5px}
+}
