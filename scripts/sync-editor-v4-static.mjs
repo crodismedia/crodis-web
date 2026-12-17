@@ -756,12 +756,12 @@ Consulta otros talleres publicados en ${esc(city)}.
 
 <a class="boton"
    href="${esc(municipioPath)}">
-Ver talleres en ${esc(city)}
+${municipioPath === '/municipios/valencia-46250.html' ? 'Valencia Capital' : `Ver talleres en ${esc(city)}`}
 </a>
 
 <a class="boton boton-claro"
    href="${esc(provPath)}">
-Ver talleres en ${esc(prov)}
+${provPath === '/provincias/valencia.html' ? 'Provincia Valencia' : `Ver talleres en ${esc(prov)}`}
 </a>
 
 </div>
