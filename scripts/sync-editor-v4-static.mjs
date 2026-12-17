@@ -819,6 +819,20 @@ const list = await changes(from, to);
 const labels = await serviceMap();
 const munis = municipalities();
 
+function directoryBadges(t) {
+  const official = t.servicio_oficial === true || t.posventa_oficial === true;
+  const original = t.recambios_originales === true;
+  const officialBrands = String(t.marcas_servicio_oficial || t.marca_oficial || '').trim();
+  const originalBrands = Array.isArray(t.marcas_recambios_originales)
+    ? t.marcas_recambios_originales.filter(Boolean).join(', ') : '';
+  return {
+    attrs: (official ? ' data-taller-oficial="true" data-marcas-oficiales="' + esc(officialBrands) + '"' : '') +
+      (original ? ' data-recambios-originales="true" data-marcas-recambios="' + esc(originalBrands) + '"' : ''),
+    badges: (official ? '<span class="tm-taller-oficial">Taller oficial' + (officialBrands ? ' — ' + esc(officialBrands) : '') + '</span>' : '') +
+      (original ? '<span class="tm-taller-oficial tm-recambios-originales">Recambios originales' + (originalBrands ? ' — ' + esc(originalBrands) : '') + '</span>' : '')
+  };
+}
+
 function syncDirectory(changes) {
   if (!changes.size) return;
 
@@ -841,11 +855,13 @@ function syncDirectory(changes) {
   );
 
   const cards = [];
+  const seen = new Set();
+  const pattern = /<article class="taller"[^>]*>[\s\S]*?<\/article>/g;
+  if (body.replace(pattern, '').trim()) {
+    throw new Error('Contenido inesperado en listado general');
+  }
 
-  for (
-    const card of body.trim()
-      .split(/\s*(?=<article class="taller">)/)
-  ) {
+  for (const card of body.match(pattern) || []) {
     const slug = card.match(
       /href="\/talleres\/([^"]+)"/
     )?.[1];
@@ -860,7 +876,8 @@ function syncDirectory(changes) {
       );
     }
 
-    if (!changes.has(slug)) {
+    if (!changes.has(slug) && !seen.has(slug)) {
+      seen.add(slug);
       cards.push({ title, card });
     }
   }
@@ -903,9 +920,10 @@ function syncDirectory(changes) {
 
     const title = esc(nombre);
 
+    const badge = directoryBadges(workshop);
     const card =
-      '<article class="taller">' +
-      '<h2>' + title + '</h2>' +
+      '<article class="taller"' + badge.attrs + '>' +
+      '<h2>' + title + '</h2>' + badge.badges +
       '<p>' + esc(address) + '</p>' +
       '<p>' + esc((servicios || []).join(' · ')) + '</p>' +
       '<div class="enlaces">' +
