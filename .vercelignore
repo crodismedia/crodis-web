@@ -6,6 +6,7 @@ supabase
 scripts/*
 !scripts/optimize-municipio-seo.mjs
 !scripts/audit-analytics-consent.mjs
+!scripts/test-seo-control.mjs
 crodis-web-main
 *.csv
 *.xlsx
