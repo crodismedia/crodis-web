@@ -19,16 +19,33 @@ function transform(html,file){
  if(new Set(items.map(x=>x.url)).size!==count)throw Error(file+": duplicate workshops");
  const counter=[...html.matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].find(m=>attr(m[0].match(/^<span\b[^>]*>/i)[0],"class").split(/\s+/).includes("mapa-estado"));
  if(!counter||Number(counter[1].trim().match(/^\d+/)?.[0])!==count)throw Error(file+": count mismatch");
- const quantity=count===1?"1 taller mecánico":`${count} talleres mecánicos`;
- const label=count===1?"1 taller":`${count} talleres`;
- const titleChoices=count?[`${quantity} en ${name} | TallerMap`,`${label} en ${name} | TallerMap`,`Talleres en ${name} | TallerMap`]:[`Talleres mecánicos en ${name} | TallerMap`,`Talleres en ${name} | TallerMap`];
- const title=titleChoices.find(s=>s.length<=65)??titleChoices.at(-1);
- const where=name.toLowerCase()===province.toLowerCase()?name:`${name}, ${province}`;
- const descChoices=count?[`Encuentra ${label} en ${where}. Consulta servicios, teléfonos, horarios y direcciones disponibles. Contacta directamente desde TallerMap.`,`Encuentra ${label} en ${name}. Consulta servicios, teléfonos, horarios y ubicación disponibles. Contacta desde TallerMap.`,`${label} en ${name}. Consulta los servicios y datos de contacto disponibles en TallerMap.`]:[`Talleres en ${where}. Aún no hay talleres publicados en este municipio. Consulta el directorio de TallerMap o registra tu negocio.`,`Talleres en ${name}. Aún no hay talleres publicados. Consulta el directorio o registra tu negocio en TallerMap.`];
- const desc=descChoices.find(s=>s.length<=155)??descChoices.at(-1);
  const canonical=site+"/municipios/"+file;
- const intro=count?`En TallerMap encontrarás <strong>${esc(label)} en ${esc(name)}</strong>. Filtra por servicio y consulta las direcciones, teléfonos y horarios disponibles de cada establecimiento antes de contactar o desplazarte.`:`Todavía no hay talleres publicados en <strong>${esc(name)}</strong>. Consulta el directorio de ${esc(province)} o registra gratuitamente un taller de este municipio en TallerMap.`;
- const h1=`Talleres mecánicos en ${name}`;
+ const label=count===1?"1 taller":count+" talleres";
+ const h1=count===0?"Talleres mecánicos cerca de "+name:
+   (count===1?"Taller mecánico en ":"Talleres mecánicos en ")+name;
+ const title=h1+" | TallerMap";
+ const desc=count
+   ? "¿Buscas un taller mecánico en "+name+"? Consulta "+label+" con su ubicación y los datos de contacto y horarios disponibles."
+   : "Aún no hay talleres publicados en "+name+". Encuentra talleres mecánicos en municipios cercanos y consulta cómo llegar.";
+ // Use only specialties declared on cards, never the global dropdown.
+ const types=new Set();
+ for(const card of cards){
+   const tags=card.match(/<div\b[^>]*class=["'][^"']*\bespecialidades\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1]||"";
+   for(const m of tags.matchAll(/<span\b[^>]*>([^<]*)<\/span>/gi)){
+     types.add(dec(m[1]).normalize("NFD").replace(/\p{M}/gu,"").trim().toLowerCase());
+   }
+ }
+ const options=[
+   ["mecanica general","mecánica general"],["mantenimiento programado","mantenimiento programado"],
+   ["chapa pintura","chapa y pintura"],["neumaticos","neumáticos"],
+   ["cambio aceite filtros","cambio de aceite y filtros"],["frenos","frenos"],
+   ["aire acondicionado","aire acondicionado"],["multimarca","servicio multimarca"]
+ ].filter(([key])=>types.has(key)).map(([,label])=>label);
+ const examples=new Intl.ListFormat("es",{type:"conjunction"}).format(options.slice(0,4));
+ const intro=count
+   ? "¿Buscas un taller mecánico en "+esc(name)+"? "+(count===1?"Consulta la ficha del <strong>único taller publicado</strong>.":"Compara <strong>"+esc(label)+"</strong> por ubicación y servicio.")+
+     (examples?" Las fichas incluyen servicios de "+examples+".":"")+" Si necesitas un taller abierto hoy, llama antes de ir para confirmar el horario y la disponibilidad."
+   : "Aún no hay talleres publicados en <strong>"+esc(name)+"</strong>. Consulta los <a href=\"#municipio-enlaces-locales\">talleres de municipios cercanos</a> y comprueba la distancia antes de desplazarte.";
  const heads=[...html.matchAll(/<head\b[^>]*>[\s\S]*?<\/head\s*>/gi)];
  if(heads.length!==1)throw Error(file+": invalid head");
  const head=heads[0][0];let t=0;
@@ -155,8 +172,8 @@ function buildInternalLinks(results) {
     const top=[...serviceLinks.get(r)].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8);
     municipalService+=top.length;
     const nearby=list(nearest.map(({r:x,d})=>li(x,countLabel(x.count)+" · "+(Math.round(d)<1?"<1":Math.round(d))+" km")));
-    const serviceBody=top.length?'<h3>Servicios publicados en '+enc(r.name)+'</h3><p>Consulta las guías regionales de los servicios que figuran en las fichas de este municipio. Para buscar solo en '+enc(r.name)+', utiliza el filtro de la parte superior.</p>'+list(top.map(([key,n])=>'<li><a href="'+services.get(key).url+'"><strong>'+enc(services.get(key).label)+'</strong><span>'+enc(countLabel(n))+'</span></a></li>')):"";
-    let body='<section class="seccion" id="municipio-enlaces-locales" aria-labelledby="municipio-enlaces-titulo"><div class="contenedor"><div class="titulo-seccion alineado-izquierda"><h2 id="municipio-enlaces-titulo">Otros municipios próximos con talleres</h2><p>'+(!r.count?'Todavía no hay talleres publicados en '+enc(r.name)+'. Puedes consultar estas alternativas de la Comunidad Valenciana.':'Amplía tu búsqueda desde '+enc(r.name)+' a otros municipios de la Comunidad Valenciana.')+'</p></div>'+nearby+'<p><small>Distancias aproximadas en línea recta entre centroides municipales (IGN / Opendatasoft); no son distancias por carretera.</small></p>'+serviceBody+'<p><a href="'+prov.url+'">Todos los municipios de '+enc(prov.name)+'</a> · <a href="/municipios/">Directorio de municipios</a> · <a href="/servicios/">Todos los servicios</a></p></div></section>';
+    const serviceBody=top.length?'<h3>Servicios de los talleres de '+enc(r.name)+'</h3><p>Consulta las guías regionales de los servicios que figuran en las fichas de este municipio. Para buscar solo en '+enc(r.name)+', utiliza el filtro de la parte superior.</p>'+list(top.map(([key,n])=>'<li><a href="'+services.get(key).url+'"><strong>'+enc(services.get(key).label)+'</strong><span>'+enc(countLabel(n))+'</span></a></li>')):"";
+    let body='<section class="seccion" id="municipio-enlaces-locales" aria-labelledby="municipio-enlaces-titulo"><div class="contenedor"><div class="titulo-seccion alineado-izquierda"><h2 id="municipio-enlaces-titulo">Talleres cercanos a '+enc(r.name)+'</h2><p>'+(!r.count?'Todavía no hay talleres publicados en '+enc(r.name)+'. Puedes consultar estas alternativas de la Comunidad Valenciana.':'Amplía tu búsqueda desde '+enc(r.name)+' a otros municipios de la Comunidad Valenciana.')+'</p></div>'+nearby+'<p><small>Distancias aproximadas en línea recta entre centroides municipales (IGN / Opendatasoft); no son distancias por carretera.</small></p>'+serviceBody+'<p><a href="'+prov.url+'">Todos los municipios de '+enc(prov.name)+'</a> · <a href="/municipios/">Directorio de municipios</a> · <a href="/servicios/">Todos los servicios</a></p></div></section>';
     navLinks+=3;
     checkBlock(body,url);
     const out=block(r.html,"tallermap-municipio-enlaces",body,url);
@@ -1558,9 +1575,10 @@ function resolveSearchIntentOverlap(){
   const name=city?city[1]:r.name;
   let inner='<h2 id="tm-intent-scope-title">'+esc(city?"Buscar talleres por servicio en "+name:"Localiza talleres por especialidad en "+name)+'</h2>';
   if(city){const [,cityLabel,province,slug]=city;
-   const h1="Talleres mecánicos en "+cityLabel,title="Talleres en "+cityLabel+": "+cards.length+" fichas | TallerMap",desc="Consulta "+cards.length+" talleres de "+cityLabel+". Compara especialidades, direcciones, teléfonos y horarios publicados. Directorio local de TallerMap.";
+   const h1="Talleres mecánicos en "+cityLabel,title=h1+" | TallerMap";
+   const desc="¿Buscas un taller mecánico en "+cityLabel+"? Compara "+cards.length+" talleres por servicio y ubicación. Consulta teléfonos y horarios disponibles.";
    h=metadata(h,title,desc,h1);
-   const intro='<strong>'+esc(cards.length+" talleres en "+cityLabel)+'</strong>. Selecciona un servicio para consultar talleres de esta ciudad y sus datos de contacto. Si buscas en otros municipios, consulta '+linked("/provincias/"+slug+".html","el directorio de toda la provincia de "+province)+'.';
+   const intro='<strong>'+esc(cards.length+" talleres en "+cityLabel)+'</strong>. Filtra por servicio para encontrar un taller mecánico en la ciudad y consulta cómo llegar. Si buscas en otros municipios, consulta '+linked("/provincias/"+slug+".html","el directorio de toda la provincia de "+province)+'.';
    let seen=0;h=h.replace(/<p\b[^>]*>[\s\S]*?<\/p\s*>/gi,m=>{const op=m.match(/^<p\b[^>]*>/i)[0];if(!attr(op,"class").split(/\s+/).includes("municipio-intro"))return m;seen++;return op+intro+"</p>"});if(seen!==1)throw Error("Missing municipality intro");
    inner+='<p>Este listado corresponde a '+esc(cityLabel)+', no a toda la provincia. Para comparar localidades diferentes utiliza '+linked("/provincias/"+slug+".html","el listado provincial de "+province)+'.</p>';
   }
