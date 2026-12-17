@@ -13,3 +13,6 @@ Servidor documentado: https://www.openseo.so/docs/mcp. Solo se permite list_site
 Pendiente de prueba real con una clave propia de Vercel. No hay sincronización programada ni publicación automática de arreglos.
 
 Se reutiliza la función SEO existente; el auxiliar en lib/ conserva su propia comprobación administrativa adicional.
+
+## Clasificación de noindex
+Se distinguen los formularios de solicitud de pieza de los 79 desguaces verificados en el sitemap del 17/12/2026. Solo un aviso informativo noindex-page con URL exacta de ese formulario y slug autorizado se considera justificado. Otros noindex permanecen por revisar. El recuento cubre el filtro completo, no solo el bloque visible. Si no puede verificarse el total de exclusiones, se indica que no está disponible. Se mantienen los avisos originales, la paginación y la autenticación; no se modifican etiquetas de indexación ni se inician rastreos. Los nuevos desguaces requieren revisar la lista autorizada.
