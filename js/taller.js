@@ -285,8 +285,14 @@
             : "Consulta otros talleres publicados en la provincia.";
         enlaces.replaceChildren();
 
-        if (taller.ciudad) enlaces.appendChild(crearAccion("boton", urlMunicipio(taller, contexto), `Ver talleres en ${taller.ciudad}`, false));
-        if (taller.provincia) enlaces.appendChild(crearAccion("boton boton-claro", urlProvincia(taller.provincia, contexto), `Ver talleres en ${taller.provincia}`, false));
+        if (taller.ciudad) {
+            const url = urlMunicipio(taller, contexto);
+            enlaces.appendChild(crearAccion("boton", url, url.endsWith("/municipios/valencia-46250.html") ? "Valencia Capital" : `Ver talleres en ${taller.ciudad}`, false));
+        }
+        if (taller.provincia) {
+            const url = urlProvincia(taller.provincia, contexto);
+            enlaces.appendChild(crearAccion("boton boton-claro", url, url.endsWith("/provincias/valencia.html") ? "Provincia Valencia" : `Ver talleres en ${taller.provincia}`, false));
+        }
         seccion.hidden = false;
     }
 
