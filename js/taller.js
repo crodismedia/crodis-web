@@ -287,11 +287,11 @@
 
         if (taller.ciudad) {
             const url = urlMunicipio(taller, contexto);
-            enlaces.appendChild(crearAccion("boton", url, url.endsWith("/municipios/valencia-46250.html") ? "Valencia Capital" : `Ver talleres en ${taller.ciudad}`, false));
+            enlaces.appendChild(crearAccion("boton", url, url.endsWith("/municipios/valencia-46250.html") ? "Valencia Capital" : (/(?:\/municipios\/(?:alacant-alicante|alicante|alacant)-03014\.html)$/.test(url) || /^(?:alicante|alacant|alacant\/alicante|alicante\/alacant)$/i.test(taller.ciudad.trim())) ? "Alicante Capital" : `Ver talleres en ${taller.ciudad}`, false));
         }
         if (taller.provincia) {
             const url = urlProvincia(taller.provincia, contexto);
-            enlaces.appendChild(crearAccion("boton boton-claro", url, url.endsWith("/provincias/valencia.html") ? "Provincia Valencia" : `Ver talleres en ${taller.provincia}`, false));
+            enlaces.appendChild(crearAccion("boton boton-claro", url, url.endsWith("/provincias/valencia.html") ? "Provincia Valencia" : url.endsWith("/provincias/alicante.html") ? "Provincia Alicante" : `Ver talleres en ${taller.provincia}`, false));
         }
         seccion.hidden = false;
     }
