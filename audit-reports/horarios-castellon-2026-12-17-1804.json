@@ -1,0 +1,72 @@
+{
+  "fecha": "2026-12-17",
+  "actualizados": 0,
+  "pendientes": {
+    "Alicante": 141,
+    "Castellon": 80,
+    "Valencia": 260
+  },
+  "registros": [
+    {
+      "id": "57b46724-ab8f-45ef-8610-9d01353d0c5b",
+      "nombre": "Electroinyección Garbi Altura",
+      "telefono": "964146230",
+      "motivo": "Identidad confirmada; sin horario. No usar la sede de Castellón de la Plana.",
+      "fuentes": [
+        "https://carfy.es/talleres/castellon/altura/electroinyecion-garbi-s-l-6487",
+        "https://www.paginasamarillas.es/f/altura/electroinyecion-garbi-s-l-_221981236_000000001.html"
+      ],
+      "horario": null,
+      "estado": "consulta propietario; no repetir sin evidencia nueva"
+    },
+    {
+      "id": "3b176c6b-a44a-4668-81bc-f963202ec3ac",
+      "nombre": "Electromecánica Flich",
+      "telefono": "964672816",
+      "motivo": "Identidad confirmada; sin horario",
+      "fuentes": [
+        "https://carfy.es/talleres/castellon/nules/electromecanica-flich-6662",
+        "https://techmotor.es/talleres-flich/"
+      ],
+      "horario": null,
+      "estado": "consulta propietario; no repetir sin evidencia nueva"
+    },
+    {
+      "id": "9a7a6be3-ddb7-4fea-919d-e434418c9cdc",
+      "nombre": "Cristalbox Vinaroz",
+      "telefono": "666521167",
+      "motivo": "Identidad confirmada; horario local no publicado",
+      "fuentes": [
+        "https://www.artemek.com/vinaros/talleres",
+        "https://www.partoomaps.co/es/espana/vinaros",
+        "https://www.cristalbox.es/centros-cristalbox"
+      ],
+      "horario": null,
+      "estado": "consulta propietario; no repetir sin evidencia nueva"
+    },
+    {
+      "id": "6de18f25-4439-4dc3-a193-c01e1b55b474",
+      "nombre": "Auto Mecánica Clemente",
+      "telefono": "964207101",
+      "motivo": "Teléfono discrepante; sin horario",
+      "fuentes": [
+        "https://firmania.es/castellon-de-la-plana/auto-mecanica-clemente-209657"
+      ],
+      "horario": null,
+      "estado": "consulta propietario; no repetir sin evidencia nueva"
+    },
+    {
+      "id": "fd60a0a1-bfa3-445d-b25a-4b111efae1ce",
+      "nombre": "Auto Gica",
+      "telefono": "964601456",
+      "motivo": "Dirección coincidente; teléfono y horario no corroborados",
+      "fuentes": [
+        "https://empresite.eleconomista.es/Actividad/AUTO-GRUAS/localidad/ONDA-CASTELLON/",
+        "https://www.informa.es/directorio-empresas/T000_OTROS-SERVICIOS/Localidad_ONDA-CASTELLON.html"
+      ],
+      "horario": null,
+      "estado": "consulta propietario; no repetir sin evidencia nueva"
+    }
+  ],
+  "mensaje_no_enviado": "Buenos días, desde TallerMap queremos confirmar el horario de su taller de lunes a domingo, incluidos descansos de mediodía. ¿Podrían indicarnos el horario actual? Gracias."
+}
