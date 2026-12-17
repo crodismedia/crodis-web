@@ -28,6 +28,26 @@
     .v4-csv-row strong,.v4-csv-row small{display:block}.v4-csv-row small{color:#667085;margin-top:2px}
     @media(max-width:560px){.v4-csv-kpis{grid-template-columns:1fr 1fr}}
   </style>
+
+  <style>
+  #seoctl-panel{max-width:1450px;margin:12px auto;padding:16px;box-sizing:border-box;scroll-margin-top:90px}
+  #seoctl-panel>summary{cursor:pointer;font-size:1.13rem;font-weight:650}
+  .seoctl-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+  .seoctl-kpi{padding:10px;border:1px solid #d9e0e7;border-radius:10px;background:#fff;display:grid;gap:4px}
+  .seoctl-kpi strong{font-size:1.5rem;color:#172e49}.seoctl-kpi small,.seoctl-row-head small{color:#667085}
+  .seoctl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+  #seoctl-panel select,#seoctl-panel input,#seoctl-panel textarea{max-width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#172e49}
+  #seoctl-panel label{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  #seoctl-panel a{overflow-wrap:anywhere}
+  #seoctl-panel h3{margin:16px 0 6px}
+  #seoctl-panel .seoctl-row{border:1px solid #d9e0e7;border-radius:10px;padding:12px;display:grid;gap:6px;overflow-wrap:anywhere}
+  .seoctl-row p{margin:0;font-size:.86rem}.seoctl-row-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+  #seoctl-rows{display:grid;gap:8px;max-height:680px;overflow:auto}
+  #seoctl-comparison{overflow:auto}#seoctl-comparison table{border-collapse:collapse;width:100%;font-size:.86rem}#seoctl-comparison th,#seoctl-comparison td{padding:7px;border-bottom:1px solid #d9e0e7;text-align:left}
+  #seoctl-history{overflow-wrap:anywhere}#seoctl-history textarea{width:100%;box-sizing:border-box}
+  body:not([data-auth-state="ready"]) #seoctl-panel,body:not([data-auth-state="ready"]) #seoctl-open{display:none!important}
+  @media(max-width:600px){#seoctl-panel{margin:8px;padding:10px}.seoctl-kpis{grid-template-columns:1fr 1fr}.seoctl-actions>*{max-width:100%}}
+  </style>
 </head>
 <body data-auth-state="checking">
 <div id="v4-auth-check" class="v4-auth-check">Comprobando acceso de administración…</div>
@@ -38,6 +58,7 @@
     <a class="v4-btn v4-soft" href="admin-editor-v4-desguaces.html">Desguaces</a>
     <a class="v4-btn v4-soft" href="admin.html">Panel</a>
     <a class="v4-btn v4-soft" href="admin-editor.html">Editor actual</a>
+    <button id="seoctl-open" type="button" class="v4-btn v4-soft">Control SEO</button>
     <button id="v4-logout" class="v4-btn v4-soft" type="button">Cerrar sesión</button>
   </nav>
 </header>
@@ -51,6 +72,39 @@
     <button id="v4-install-close" class="v4-install-close" type="button" aria-label="Cerrar aviso">×</button>
   </div>
 </div>
+
+<details id="seoctl-panel" class="v4-card v4-pad">
+  <summary>Centro de control SEO · TallerMap</summary>
+  <p class="v4-csv-help">Registro permanente de incidencias en Supabase. Las comprobaciones HTTP no cambian fichas, redirecciones ni indexación. Las decisiones requieren evidencia. Las consultas de auditorías guardadas no inician rastreos.</p>
+  <p><strong>Referencia de Search Console · 14/12/2026:</strong> 4,98 mil indexadas · 727 errores 404 · 339 noindex · 4.072 canónicas alternativas · 103 rastreadas sin indexar. Estos recuentos son históricos, no una consulta en directo. Los registros de abajo corresponden a URL importadas o verificadas.</p>
+  <div id="seoctl-cards" class="seoctl-kpis"></div>
+  <div class="seoctl-actions"><button type="button" class="v4-btn v4-primary" id="seoctl-refresh">Actualizar registro</button><a class="v4-btn v4-soft" href="https://search.google.com/search-console/index?resource_id=sc-domain%3Atallermap.es" target="_blank" rel="noopener noreferrer">Abrir Search Console</a></div>
+  <h3>Importar informes de Search Console</h3>
+  <p>Exporta las URL de cada motivo como CSV y selecciona su categoría. No se sobrescriben las decisiones anteriores. Google puede limitar los ejemplos exportados; el registro no equivale al total del informe.</p>
+  <div class="seoctl-actions">
+    <label>Tipo <select id="seoctl-import-category"><option value="404">404</option><option value="noindex">Noindex</option><option value="canonical">Canónicas alternativas</option><option value="crawled">Rastreadas sin indexar</option></select></label>
+    <input id="seoctl-file" type="file" accept=".csv,text/csv,.tsv" aria-label="CSV de Search Console">
+    <button id="seoctl-import" type="button" class="v4-btn v4-primary">Importar CSV</button>
+  </div>
+  <h3>Auditoría y decisiones</h3>
+  <div class="seoctl-actions">
+    <label>Categoría <select id="seoctl-category"><option value="">Todas</option><option value="404">404</option><option value="noindex">Noindex</option><option value="canonical">Canónicas alternativas</option><option value="crawled">Rastreadas sin indexar</option><option value="openseo">OpenSEO</option></select></label>
+    <label>Estado <select id="seoctl-filter"><option value="">Todos</option><option value="reported">Notificada</option><option value="configured">Redirección configurada</option><option value="pending">Por investigar</option><option value="needs_google">Pendiente de Google</option><option value="resolved">Resuelta</option><option value="justified">Exclusión justificada</option><option value="inactive">Registro inactivo</option><option value="technical_ok">Técnicamente correcta</option><option value="error">Error de comprobación</option></select></label>
+    <input id="seoctl-search" placeholder="Buscar URL…" aria-label="Buscar URL">
+    <button id="seoctl-run" type="button" class="v4-btn v4-primary">Comprobar hasta 500</button>
+    <button id="seoctl-stop" type="button" class="v4-btn v4-soft" disabled>Parar</button>
+    <button id="seoctl-export" type="button" class="v4-btn v4-soft">Exportar selección</button>
+  </div>
+  <p>Se comprueban las URL más antiguas del filtro, en grupos de cuatro. Se guardan los resultados por grupo. Mantén abierto el Editor durante la comprobación. Los avisos OpenSEO se gestionan en la comparación de auditorías.</p>
+  <progress id="seoctl-progress" max="1" value="0" style="width:100%"></progress>
+  <p id="seoctl-status" class="v4-status" role="status" aria-live="polite">Pulsa Actualizar registro para cargar los datos.</p>
+  <div class="seoctl-actions"><button id="seoctl-prev" type="button" class="v4-btn v4-soft">Anterior</button><span id="seoctl-count"></span><button id="seoctl-next" type="button" class="v4-btn v4-soft">Siguiente</button></div>
+  <div id="seoctl-rows"></div><div id="seoctl-history"></div>
+  <h3>Comparación histórica de OpenSEO</h3>
+  <div class="seoctl-actions"><button type="button" class="v4-btn v4-primary" id="seoctl-audits">Consultar auditorías guardadas</button><label>Anterior <select id="seoctl-audit-old"></select></label><label>Nueva <select id="seoctl-audit-new"></select></label><button type="button" class="v4-btn v4-primary" id="seoctl-compare">Comparar</button><button type="button" class="v4-btn v4-soft" id="seoctl-register">Registrar nuevas incidencias</button><button type="button" class="v4-btn v4-soft" id="seoctl-compare-export">Exportar comparación</button></div>
+  <p id="seoctl-audit-state"></p><div id="seoctl-comparison"></div>
+</details>
+
 <main class="v4-wrap">
   <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0;">Editor V4 de talleres</h1>
   <aside class="v4-card v4-pad">
@@ -260,5 +314,6 @@ $('stop').onclick=()=>{stop=true};$('export').onclick=()=>{const fields=['url','
 })();
 </script>
 <script src="../js/admin-openseo.js?v=20261217-4" defer></script>
+<script type="module" src="../js/admin-seo-control.js?v=20261217-1"></script>
 </body>
 </html>
