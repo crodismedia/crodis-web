@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-17",
+  "actualizados": 0,
+  "pendientes": {
+    "Alicante": 141,
+    "Castellon": 80,
+    "Valencia": 260
+  },
+  "candidatos": [
+    {
+      "id": "e6359952-cf99-4a93-9884-4ec63c99f0ad",
+      "nombre": "Auto Rafa",
+      "motivo": "Identidad coincide; horarios contradictorios",
+      "horarios_candidatos": [
+        "L-V 08:00-13:30 y 16:00-19:30; S-D cerrado",
+        "L-V 08:00-13:00; S-D cerrado"
+      ],
+      "fuentes": [
+        "https://es.gowork.com/autorafa-torreblanca/",
+        "https://map24.es/taller-de-reparacion-de-automoviles/valencian-community/205238",
+        "https://carfy.es/talleres/castellon/torreblanca/auto-rafa-6700"
+      ]
+    },
+    {
+      "id": "42e430a8-1bb5-475f-a03e-a53e646ff018",
+      "nombre": "Autowerk",
+      "motivo": "Identidad coincide; horario no publicado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/borriana-burriana/autowerk_021126438_000000001.html",
+        "https://www.cylex.es/burriana/talleres-autowerk-12086159.html"
+      ]
+    },
+    {
+      "id": "39594686-1982-432b-99ec-898ee9cb679a",
+      "nombre": "Chapí Onda",
+      "motivo": "Identidad coincide; horario semanal no publicado",
+      "fuentes": [
+        "https://www.cylex.es/onda/chap%C3%AD-onda-13368059.html",
+        "https://tallerjoancarles.es/chapi-onda-taller-mecanico-en-monteblanco-castellon/"
+      ]
+    }
+  ],
+  "mensaje_propietario": "Buenos días. Desde TallerMap queremos confirmar su horario semanal de taller, incluidos sábados y domingos. ¿Podrían indicarnos las horas de apertura y cierre de cada día? Gracias.",
+  "mensaje_enviado": false
+}
