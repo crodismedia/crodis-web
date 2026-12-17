@@ -19,6 +19,14 @@ export function publicPath(raw){
 }
 export function formSlug(raw){const u=normalizeURL(raw);if(!u)return null;const m=/^https:\/\/(?:www\.)?tallermap\.es\/solicitar-pieza\.html\?desguace=([a-z0-9-]+)$/.exec(u);return m&&approvedForms.has(m[1])?m[1]:null;}
 export function identity(raw){const u=normalizeURL(raw);if(!u)return null;const a=new URL(u);return a.pathname.replace(/\/$/,'')+a.search;}
+// Static fichas have an identity in the path; Vercel may retain legacy query parameters.
+export function sameResource(expected,actual){
+  if(!expected||!actual)return false;
+  if(identity(expected)===identity(actual))return true;
+  const e=normalizeURL(expected),a=normalizeURL(actual);if(!e||!a)return false;
+  const x=new URL(e),y=new URL(a);
+  return !x.search&&/^\/(?:talleres|desguace)\/[a-z0-9-]+\/?$/.test(x.pathname)&&x.pathname.replace(/\/$/,'')===y.pathname.replace(/\/$/,'');
+}
 export function parseCSV(raw){
   const s=String(raw).replace(/^\uFEFF/,'');
   const first=s.split(/\r?\n/)[0];const sep=first.includes(';')?';':first.includes('\t')?'\t':',';
@@ -58,7 +66,7 @@ export function classify(record,observation,target=null){
   }
   if(record.category==='404'){
     const expected=record.destination||record.url;
-    if(identity(canonical)===identity(final)&&identity(final)===identity(expected))return result('resolved','Página correcta por HTTP; Google puede conservar el 404 histórico.');
+    if(sameResource(canonical,final)&&sameResource(expected,final)&&sameResource(expected,canonical))return result('resolved','Página correcta por HTTP; Google puede conservar el 404 histórico.');
     return result('pending','HTTP 200 pero el destino no coincide con la identidad documentada.');
   }
   return result('technical_ok','Comprobación HTTP, no sustituye la auditoría OpenSEO.');
