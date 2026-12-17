@@ -45,17 +45,23 @@
       page = result.page; total = result.total; auditId = result.audit.id;
       const date = result.audit.completedAt ? new Date(result.audit.completedAt).toLocaleString('es-ES') : 'fecha no disponible';
       by('status').textContent = 'Auditoría guardada: ' + date + ' · ' + result.audit.pagesCrawled + ' páginas rastreadas · ' + total + ' incidencias del filtro · bloque ' + page;
+      const counts = result.classification;
+      if (counts && Number.isSafeInteger(counts.justified) && Number.isSafeInteger(counts.review) && counts.justified + counts.review === total) {
+        append(by('summary'),'strong','Por revisar: ' + counts.review + ' · Exclusiones noindex justificadas: ' + counts.justified + ' (total del filtro: ' + total + ')');
+      } else {
+        append(by('summary'),'p','Recuento de exclusiones justificadas no disponible para todo el filtro. Se conservan todos los avisos.');
+      }
       for (const s of result.summary) append(by('summary'),'p',(labels[s.severity] || s.severity) + ' · ' + s.title + ': ' + s.count);
       for (const issue of result.issues) {
         const row = document.createElement('div');
         row.className = 'v4-csv-row';
-        append(row,'strong',(labels[issue.severity] || issue.severity) + ' · ' + issue.title);
+        append(row,'strong',issue.justifiedNoindex === true ? 'Exclusión justificada · Noindex intencionado' : (labels[issue.severity] || issue.severity) + ' · ' + issue.title);
         const url = allowedURL(issue.url);
         if (url) {
           const a = append(row,'a',url);
           a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
         }
-        append(row,'small',issue.howToFix);
+        append(row,'small',issue.justifiedNoindex === true ? 'Formulario de solicitud de pieza asociado a una ficha pública verificada. Conservar noindex; no requiere corrección.' : issue.howToFix);
         by('results').append(row);
       }
       if (!result.issues.length) append(by('results'),'p','Sin incidencias en este filtro de la auditoría guardada.');
