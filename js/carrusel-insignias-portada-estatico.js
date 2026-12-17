@@ -10,40 +10,104 @@
   const botones=primera.querySelectorAll('.tm-marca-boton');
   if(botones.length<2)return;
 
-  /* Segunda copia exacta para el movimiento infinito. Sin solicitudes JSON. */
+  /* Mantener las marcas en HTML y duplicar solo para cerrar el ciclo. */
+  primera.querySelectorAll('img').forEach(img=>{img.loading='eager';img.draggable=false;});
   const copia=primera.cloneNode(true);
   copia.classList.add('tm-marcas-duplicado');
   copia.removeAttribute('role');
   copia.removeAttribute('aria-label');
   copia.setAttribute('aria-hidden','true');
-  copia.querySelectorAll('.tm-marca-boton').forEach(function(b){b.tabIndex=-1;});
-  copia.querySelectorAll('img').forEach(function(img){img.alt='';img.loading='lazy';});
+  copia.querySelectorAll('.tm-marca-boton').forEach(b=>{b.tabIndex=-1;});
   tira.appendChild(copia);
-  seccion.style.setProperty('--tm-marcas-inicio',(-Math.random()*185).toFixed(2)+'s');
-  seccion.classList.add('tm-marcas-listo');
+  seccion.classList.add('tm-marcas-nativo','tm-marcas-listo');
 
-
-  // El navegador detecta la insignia central sin medir toda la tira en cada fotograma.
-  const insignias=tira.querySelectorAll('.tm-marca-item');
-  let centro;
-  function observarCentro(){
-    if(centro)centro.disconnect();
-    const margen=Math.max(0,Math.floor(ventana.clientWidth/2)-1);
-    centro=new IntersectionObserver(entries=>{
-      for(const entry of entries){
-        entry.target.classList.toggle('tm-en-centro',entry.isIntersecting);
+  const items=Array.from(tira.querySelectorAll('.tm-marca-item'));
+  const reducido=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let ciclo=0,paso=0,base=0,ancho=0,central=null;
+  let posicion=ventana.scrollLeft,ultimo=0,esperar=0,propio=posicion;
+  let visible=true,tocando=false,raton=null,suprimirHasta=0,frame=0;
+  const velocidad=28; // pixeles por segundo, independiente del tamaño de pantalla
+  function destacar(){
+    if(!paso)return;
+    const indice=Math.max(0,Math.min(items.length-1,Math.round((ventana.scrollLeft+ancho/2-base)/paso)));
+    const nuevo=items[indice];
+    if(nuevo!==central){
+      if(central)central.classList.remove('tm-en-centro');
+      central=nuevo;
+      if(central)central.classList.add('tm-en-centro');
+    }
+  }
+  function medir(){
+    ciclo=primera.getBoundingClientRect().width;
+    ancho=ventana.clientWidth;
+    paso=items[1].getBoundingClientRect().left-items[0].getBoundingClientRect().left;
+    base=items[0].getBoundingClientRect().left-ventana.getBoundingClientRect().left+ventana.scrollLeft+items[0].getBoundingClientRect().width/2;
+    posicion=propio=ventana.scrollLeft;
+    destacar();
+  }
+  function pausa(ms=1500){esperar=performance.now()+ms;ultimo=0;}
+  function mover(x){
+    ventana.scrollLeft=x;
+    propio=ventana.scrollLeft;
+    destacar();
+  }
+  function tick(t){
+    frame=0;
+    if(document.hidden||!visible||reducido.matches)return;
+    const dt=ultimo?Math.min(t-ultimo,64)/1000:0;
+    ultimo=t;
+    const enfocado=ventana.contains(document.activeElement)&&document.activeElement.matches(':focus-visible');
+    if(ciclo>ancho&&!tocando&&!raton&&!enfocado&&t>=esperar&&!seccion.classList.contains('tm-marcas-ampliando')){
+      if(Math.abs(ventana.scrollLeft-propio)>1){posicion=ventana.scrollLeft;pausa();}
+      else{
+        posicion+=velocidad*dt;
+        if(posicion>=ciclo)posicion%=ciclo;
+        mover(posicion);
       }
-    },{root:ventana,rootMargin:'0px -'+margen+'px'});
-    insignias.forEach(item=>centro.observe(item));
+    }else{posicion=ventana.scrollLeft;}
+    frame=requestAnimationFrame(tick);
   }
-  if('IntersectionObserver' in window){
-    if('ResizeObserver' in window)new ResizeObserver(observarCentro).observe(ventana);
-    else {observarCentro();window.addEventListener('resize',observarCentro);}
-    new IntersectionObserver(([entry])=>{
-      if(entry.isIntersecting)tira.style.removeProperty('animation-play-state');
-      else tira.style.animationPlayState='paused';
-    }).observe(seccion);
+  function activar(){
+    if(!frame&&!document.hidden&&visible&&!reducido.matches){ultimo=0;frame=requestAnimationFrame(tick);}
   }
+  ventana.addEventListener('scroll',()=>{
+    if(Math.abs(ventana.scrollLeft-propio)>1){posicion=propio=ventana.scrollLeft;pausa();}
+    destacar();
+  },{passive:true});
+  ventana.addEventListener('touchstart',()=>{tocando=true;pausa();},{passive:true});
+  function finToque(e){if(!e.touches.length){tocando=false;pausa();}}
+  ventana.addEventListener('touchend',finToque,{passive:true});
+  ventana.addEventListener('touchcancel',finToque,{passive:true});
+  ventana.addEventListener('wheel',()=>pausa(),{passive:true});
+  ventana.addEventListener('pointerdown',e=>{
+    if(e.pointerType!=='mouse'||e.button!==0)return;
+    raton={id:e.pointerId,x:e.clientX,scroll:ventana.scrollLeft,arrastre:false};
+    pausa();
+  });
+  ventana.addEventListener('pointermove',e=>{
+    if(!raton||e.pointerId!==raton.id)return;
+    const dx=e.clientX-raton.x;
+    if(!raton.arrastre&&Math.abs(dx)<6)return;
+    if(!raton.arrastre){raton.arrastre=true;ventana.setPointerCapture(e.pointerId);}
+    e.preventDefault();mover(raton.scroll-dx);
+  });
+  function finRaton(e){
+    if(!raton||e.pointerId!==raton.id)return;
+    if(raton.arrastre)suprimirHasta=performance.now()+350;
+    raton=null;pausa();
+  }
+  window.addEventListener('pointerup',finRaton);
+  window.addEventListener('pointercancel',finRaton);
+  ventana.addEventListener('lostpointercapture',finRaton);
+  ventana.addEventListener('dragstart',e=>e.preventDefault());
+  if('ResizeObserver' in window)new ResizeObserver(medir).observe(ventana);
+  else window.addEventListener('resize',medir);
+  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;activar();}).observe(seccion);
+  document.addEventListener('visibilitychange',()=>{ultimo=0;activar();});
+  function cambioMovimiento(){medir();activar();}
+  if(reducido.addEventListener)reducido.addEventListener('change',cambioMovimiento);
+  else if(reducido.addListener)reducido.addListener(cambioMovimiento);
+  medir();activar();
 
   const overlay=document.createElement('div');
   overlay.className='tm-logo-overlay';
@@ -98,6 +162,7 @@
   }
 
   ventana.addEventListener('click',function(evento){
+    if(performance.now()<suprimirHasta){evento.preventDefault();return;}
     const boton=evento.target.closest('.tm-marca-boton');
     if(boton&&ventana.contains(boton))abrir(boton);
   });
