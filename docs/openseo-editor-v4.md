@@ -1,5 +1,5 @@
 # OpenSEO en Editor V4
-Integración de solo lectura. El navegador envía únicamente su sesión administrativa de Supabase a /api/openseo-audit. El servidor comprueba es_administrador antes de llamar a OpenSEO.
+Integración de solo lectura. El navegador envía únicamente su sesión administrativa de Supabase a /api/seo-audit (source: openseo). El servidor comprueba es_administrador antes de llamar a OpenSEO.
 
 ## Activación
 1. En https://app.openseo.so/settings crear una clave API/MCP. No reutilizar ni compartir el token de ChatGPT.
@@ -11,3 +11,5 @@ Integración de solo lectura. El navegador envía únicamente su sesión adminis
 Servidor documentado: https://www.openseo.so/docs/mcp. Solo se permite list_site_audits y get_audit_issues; no se inician auditorías ni se solicitan operaciones con créditos. Se consulta la última auditoría completada y se fija su ID para paginar. Los datos pueden estar desactualizados. Las etiquetas noindex y canonical no se modifican. Las correcciones requieren revisión independiente.
 
 Pendiente de prueba real con una clave propia de Vercel. No hay sincronización programada ni publicación automática de arreglos.
+
+Se reutiliza la función SEO existente; el auxiliar en lib/ conserva su propia comprobación administrativa adicional.

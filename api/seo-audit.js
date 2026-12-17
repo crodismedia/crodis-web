@@ -1,3 +1,4 @@
+import openSEOHandler from '../lib/openseo-audit.js';
 import { createRequire } from 'node:module';
 
 export const config = { maxDuration: 60 };
@@ -41,6 +42,8 @@ export default async function handler(request, response) {
   try {
     const auth = await requireAdmin(request);
     if (!auth.ok) return response.status(auth.status).json({ error: auth.error });
+
+    if (request.body?.source === 'openseo') return await openSEOHandler(request, response);
 
     const auditor = new GlobalSEOAuditor(process.cwd());
     const result = auditor.audit();

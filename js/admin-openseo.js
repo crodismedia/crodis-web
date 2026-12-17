@@ -32,10 +32,10 @@
     try {
       const {data, error} = await window.supabaseClient.auth.getSession();
       if (error || !data?.session?.access_token) throw Error('Sesión administrativa no disponible.');
-      const r = await fetch('/api/openseo-audit', {
+      const r = await fetch('/api/seo-audit', {
         method:'POST', cache:'no-store',
         headers:{Authorization:'Bearer ' + data.session.access_token,'Content-Type':'application/json'},
-        body:JSON.stringify({page:target, severity:severity.value, auditId})
+        body:JSON.stringify({source:'openseo',page:target, severity:severity.value, auditId})
       });
       const result = await r.json();
       if (!r.ok) throw Error(result.error || 'No se pudo consultar OpenSEO.');
