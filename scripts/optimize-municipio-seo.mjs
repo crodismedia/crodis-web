@@ -349,6 +349,9 @@ normalizeWorkshopStructuredData();
 
 
 function improveWorkshopPage(html){
+  const hasHours=/<dl\b[^>]*\btaller-horario-visible\b[^>]*>(?:(?!<\/dl>)[\s\S])*?\d{1,2}:\d{2}/i.test(html);
+  const label=hasHours?"Ver horario de atención":"Horario sin confirmar";
+  const fallback=hasHours?'<a href="#taller-foto" style="color:inherit">'+label+'</a>':label;
   const locate=(id)=>{
     const re=new RegExp("<div\\b[^>]*\\bid\\s*=\\s*[\"']"+id+"[\"'][^>]*>","gi");
     const matches=[...html.matchAll(re)];
@@ -364,19 +367,19 @@ function improveWorkshopPage(html){
     return null;
   };
   if(html.includes('id="tm-horario-estado"')){
-    const next=html.replace(/(\/js\/tm-horario-estado\.js)\?v=[^"']*/g,"$1?v=20261215-2");
+    const next=html.replace(/(<p\b[^>]*id="tm-horario-estado"[^>]*>)Horario sin confirmar(<\/p>)/i,"$1"+fallback+"$2").replace(/(\/js\/tm-horario-estado\.js)\?v=[^"']*/g,"$1?v=20261217-3");
     return {html:next,kind:next===html?"existing":"updated"};
   }
   const photo=locate("taller-foto"),actions=locate("taller-acciones");
   if(!photo||!actions||!/<\/body\s*>/i.test(html)||!/<article\b[^>]*\bid\s*=\s*["']ficha-taller["']/i.test(html))return {html,kind:"unsupported"};
-  const badge='<p id="tm-horario-estado" role="status" style="display:inline-block;margin:8px 0 2px;padding:7px 12px;border-radius:20px;font-size:0.9rem;font-weight:650;background:#edf0f3;color:#344054">Horario sin confirmar</p>\n';
+  const badge='<p id="tm-horario-estado" role="status" style="display:inline-block;margin:8px 0 2px;padding:7px 12px;border-radius:20px;font-size:0.9rem;font-weight:650;background:#edf0f3;color:#344054">'+fallback+'</p>\n';
   let out=html;
   if(actions.start>photo.start){
     out=html.slice(0,photo.start)+badge+actions.block+"\n"+html.slice(photo.start,actions.start)+html.slice(actions.end);
   }else{
     out=html.slice(0,actions.start)+badge+html.slice(actions.start);
   }
-  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261215-2"></script>\n</body>');
+  out=out.replace(/<\/body\s*>/i,'<script defer src="/js/tm-horario-estado.js?v=20261217-3"></script>\n</body>');
   return {html:out,kind:"updated"};
 }
 function workshopStatus(){
@@ -405,7 +408,7 @@ function workshopStatus(){
     }
     schedule.set(day,intervals);
   }
-  if(!valid||schedule.size!==7){badge.textContent="Horario sin confirmar";return;}
+  if(!valid||schedule.size!==7)return;
   // Fiestas laborales comunes a toda la Comunitat Valenciana (no incluye fiestas locales).
   // Navidad de 2026: BOE-A-2025-21667. Calendario 2027: BOE-A-2026-21254.
   const holidays=new Set([
@@ -521,11 +524,12 @@ function workshopStatus(){
 function buildWorkshopExperience(){
  const root=process.cwd();
  const urls=[...fs.readFileSync(path.join(root,"sitemap-talleres.xml"),"utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
- const stats={updated:0,existing:0,unsupported:0},pending=[],unsupported=[];
+ const stats={updated:0,existing:0,unsupported:0,withTime:0},pending=[],unsupported=[];
  for(const url of urls){
   const file=path.join(root,new URL(url).pathname.slice(1),"index.html");
   const html=fs.readFileSync(file,"utf8"),result=improveWorkshopPage(html);
   stats[result.kind]++;
+  if(result.html.includes("Ver horario de atención"))stats.withTime++;
   if(result.kind==="unsupported"){if(unsupported.length<10)unsupported.push(url);continue;}
   if(improveWorkshopPage(result.html).html!==result.html)throw Error("Non-idempotent workshop experience "+url);
   if(result.html!==html)pending.push({file,html:result.html});

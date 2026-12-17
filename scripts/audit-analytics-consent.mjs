@@ -98,6 +98,9 @@ for(const file of files.sort()){
   else problems.push(rel+': consent loader count invalid');
   next=next.replace(/(<script\b[^>]*\bsrc\s*=\s*["'])(?:\/|(?:\.\.\/)*)js\/reclamacion-link\.js(?:\?[^"']*)?(["'][^>]*>)/gi,'$1/js/reclamacion-link.js?v='+version+'$2');
  }
+ if(/^(?:talleres|municipios|provincias|servicios)\//.test(rel)){
+  next=next.replace(/,,(?=\s*\d{5}\b)/g,',').replace(/%2C%2C(?=(?:%20|\+)*\d{5}\b)/gi,'%2C');
+ }
  for(const issue of issues(next))problems.push(rel+': '+issue);
  if(next!==h)changes.push({file,next});
 }
