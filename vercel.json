@@ -3,6 +3,11 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/talleres/casanova-miralles-carlos-vinaros-ddfe49c3",
+      "destination": "/talleres/autotrac-vinaros-vinaros-1fa25475",
+      "permanent": true
+    },
+    {
       "source": "/talleres/taller-mecanico-pascual-glover-valencia-d0149a54",
       "destination": "/talleres/pascual-glover-s-c-valencia-597d2183",
       "permanent": true
