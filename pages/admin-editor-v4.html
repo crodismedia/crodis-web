@@ -90,7 +90,7 @@
 
     <section id="v4-openseo" class="v4-csv-import" aria-labelledby="v4-openseo-title">
       <h2 id="v4-openseo-title">OpenSEO · Incidencias externas</h2>
-      <p class="v4-csv-help">Consulta la última auditoría guardada de OpenSEO por bloques de 500. No inicia rastreos, no modifica fichas y no aplica cambios de indexación.</p>
+      <p class="v4-csv-help">Consulta la última auditoría guardada de OpenSEO por bloques de 500. Distingue las exclusiones noindex justificadas de los demás avisos por revisar. No inicia rastreos, no modifica fichas y no aplica cambios de indexación.</p>
       <div class="v4-actions">
         <button id="v4-openseo-sync" class="v4-btn v4-primary" type="button">Sincronizar OpenSEO</button>
         <label>Prioridad <select id="v4-openseo-severity"><option value="">Todas</option><option value="critical">Críticas</option><option value="warning">Advertencias</option><option value="info">Informativas</option></select></label>
@@ -259,6 +259,6 @@ $('run').onclick=async()=>{if(running||document.body.dataset.authState!=='ready'
 $('stop').onclick=()=>{stop=true};$('export').onclick=()=>{const fields=['url','date','status','final','canonical','robots','maps','issue','retry'];const quote=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv=[fields.join(','),...Object.values(rows).map(r=>fields.map(k=>quote(r[k])).join(','))].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='tallermap-auditoria.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};render();
 })();
 </script>
-<script src="../js/admin-openseo.js?v=20261217-3" defer></script>
+<script src="../js/admin-openseo.js?v=20261217-4" defer></script>
 </body>
 </html>
