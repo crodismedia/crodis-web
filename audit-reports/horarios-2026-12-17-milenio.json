@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-17",
+  "actualizados": [
+    {
+      "id": "00a2cff0-96a7-4588-8d5d-ed3b80f9db1f",
+      "nombre": "Talleres Milenio",
+      "horario": "Lunes a viernes 08:00–16:00; sábado y domingo cerrado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/rojales/talleres-milenio_019194216_000000001.html",
+        "https://www.cylex.es/ciudad-quesada/talleres-milenio-s-l--12429951.html",
+        "https://localitybiz.es/24292026/talleres-milenio-ciudad-quesada"
+      ],
+      "nota": "Horario de Páginas Amarillas; otras fuentes corroboran identidad, no horario."
+    }
+  ],
+  "descartados": []
+}
