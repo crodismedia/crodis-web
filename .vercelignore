@@ -7,6 +7,8 @@ scripts/*
 !scripts/optimize-municipio-seo.mjs
 !scripts/audit-analytics-consent.mjs
 !scripts/test-seo-control.mjs
+!scripts/build-vercel.sh
+!scripts/fix-valencia-context-buttons.mjs
 crodis-web-main
 *.csv
 *.xlsx
