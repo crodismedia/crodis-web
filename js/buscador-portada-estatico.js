@@ -293,69 +293,84 @@
   };
 
   const locateMunicipality = () => {
+    if (locationButton.disabled) return;
     if (!navigator.geolocation) {
       locationStatus.textContent = "Este navegador no permite obtener la ubicación.";
       return;
     }
-
     locationButton.disabled = true;
     locationButton.textContent = "Localizando…";
     locationStatus.textContent = "Buscando tu ubicación…";
-
-    navigator.geolocation.getCurrentPosition(async position => {
-      try {
-        const accuracy = Number(position.coords.accuracy);
-
-        if (!Number.isFinite(accuracy) || accuracy > 1000) {
-          locationStatus.textContent = "Tu ubicación es aproximada. Selecciona tu población o escribe el código postal.";
-          return;
-        }
-
-        const params = new URLSearchParams({
-          latitude: String(position.coords.latitude),
-          longitude: String(position.coords.longitude),
-          localityLanguage: "es"
-        });
-        const response = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?${params}`, {
-          headers: { Accept: "application/json" }
-        });
-        if (!response.ok) throw new Error("No se pudo identificar la población");
-        const place = await response.json();
-        const locality = String(place.locality || place.city || "").trim();
-        const postcode = String(place.postcode || "").match(/\b\d{5}\b/)?.[0] || "";
-        const candidates = locality ? exactMatching(locality) : [];
-        const postcodeCandidates = postcode ? exactMatching(postcode) : [];
-        const matches = candidates.length === 1 ? candidates : postcodeCandidates;
-
-        if (matches.length !== 1) {
-          if (locality) {
-            input.value = locality;
-            renderSuggestions(matching(locality));
-          }
-          throw new Error("La ubicación se obtuvo, pero no se pudo asociar a un único municipio de TallerMap");
-        }
-
-        input.value = matches[0].nombre;
-        input.dataset.rutaMunicipio = matches[0].ruta;
-        locationStatus.textContent = `Ubicación detectada: ${matches[0].nombre}.`;
-        setStatus(`Abriendo talleres de ${matches[0].nombre}.`);
-        window.location.assign(destination(matches[0]));
-      } catch (error) {
-        console.error("Ubicación TallerMap:", error);
-        locationStatus.textContent = "No se pudo identificar tu municipio. Puedes escribir la población o el código postal.";
-      } finally {
-        locationButton.disabled = false;
-        locationButton.textContent = "Usar mi ubicación";
-      }
-    }, () => {
+    const finish = () => {
       locationButton.disabled = false;
       locationButton.textContent = "Usar mi ubicación";
-      locationStatus.textContent = "No se pudo obtener tu ubicación. Revisa el permiso de ubicación del navegador.";
-    }, {
-      enableHighAccuracy: true,
-      timeout: 15000,
-      maximumAge: 60000
-    });
+    };
+    const resolvePosition = async position => {
+      let timer;
+      try {
+        const { latitude, longitude, accuracy } = position.coords;
+        if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) throw new Error("Coordenadas no válidas");
+        const approximate = !Number.isFinite(accuracy) || accuracy > 1000;
+        locationStatus.textContent = "Identificando tu población…";
+        const params = new URLSearchParams({latitude: String(latitude), longitude: String(longitude), localityLanguage: "es"});
+        const controller = new AbortController();
+        timer = setTimeout(() => controller.abort(), 12000);
+        const response = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?${params}`, {headers: {Accept: "application/json"}, signal: controller.signal});
+        if (!response.ok) throw new Error("No se pudo identificar la población");
+        const place = await response.json();
+        if (place.countryCode && String(place.countryCode).toUpperCase() !== "ES") {
+          locationStatus.textContent = "Tu ubicación está fuera de la zona de cobertura de TallerMap.";
+          return;
+        }
+        const names = [place.locality, place.city].map(value => String(value || "").trim()).filter(Boolean);
+        const postcode = String(place.postcode || "").match(/\b\d{5}\b/)?.[0] || "";
+        const localMatches = names.length ? exactMatching(names[0]) : [];
+        const cityMatches = names.length > 1 ? exactMatching(names[1]) : [];
+        const postalMatches = postcode ? exactMatching(postcode) : [];
+        const unique = items => items.length === 1 ? items[0] : null;
+        const intersection = items => items.filter(item => postalMatches.some(postal => postal.ruta === item.ruta));
+        const item = unique(intersection(localMatches)) || unique(intersection(cityMatches)) || unique(localMatches) || unique(postalMatches) || unique(cityMatches);
+        if (!item) {
+          if (names.length) {
+            input.value = names[0];
+            delete input.dataset.rutaMunicipio;
+            renderSuggestions(matching(names[0]));
+          }
+          throw new Error("No se pudo asociar la ubicación a un municipio");
+        }
+        const conflictingPostcode = postalMatches.length > 0 && !postalMatches.some(postal => postal.ruta === item.ruta);
+        input.value = item.nombre;
+        input.dataset.rutaMunicipio = item.ruta;
+        closeSuggestions();
+        if (approximate || conflictingPostcode) {
+          locationStatus.textContent = `Ubicación aproximada: ${item.nombre}. Confirma pulsando Buscar talleres.`;
+          setStatus(`Población sugerida: ${item.nombre}.`);
+          return;
+        }
+        locationStatus.textContent = `Ubicación detectada: ${item.nombre}.`;
+        setStatus(`Abriendo talleres de ${item.nombre}.`);
+        window.location.assign(destination(item));
+      } catch (error) {
+        locationStatus.textContent = "No se pudo identificar tu municipio. Vuelve a intentarlo o escribe la población o el código postal.";
+      } finally {
+        if (timer !== undefined) clearTimeout(timer);
+        finish();
+      }
+    };
+    const onError = error => {
+      finish();
+      locationStatus.textContent = error?.code === 1
+        ? "Permiso de ubicación denegado. Actívalo en los ajustes del navegador."
+        : "No se pudo obtener tu ubicación. Activa la ubicación del dispositivo y vuelve a intentarlo.";
+    };
+    try {
+      navigator.geolocation.getCurrentPosition(resolvePosition, error => {
+        if (error?.code === 1) return onError(error);
+        try {
+          navigator.geolocation.getCurrentPosition(resolvePosition, onError, {enableHighAccuracy: false, timeout: 10000, maximumAge: 60000});
+        } catch (retryError) { onError(retryError); }
+      }, {enableHighAccuracy: true, timeout: 15000, maximumAge: 0});
+    } catch (error) { onError(error); }
   };
 
   locationButton.addEventListener("click", locateMunicipality);
