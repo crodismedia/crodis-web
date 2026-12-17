@@ -23,36 +23,27 @@
   seccion.classList.add('tm-marcas-listo');
 
 
-  /* Luz ligada a la distancia al centro visible; solo mientras el banner se ve. */
-  const insignias=Array.from(tira.querySelectorAll('.tm-marca-item'));
-  let luzFrame=0;
-  let luzVisible=false;
-  let luzUltimo=0;
-  function actualizarLuz(ahora){
-    luzFrame=0;
-    if(!luzVisible||document.hidden)return;
-    if(ahora-luzUltimo>=50){
-      luzUltimo=ahora;
-      const rect=ventana.getBoundingClientRect();
-      const centro=rect.left+rect.width/2;
-      const radio=90;
-      const niveles=insignias.map(function(item){
-        const r=item.getBoundingClientRect();
-        return Math.max(0,1-Math.abs(r.left+r.width/2-centro)/radio);
-      });
-      insignias.forEach(function(item,i){item.style.setProperty('--tm-luz-centro',niveles[i].toFixed(3));});
-    }
-    luzFrame=requestAnimationFrame(actualizarLuz);
+  // El navegador detecta la insignia central sin medir toda la tira en cada fotograma.
+  const insignias=tira.querySelectorAll('.tm-marca-item');
+  let centro;
+  function observarCentro(){
+    if(centro)centro.disconnect();
+    const margen=Math.max(0,Math.floor(ventana.clientWidth/2)-1);
+    centro=new IntersectionObserver(entries=>{
+      for(const entry of entries){
+        entry.target.classList.toggle('tm-en-centro',entry.isIntersecting);
+      }
+    },{root:ventana,rootMargin:'0px -'+margen+'px'});
+    insignias.forEach(item=>centro.observe(item));
   }
-  function iniciarLuz(){if(luzVisible&&!document.hidden&&!luzFrame)luzFrame=requestAnimationFrame(actualizarLuz);}
   if('IntersectionObserver' in window){
-    const observador=new IntersectionObserver(function(entries){
-      luzVisible=entries[0].isIntersecting;
-      if(luzVisible)iniciarLuz();else if(luzFrame){cancelAnimationFrame(luzFrame);luzFrame=0;}
-    });
-    observador.observe(seccion);
-  }else{luzVisible=true;iniciarLuz();}
-  document.addEventListener('visibilitychange',iniciarLuz);
+    if('ResizeObserver' in window)new ResizeObserver(observarCentro).observe(ventana);
+    else {observarCentro();window.addEventListener('resize',observarCentro);}
+    new IntersectionObserver(([entry])=>{
+      if(entry.isIntersecting)tira.style.removeProperty('animation-play-state');
+      else tira.style.animationPlayState='paused';
+    }).observe(seccion);
+  }
 
   const overlay=document.createElement('div');
   overlay.className='tm-logo-overlay';

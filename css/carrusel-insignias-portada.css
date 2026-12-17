@@ -282,3 +282,14 @@ opacity:var(--tm-luz-centro,0);pointer-events:none;
 }
 body.tm-fondo-azul .tm-marcas .tm-marcas-ventana{padding-bottom:34px}
 @media(max-width:600px){body.tm-fondo-azul .tm-marcas .tm-marcas-ventana{padding-bottom:30px}}
+
+.tm-marcas .tm-marca-item.tm-en-centro{--tm-luz-centro:1}
+@media (prefers-reduced-motion:no-preference){
+ .tm-marcas .tm-marca-item figcaption,.tm-marcas .tm-marca-sello::after{transition:opacity .4s}
+ .tm-marcas .tm-marca-sello img{transition:filter .4s}
+}
+@media(max-width:750px){
+ body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) .tm-marca-sello img{filter:none!important}
+ body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) [aria-label="Ampliar insignia de Peugeot"] .tm-marca-sello img{filter:brightness(0) invert(1)!important}
+ body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) .tm-marca-sello{-webkit-box-reflect:none}
+}

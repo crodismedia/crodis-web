@@ -543,6 +543,33 @@ function buildWorkshopExperience(){
 buildWorkshopExperience();
 
 // Targeted CTR optimization, GSC 2026-09-15 to 2026-12-14.
+const localSearchDetails={
+  "https://www.tallermap.es/talleres/aurgi-alicante-alicante-8efce4f1": [
+    "Aurgi Alicante | Teléfono y cómo llegar · Av. Novelda",
+    "Localiza Aurgi Alicante en la avenida de Novelda, 167. Consulta el teléfono y abre la ruta en el mapa para llegar al taller.",
+    "Novelda"
+  ],
+  "https://www.tallermap.es/talleres/norauto-sagunto-sagunt-5da9b345": [
+    "Norauto Sagunto en Vidanova Parc | Horario y teléfono",
+    "Consulta el horario de Norauto Sagunto en el parque comercial Vidanova Parc. Llama al taller o abre la ruta hasta la avenida de les Moreres.",
+    "Vidanova"
+  ],
+  "https://www.tallermap.es/talleres/norauto-aldaia-aldaia-8af1ca0e": [
+    "Norauto Bonaire en Aldaia | Horario y teléfono",
+    "Encuentra Norauto en el centro comercial Bonaire de Aldaia, junto a la A-3, salida 245. Consulta el horario, llama al taller o abre la ruta.",
+    "Bonaire"
+  ],
+  "https://www.tallermap.es/talleres/norauto-castellon-vinaros-vinaros-8646ff72": [
+    "Norauto Vinaroz (Vinaròs) | Horario y teléfono",
+    "Consulta el horario y el teléfono de Norauto Vinaròs en el parque comercial Portal Mediterráneo. Cómo llegar por la N-340, km 1049.",
+    "Portal Mediterráneo"
+  ],
+  "https://www.tallermap.es/talleres/norauto-la-pobla-de-vallbona-la-pobla-de-vallbona-89a0785e": [
+    "Norauto La Pobla de Vallbona | Horario y teléfono",
+    "Encuentra Norauto La Pobla de Vallbona en el centro comercial El Osito. Consulta el horario, llama o abre la ruta por la carretera de Ademuz, salida 17A.",
+    "El Osito"
+  ]
+};
 function improveTargetedSnippet(html,url){
  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
  const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){let n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
@@ -585,6 +612,10 @@ function improveTargetedSnippet(html,url){
   title=[`${identity} | ${info} | TallerMap`,`${identity} | ${info}`,`${identity} | TallerMap`,`${name} | TallerMap`].find(s=>s.length<=68)??`${identity} | TallerMap`;
   const contact=hours&&phone?"Consulta horario, teléfono y cómo llegar.":phone?"Consulta teléfono, dirección y cómo llegar.":hours?"Consulta horario, dirección y cómo llegar.":"Consulta servicios, dirección y cómo llegar.";
   desc=[`${identity}. ${top.length?top.join(" y ").replace(/^./,c=>c.toUpperCase())+". ":""}${contact} Ficha en TallerMap.`,`${identity}. ${contact} TallerMap.`,`${name} en ${town}. ${contact}`].find(s=>s.length<=160)??`${identity}. ${contact}`;
+ }
+ const local=localSearchDetails[url];
+ if(local&&html.includes(local[2])&&html.includes("tel:")&&(!local[0].includes("Horario")||html.includes("taller-horario-visible"))){
+  [title,desc]=local;
  }
  if(!title||!desc||desc.length>180)throw Error("Invalid snippet length");
  let titles=0,descs=0;
@@ -2013,3 +2044,29 @@ function applyVerifiedSitemapLastmod() {
   console.log('VERIFIED SITEMAP LASTMOD '+JSON.stringify({verified:eligible.size,dated:dated.size,entries,stale,notListed:eligible.size-matched.size}));
 }
 applyVerifiedSitemapLastmod();
+
+// La portada usa las hojas originales como fuente. No se toca el CSS compartido.
+function inlineHomeStyles(){
+ const file=path.join(process.cwd(),"index.html");
+ let html=fs.readFileSync(file,"utf8");
+ const before=html.length;
+ for(const name of ["estilo","cookie-consent","fondo-portada-9x16","carrusel-insignias-portada"]){
+  const link=new RegExp('<link rel="stylesheet" href="/?css/'+name+'\\.css(?:\\?[^"]*)?">');
+  if(!link.test(html))continue;
+  let css=fs.readFileSync(path.join(process.cwd(),"css",name+".css"),"utf8");
+  if(name==="estilo"){
+   // Omitir los bloques de otras páginas en el inicio.
+   for(const [from,to] of [[".hero-visual {",".seccion {"],["/* Solicitud de alta de taller */",".mensaje-talleres {"],["/* Administración */","/* Favicon utilizado"],["/* Reloj digital debajo",".campo-sugerencias {"]]){
+    const start=css.indexOf("\n"+from),end=css.indexOf("\n"+to,start+1);
+    if(start>=0&&end>start)css=css.slice(0,start)+css.slice(end);
+   }
+  }
+  if(/<\/style|@import|url\(\s*["']?(?!["'/]|data:|https?:)[a-z.]/i.test(css))continue;
+  css=css.replace(/\/\*[\s\S]*?\*\//g,"").split("\n").map(line=>line.trim()).filter(Boolean).join(" ");
+  if(css.split("{").length!==css.split("}").length)throw Error("CSS incompleto "+name);
+  html=html.replace(link,()=>'<style data-source="'+name+'">'+css+'</style>');
+ }
+ if(!process.argv.includes("--dry-run"))fs.writeFileSync(file,html);
+ console.log("HOME CSS "+JSON.stringify({before,after:html.length}));
+}
+inlineHomeStyles();
