@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-18",
+  "actualizados": [
+    {
+      "id": "44622310-24d2-4032-9f42-cf3ecb58fe1f",
+      "nombre": "MC Motors",
+      "horario": "L–V 08:00–14:00 y 16:00–20:00; S 08:00–14:00; D cerrado",
+      "fuentes": [
+        "https://mcmotorsestivella.com/",
+        "https://saboritcb.es/mc-motors/",
+        "https://valencia-provincia.directorio-empresa.es/empresas/automocion-industria-auxiliar_13/43"
+      ],
+      "nota": "Teléfono oficial y dirección coinciden con Supabase; directorios muestran teléfonos distintos pero misma dirección exacta y horario coincidente; domingo explícito en directorios."
+    }
+  ],
+  "descartados": [
+    {
+      "id": "317f21b3-b2ef-46a0-a6fe-081e396b0961",
+      "nombre": "Talleres Andrés Cano Hernández",
+      "motivo": "Una fuente semanal completa, segunda solo confirma domingo; pendiente corroboración",
+      "fuentes": [
+        "https://saboritcb.es/talleres-andres-cano-hernandez/",
+        "https://www.autingo.es/taller-mecanico/valencia/torres-torres/cano-hernandez-andres?locale=es"
+      ],
+      "no_repetir_sin_evidencia_nueva": true,
+      "requiere_confirmacion": true
+    }
+  ],
+  "mensaje_no_enviado": "Buenos días, desde TallerMap queremos confirmar el horario semanal de su taller, incluidos sábados y domingos. ¿Podrían facilitárnoslo?"
+}
