@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-12-18",
+  "actualizados": [],
+  "pendientes": {
+    "Alicante": 141,
+    "Castellon": 80,
+    "Valencia": 260
+  },
+  "descartados": [
+    {
+      "id": "0987eaac-c003-40b1-be6f-828e00e16e8b",
+      "nombre": "Guzmán Albiol L.",
+      "motivo": "Sin resultado pertinente",
+      "fuentes": [],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "2ec30b13-5485-45f6-a279-73d778397905",
+      "nombre": "Hermanos Perea",
+      "motivo": "Horario parcial, teléfono no confirmado",
+      "fuentes": [
+        "https://www.autingo.es/taller-mecanico/alicante/hondon-de-las-nieves/hermanos-perea-c-b"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "89b21db7-7e77-4c92-a33c-9b1243fba8e2",
+      "nombre": "Geisman-Car",
+      "motivo": "Horario genérico de municipio, no específico",
+      "fuentes": [
+        "https://www.espainfo.com/montserrat-valencia/talleres"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "a1ed2101-2ed4-47ad-9ce9-c413f5561533",
+      "nombre": "Tres Joses",
+      "motivo": "Horario parcial y dirección registral distinta",
+      "fuentes": [
+        "https://www.autingo.es/taller-mecanico/valencia/foios/tres-joses-s-l?locale=es",
+        "https://www.einforma.com/informacion-empresa/tres-joses"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "d1086efa-0ff9-46f5-a0d6-06fa76471529",
+      "nombre": "Vicente Peña Martín",
+      "motivo": "Otros negocios en misma dirección; no atribuir horarios",
+      "fuentes": [
+        "https://www.autojam.es/directorio/ficha/28-ruedas-valencia-19391/",
+        "https://techmotor.es/taller-de-llantas-5-ruedas/"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "da74f47c-4e82-4547-a22c-c7ca383f1f57",
+      "nombre": "Tecnoseñoria",
+      "motivo": "Empresa activa en Sella, sin horario",
+      "fuentes": [
+        "https://www.iberinform.es/empresa/543255/tecnosenoria"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "dcf91d45-a4cd-4cdb-9346-1b6c657d536d",
+      "nombre": "Racing100 Factory",
+      "motivo": "Taller concertado, sin horario semanal",
+      "fuentes": [
+        "https://www.racing100.com/contacto/",
+        "https://www.paginasamarillas.es/f/cheste/racing100-factory_228797205_000000001.html"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    },
+    {
+      "id": "ee61304c-3bef-4ca2-ab5b-e025889315ac",
+      "nombre": "Ont-Boc Llunes",
+      "motivo": "Teléfono y dirección coinciden, sin horario",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/bocairent/ont-boc-llunes-sociedad-limitada_230296485_000000001.html"
+      ],
+      "requiere_confirmacion": true,
+      "no_repetir_sin_evidencia_nueva": true
+    }
+  ],
+  "mensaje": "Buenos días, desde TallerMap queremos confirmar el horario de atención del taller de lunes a domingo, incluidos descansos y días de cierre. ¿Podrían facilitárnoslo? Gracias.",
+  "mensaje_enviado": false
+}
