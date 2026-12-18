@@ -17,15 +17,27 @@ if (seen.has(undefined) || seen.size !== cards.length) throw new Error('Listado 
 const sitemap = fs.readFileSync('sitemap-talleres.xml', 'utf8');
 const eligible = new Set([...sitemap.matchAll(/<loc>https:\/\/www\.tallermap\.es\/talleres\/([a-z0-9-]+)<\/loc>/g)].map(x => x[1]));
 const pending = new Set([...approved.keys()].filter(x => !seen.has(x) && eligible.has(x) && fs.existsSync('talleres/' + x + '/index.html')));
+const phoneFix = 'hyundai-koryo-car-ontinyent-ontinyent-78af5359';
+const repairPhone = eligible.has(phoneFix) && cards.some(c => slugOf(c) === phoneFix && !c.includes('href="tel:'));
 const sources = new Map();
-if (pending.size) for (const name of fs.readdirSync('municipios')) {
+if (pending.size || repairPhone) for (const name of fs.readdirSync('municipios')) {
   if (!name.endsWith('.html')) continue;
   const town = fs.readFileSync('municipios/' + name, 'utf8');
   for (const match of town.matchAll(/<article class="taller-card"[^>]* data-taller-slug="([a-z0-9-]+)"[^>]*>[\s\S]*?<\/article>/g)) {
-    if (!pending.has(match[1])) continue;
+    if (!pending.has(match[1]) && !(repairPhone && match[1] === phoneFix)) continue;
     if (sources.has(match[1])) throw new Error('Tarjeta municipal duplicada: ' + match[1]);
     sources.set(match[1], match[0]);
   }
+}
+const knownPhone = card => {
+  const clean = (card?.match(/href="tel:([^"]+)"/)?.[1] ?? '').replace(/[\s().-]/g, '');
+  return /^\+?[0-9]{6,15}$/.test(clean) ? 'tel:' + clean : '';
+};
+if (repairPhone) {
+  const phone = knownPhone(sources.get(phoneFix));
+  if (!phone) throw new Error('No se encontró el teléfono municipal de ' + phoneFix);
+  const i = cards.findIndex(c => slugOf(c) === phoneFix);
+  cards[i] = cards[i].replace('<div class="enlaces">', '<div class="enlaces"><a href="' + phone + '">Llamar</a>');
 }
 let count = 0;
 for (const slug of pending) {
@@ -33,7 +45,7 @@ for (const slug of pending) {
   if (!town) throw new Error('Falta tarjeta municipal: ' + slug);
   const title = town.match(/<h3><a[^>]*>([^<]+)<\/a><\/h3>/)?.[1];
   const address = town.match(/<p class="ubicacion">([^<]+)<\/p>/)?.[1];
-  const phone = town.match(/href="(tel:\+?[0-9]{6,15})"/)?.[1];
+  const phone = knownPhone(town);
   const maps = town.match(/href="(https:\/\/(?:www\.google\.com\/maps\/[^\s"<>]+|maps\.app\.goo\.gl\/[^\s"<>]+))"[^>]*>Cómo llegar<\/a>/)?.[1];
   if (!title || !address || !maps || slugOf(town) !== slug) throw new Error('Datos municipales incompletos: ' + slug);
   const services = town.match(/<div class="especialidades">([\s\S]*?)<\/div>/)?.[1] || '';
@@ -47,7 +59,7 @@ for (const slug of pending) {
   cards.splice(i < 0 ? cards.length : i, 0, card);
   count++;
 }
-if (count) {
+if (count || repairPhone) {
   const footer = html.slice(end);
   const output = html.slice(0,start) + cards.join('\n') + footer;
   const resultPattern = /(<p id="resultado"[^>]*>)\d+ talleres(<\/p>)/;

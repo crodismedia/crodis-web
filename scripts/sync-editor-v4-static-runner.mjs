@@ -63,3 +63,5 @@ await import('./sync-insignias-fichas.mjs');
 
 // Recupera las tarjetas de fichas oficiales que siguen en el sitemap.
 await import('./restore-directory-cards.mjs');
+
+// Admite también un prefijo internacional con espacios en la tarjeta de origen.
