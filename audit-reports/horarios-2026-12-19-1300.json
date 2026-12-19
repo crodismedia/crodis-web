@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-19",
+  "actualizados": [
+    {
+      "id": "4794a02a-433d-4258-9d3d-5dbcb59a71a0",
+      "nombre": "Salvador Olivares Talleres",
+      "horario": "L–V 08:30–13:30 y 15:30–20:00; S–D cerrado",
+      "telefono": "965493701",
+      "direccion": "Av. Alcalde Carlos Carbonell 121, Aspe",
+      "fuentes": [
+        "https://automedesindustrial.es/aspe/salvador-olivares-talleres-s-l/",
+        "https://coparking.ch/en/Spain/car-repair-shop/salvador-olivares-talleres-s-l-2728",
+        "https://guiatalleres.com/talleres/salvador-olivares-talleres-s-l/"
+      ],
+      "nota": "Directorios coincidentes, posible origen común; actualización condicionada confirmada por RETURNING."
+    }
+  ],
+  "descartados": [
+    {
+      "id": "1cc2ca16-9f0b-484d-b6a6-6f5f3b5246ec",
+      "nombre": "RPM Motor",
+      "motivo": "Horario existente; no sobrescribir"
+    }
+  ]
+}
