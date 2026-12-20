@@ -1,0 +1,89 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Search Console 20-11-2026 a 17-12-2026: 50 fichas prioritarias (por impresiones, posición 5-20).
+// El contenido se vuelve a construir desde datos publicados al sincronizar el Editor V4.
+const priorityIds = new Set(["89a0785e","8af1ca0e","8646ff72","8efce4f1","5da9b345","68b1a755","f9c29d18","95a14689","aa8e5ecd","d380f834","934d1f75","01077b3f","55236acf","7ac9a6aa","fc0fc0cf","b6d9c4ad","25137b61","2cdf994a","702c0426","8205e7f5","e67c5091","217a176e","a81e7206","ef422d8a","8aebb1be","d7951eb8","32992b45","19d5111c","3296e846","d798d223","c5c6aa3a","960e52f5","a829ae34","e63f24c3","7c86e6c1","1fc92773","8f0333f1","6df420bf","6042ebef","b9b4f00d","4c586a5e","71d7600b","d4560401","526a0a4b","15146fa8","428562ed","ed70f023","bba79160","37ff223c","202001fe"]);
+
+function optimizeWorkshop(html,id){
+  const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){const n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
+  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  const clean=s=>String(s??"").replace(/\s+/g," ").trim();
+  const norm=s=>clean(s).normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+  const attr=(s,k)=>{const a=[...s.matchAll(/\s+([^\s=/>]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)].find(a=>a[1].toLowerCase()===k);return a?dec(a[2]??a[3]??a[4]):""};
+  const heads=[...html.matchAll(/<head\b[^>]*>[\s\S]*?<\/head\s*>/gi)];
+  if(heads.length!==1)throw Error(id+": expected one head");
+  const head=heads[0][0];const canonicalTags=[...head.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,"rel").toLowerCase().split(/\s+/).includes("canonical"));const canonical=canonicalTags.length===1?attr(canonicalTags[0],"href"):"";
+  if(!new RegExp("^https://www\\.tallermap\\.es/talleres/[^/?#]+-"+id+"$").test(canonical))throw Error(id+": invalid canonical");
+  const robots=[...head.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,"name").toLowerCase()==="robots");
+  if(robots.length!==1||!/\bindex\b/.test(attr(robots[0],"content"))||/\bnoindex\b/.test(attr(robots[0],"content")))throw Error(id+": non-indexable, no edits");
+  const scripts=[...head.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)];
+  const sd=scripts.filter(m=>attr(m[0].match(/^<script\b[^>]*>/i)[0],"id")==="datos-estructurados-taller");
+  if(sd.length!==1)throw Error(id+": no unique business schema");
+  const script=sd[0][0],opening=script.match(/^<script\b[^>]*>/i)[0];
+  const schema=JSON.parse(script.slice(opening.length,script.lastIndexOf("</")));
+  if(schema["@type"]!=="AutoRepair"||schema.url!==canonical||!schema.name||!schema.address?.addressLocality)throw Error(id+": wrong business schema");
+  const h1s=[...html.matchAll(/<h1\b[^>]*>[\s\S]*?<\/h1\s*>/gi)];
+  if(h1s.length!==1||norm(dec(h1s[0][0].replace(/<[^>]+>/g,"")))!==norm(schema.name))throw Error(id+": H1 and schema name mismatch");
+  const name=clean(schema.name).replace(/,?\s+\bS\.?\s*L\.?\s*U?\.?(?=\s*(?:-|$))/gi,"").replace(/\s*-\s+/g," - ").replace(/\s+/g," ").trim();
+  const local=clean(schema.address.addressLocality.split("/").at(-1)).replace(/^València$/i,"Valencia");
+  const locAliases=[norm(local),...(norm(local)==="alcoy"?["alcoi"]:[]),...(norm(local)==="vinaros"?["vinaroz"]:[])];
+  const base=locAliases.some(c=>(" "+norm(name)+" ").includes(" "+c+" "))?name:`${name} en ${local}`;
+  const contact=!!schema.telephone&&/href=["']tel:/i.test(html);
+  const hours=Array.isArray(schema.openingHoursSpecification)&&schema.openingHoursSpecification.length>0&&/<dl\b[^>]*class=["'][^"']*taller-horario-visible/i.test(html);
+  const serviceBlock=html.match(/<div\b[^>]*id=["']taller-servicios["'][^>]*>([\s\S]*?)<\/div>/i)?.[1]??"";
+  const services=[...serviceBlock.matchAll(/<span\b[^>]*>([^<]*)<\/span>/gi)].map(m=>norm(dec(m[1])));
+  const options=[
+    ["servicio oficial nissan","servicio oficial Nissan"],["enganches remolque","enganches de remolque"],["reparacion remolques","reparación de remolques"],["vehiculos industriales","vehículos industriales"],["vehiculos hibridos y electricos","vehículos híbridos y eléctricos"],
+    ["neumaticos","neumáticos"],["chapa y pintura","chapa y pintura"],["cambio de aceite y filtros","cambio de aceite y filtros"],["revision y mantenimiento programado","mantenimiento"],["mecanica general","mecánica general"],["mecanica rapida","mecánica rápida"],["diagnosis electronica","diagnosis electrónica"],["revision pre itv","revisión pre-ITV"],["reparacion de motor","reparación de motor"],["frenos","frenos"],["electricidad del automovil","electricidad del automóvil"],["alineacion y direccion","alineación de dirección"],["reparacion de carroceria","reparación de carrocería"],["equilibrado de ruedas","equilibrado de ruedas"],["aire acondicionado","aire acondicionado"],["baterias","baterías"],["caja de cambios","caja de cambios"]
+  ].filter(([k])=>services.includes(k)).map(([,label])=>label);
+  const chosen=[...new Set(options)];
+  // Prefer one or two distinctive services without repeating the business name.
+  const relevant=chosen.filter(x=>!(" "+norm(base)+" ").includes(" "+norm(x)+" "));
+  const selected=relevant.length?relevant:chosen;
+  const titleDetail=contact&&hours?"teléfono y horario":contact?"teléfono y ubicación":hours?"horario y ubicación":"ubicación y servicios";
+  const landmarks={"89a0785e":"El Osito","8af1ca0e":"Bonaire","8646ff72":"Portal Mediterráneo","5da9b345":"Vidanova Parc","f9c29d18":"Gran Turia"};
+  const landmark=landmarks[id];
+  const titleBase=landmark&&norm(schema.address.streetAddress).includes(norm(landmark))&&!norm(base).includes(norm(landmark))?`${base} (${landmark})`:base;
+  const titleCandidates=[`${titleBase}: ${titleDetail} | TallerMap`,`${titleBase} | TallerMap`,`${base}: ${titleDetail} | TallerMap`,`${base} | TallerMap`,`${base}: ${titleDetail}`,base];
+  const title=titleCandidates.find(t=>t.length>=30&&t.length<=65);
+  if(!title)throw Error(id+": cannot form intact title");
+  const street=clean(schema.address.streetAddress).replace(/[.,;]+$/,"");
+  const cta=`Consulta ${[contact?"teléfono":null,hours?"horario":null,"cómo llegar"].filter(Boolean).join(", ").replace(/, ([^,]+)$/," y $1")}.`;
+  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+  const format=a=>a.length===1?a[0]:a.slice(0,-1).join(", ")+" y "+a.at(-1);
+  const facts=n=>n?`Servicios: ${selected.slice(0,n).join(", ")}. `:"";
+  let desc;
+  // Try descriptive service snippets and the public address; never cut a sentence mid-word.
+  for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}${street?", "+street:""}. ${facts(n)}${cta}`;if(d.length<=165&&d.length>=70&&n>0)desc=d}
+  if(!desc){for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}. ${facts(n)}${cta}`;if(d.length<=165&&d.length>=70)desc=d}}
+  if(!desc)throw Error(id+": cannot form complete description");
+  const sdDescription=`${base}.${selected.length?" Servicios: "+selected.slice(0,4).join(", ")+".":""}`;
+  // Keep the business identity, address, telephone, services and hours intact.
+  let t=0,d=0;
+  let updated=head.replace(/<title\b[^>]*>[\s\S]*?<\/title\s*>/gi,()=>{t++;return `<title>${esc(title)}</title>`});
+  updated=updated.replace(/<meta\b[^>]*>/gi,m=>{if(attr(m,"name").toLowerCase()==="description"){d++;return `<meta name="description" content="${esc(desc)}">`}const p=attr(m,"property").toLowerCase();if(p==="og:title"||p==="og:description")return `<meta property="${p}" content="${esc(p==="og:title"?title:desc)}">`;return m});
+  if(t!==1||d!==1)throw Error(id+": duplicate or missing title/description");
+  schema.description=sdDescription;
+  updated=updated.replace(script,()=>opening+JSON.stringify(schema).replace(/</g,"\\u003c")+"</script>");
+  return {html:html.replace(head,()=>updated),title,desc,canonical,schemaDescription:sdDescription,contact,hours,services:selected};
+}
+
+const dir=path.join(process.cwd(),'talleres');
+if(!fs.existsSync(dir))throw new Error('No existe /talleres');
+const dirs=fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory());
+let scanned=0,changed=0,skipped=0;
+for(const id of priorityIds){
+  const matches=dirs.filter(x=>x.name.endsWith('-'+id));
+  if(matches.length!==1){console.warn('SEO prioritario: omitida '+id+' (ficha no disponible o ambigua)');skipped++;continue;}
+  const file=path.join(dir,matches[0].name,'index.html');
+  if(!fs.existsSync(file)){console.warn('SEO prioritario: omitida '+id+' (sin HTML)');skipped++;continue;}
+  try{
+    const html=fs.readFileSync(file,'utf8');const optimized=optimizeWorkshop(html,id);
+    if(optimizeWorkshop(optimized.html,id).html!==optimized.html)throw new Error('transformación no idempotente');
+    if(html.match(/<body\\b[\\s\\S]*/i)?.[0]!==optimized.html.match(/<body\\b[\\s\\S]*/i)?.[0])throw new Error('cuerpo HTML alterado');
+    scanned++;if(html!==optimized.html){fs.writeFileSync(file,optimized.html,'utf8');changed++;}
+  }catch(e){console.warn('SEO prioritario: omitida '+id+' ('+e.message+')');skipped++;}
+}
+console.log('SEO_PRIORITARIAS_REVISADAS='+scanned+' ACTUALIZADAS='+changed+' OMITIDAS='+skipped);
+if(process.argv.includes('--strict')&&skipped)process.exitCode=1;

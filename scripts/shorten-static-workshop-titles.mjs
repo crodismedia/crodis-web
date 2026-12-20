@@ -103,3 +103,6 @@ console.log(`FICHAS_SEO_ACTUALIZADAS=${changed}`);
 console.log(`TITLES_AUN_LARGOS=${stillLong}`);
 console.log(`TITLES_AUN_CORTOS=${stillShort}`);
 if(stillLong>0||stillShort>0)process.exitCode=1;
+
+// Recupera la optimización prioritaria tras regenerar las fichas desde el Editor V4.
+await import('./optimize-priority-workshops-seo.mjs');
