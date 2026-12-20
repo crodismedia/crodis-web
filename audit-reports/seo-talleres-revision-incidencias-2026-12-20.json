@@ -1,0 +1,539 @@
+{
+  "fecha": "2026-12-20",
+  "total_publicadas": 4794,
+  "anterior": 4708,
+  "revisadas": 86,
+  "resueltas": 62,
+  "acumuladas": 4770,
+  "pendientes": 24,
+  "urls_historicas_conservadas": {
+    "2125aa75": "bosch-car-service-electrodiesel-castellon-almassora-982a3c44",
+    "a8bf2ca5": "repris-talleres-alcossebre-b7c774f3",
+    "818a9221": "tallers-fixbocar-alginet-25f053ef",
+    "87a1b36d": "juan-francisco-avellaneda-palau-alginet-5e4b2841",
+    "c09a485c": "diego-manuel-canete-ruiz-algemesi-97188c6f",
+    "c8c6a0ec": "autotaller-manolo-motor-castello-de-la-plana-a8c46aa5",
+    "4111c40a": "juan-lopez-niceto-almassora-c62d0d98"
+  },
+  "encabezados_localidad_confirmados": [
+    "7ac5a434",
+    "e4b4d468",
+    "5be2f10e",
+    "af5588fb",
+    "67b47fa8",
+    "4fa2d52d",
+    "097e2588",
+    "43d79a24",
+    "dfa48dc6",
+    "5c92006e",
+    "21f9121a",
+    "a1d7d95e",
+    "325c2cb6",
+    "9c0dc13c",
+    "361d1777",
+    "3729340c",
+    "39cdfac4",
+    "9edb0b2c"
+  ],
+  "resueltas_detalle": [
+    {
+      "id": "5b9fda11",
+      "ruta": "talleres/monti-cars-onda-5b9fda11/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "2125aa75",
+      "ruta": "talleres/bosch-car-service-electrodiesel-castellon-almassora-982a3c44/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "a8bf2ca5",
+      "ruta": "talleres/repris-talleres-alcossebre-b7c774f3/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "818a9221",
+      "ruta": "talleres/tallers-fixbocar-alginet-25f053ef/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "87a1b36d",
+      "ruta": "talleres/juan-francisco-avellaneda-palau-alginet-5e4b2841/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "c09a485c",
+      "ruta": "talleres/diego-manuel-canete-ruiz-algemesi-97188c6f/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "c8c6a0ec",
+      "ruta": "talleres/autotaller-manolo-motor-castello-de-la-plana-a8c46aa5/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "4111c40a",
+      "ruta": "talleres/juan-lopez-niceto-almassora-c62d0d98/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "1e8d8074",
+      "ruta": "talleres/mavi-motos-castello-de-la-plana-1e8d8074/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "6de3473c",
+      "ruta": "talleres/meccanica-2005-castello-de-la-plana-6de3473c/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "29d2c8ac",
+      "ruta": "talleres/motos-talleres-victor-castello-de-la-plana-29d2c8ac/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "352682b6",
+      "ruta": "talleres/adell-motos-vinaros-352682b6/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "272a805b",
+      "ruta": "talleres/sermoto-sergio-garcia-borriana-272a805b/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "3f35c095",
+      "ruta": "talleres/glassdrive-vall-de-uxo-la-vall-d-uixo-3f35c095/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "2d889a1b",
+      "ruta": "talleres/motocas-castellon-castello-de-la-plana-2d889a1b/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "6faba358",
+      "ruta": "talleres/moto-motor-molina-castello-de-la-plana-6faba358/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "38228a20",
+      "ruta": "talleres/glassdrive-castellon-poligono-castello-de-la-plana-38228a20/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "1481b8c9",
+      "ruta": "talleres/motovicio-sant-joan-d-alacant-1481b8c9/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "55d55322",
+      "ruta": "talleres/renault-ginestar-benissa-benissa-55d55322/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "95a48da0",
+      "ruta": "talleres/talleres-parodi-biar-biar-95a48da0/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "43ee6ab4",
+      "ruta": "talleres/llantas-gama-elx-elche-43ee6ab4/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "a5d6c155",
+      "ruta": "talleres/brian-neumaticos-yeray-torrevieja-a5d6c155/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "5158d620",
+      "ruta": "talleres/brian-neumaticos-yeray-san-isidro-5158d620/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "7ac5a434",
+      "ruta": "talleres/talleres-paco-pinoso-7ac5a434/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "e4b4d468",
+      "ruta": "talleres/talleres-paco-alicante-e4b4d468/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "a8d843c9",
+      "ruta": "talleres/glassdrive-elche-elx-elche-a8d843c9/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "56e916fa",
+      "ruta": "talleres/motoservicio-castellon-castello-de-la-plana-56e916fa/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "8faf337e",
+      "ruta": "talleres/glassdrive-elda-elda-8faf337e/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "74b51713",
+      "ruta": "talleres/moto-activa-castello-de-la-plana-74b51713/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "453f1e92",
+      "ruta": "talleres/deniauto-import-denia-453f1e92/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "00759682",
+      "ruta": "talleres/glassdrive-vinaroz-vinaros-00759682/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "7f7cc60f",
+      "ruta": "talleres/glassdrive-villarreal-vila-real-7f7cc60f/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "73c5a26d",
+      "ruta": "talleres/llantas-fames-aspe-73c5a26d/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "5be2f10e",
+      "ruta": "talleres/talleres-granana-traiguera-5be2f10e/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "91489cc3",
+      "ruta": "talleres/talleres-momparler-castello-91489cc3/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "19d71247",
+      "ruta": "talleres/montemar-motor-castello-de-la-plana-19d71247/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "29325df3",
+      "ruta": "talleres/motocircuit-castellon-castello-de-la-plana-29325df3/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "c53dbea9",
+      "ruta": "talleres/talleres-ribarroja-s-l-riba-roja-de-turia-c53dbea9/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "43cbe670",
+      "ruta": "talleres/talleres-andres-perez-manises-43cbe670/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "af5588fb",
+      "ruta": "talleres/talleuropa-s-l-el-marenyet-af5588fb/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "bff83c9d",
+      "ruta": "talleres/automocion-navarro-paredes-riba-roja-de-turia-bff83c9d/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "f4609195",
+      "ruta": "talleres/talleres-manjon-automocion-s-l-manises-f4609195/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "67b47fa8",
+      "ruta": "talleres/pinauto-valencia-67b47fa8/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "4fa2d52d",
+      "ruta": "talleres/taller-el-pla-relleu-4fa2d52d/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "39aafa09",
+      "ruta": "talleres/autocentro-poligono-s-l-paterna-39aafa09/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "70e8898d",
+      "ruta": "talleres/mazauto-catarroja-70e8898d/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "097e2588",
+      "ruta": "talleres/talleres-europa-castello-de-la-plana-097e2588/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "bb673240",
+      "ruta": "talleres/talleres-salon-auto-villarreal-vila-real-bb673240/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "43d79a24",
+      "ruta": "talleres/talleres-granana-castello-de-la-plana-43d79a24/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "dfa48dc6",
+      "ruta": "talleres/talleres-cano-monovar-dfa48dc6/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "5c92006e",
+      "ruta": "talleres/talleres-mestre-alberic-5c92006e/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "21f9121a",
+      "ruta": "talleres/talleres-humar-tavernes-blanques-21f9121a/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "a1d7d95e",
+      "ruta": "talleres/talleuropa-s-l-cullera-a1d7d95e/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "e0b92381",
+      "ruta": "talleres/automoviles-carvi-requena-e0b92381/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "325c2cb6",
+      "ruta": "talleres/pinauto-requena-325c2cb6/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "112924de",
+      "ruta": "talleres/traverauto-riba-roja-de-turia-112924de/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "9c0dc13c",
+      "ruta": "talleres/talleres-europa-valencia-9c0dc13c/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "361d1777",
+      "ruta": "talleres/talleres-humar-valencia-361d1777/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "3729340c",
+      "ruta": "talleres/taller-el-pla-alicante-3729340c/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "39cdfac4",
+      "ruta": "talleres/talleres-paco-santa-pola-39cdfac4/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "9edb0b2c",
+      "ruta": "talleres/talleres-mestre-monforte-del-cid-9edb0b2c/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    },
+    {
+      "id": "a527b95e",
+      "ruta": "talleres/juan-sempere-blanes-e-hijos-s-l-renault-banyeres-de-mariola-a527b95e/index.html",
+      "resultado": "metadatos y datos estructurados validados; contenido visible intacto"
+    }
+  ],
+  "pendientes_detalle": [
+    {
+      "id": "6ee2526e",
+      "slug": "autodial-castellon-almassora-6ee2526e",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "5f49540c",
+      "slug": "tren-21-almassora-5f49540c",
+      "motivos": [
+        "Dirección/actividad actual no verificadas",
+        "Ficha no verificada"
+      ]
+    },
+    {
+      "id": "eefad1ad",
+      "slug": "renault-juan-sempere-blanes-e-hijos-castalla-castalla-eefad1ad",
+      "motivos": [
+        "Sucursal física confirmada, teléfono oficial Dacia distinto: confirmar número antes de editar"
+      ]
+    },
+    {
+      "id": "fe004843",
+      "slug": "taller-de-mecanica-luciano-onda-fe004843",
+      "motivos": [
+        "Dirección no confirmada"
+      ]
+    },
+    {
+      "id": "49904578",
+      "slug": "campello-motor-s-l-u-el-campello-49904578",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "4774d1a7",
+      "slug": "grupo-mora-rodriguez-e-hijos-s-l-almoradi-4774d1a7",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "65f2db84",
+      "slug": "talleres-tecnocars-san-fulgencio-65f2db84",
+      "motivos": [
+        "Dirección no confirmada"
+      ]
+    },
+    {
+      "id": "7a9d720a",
+      "slug": "saguncar-sagunto-7a9d720a",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "2a00405c",
+      "slug": "autoben-benissa-2a00405c",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "a41f7d16",
+      "slug": "srk-autos-multimarca-elda-a41f7d16",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "865a8bb9",
+      "slug": "jc-motor-elx-s-c-elche-865a8bb9",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "c677a8df",
+      "slug": "royber-automocion-elda-c677a8df",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "ff152b37",
+      "slug": "delfincar-villena-ff152b37",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "e1b92d14",
+      "slug": "talleres-beneyto-servicio-oficial-citroen-ibi-e1b92d14",
+      "motivos": [
+        "Posventa oficial en base, pero solo venta visible; confirmar servicios",
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "0689e452",
+      "slug": "autocober-sagunto-0689e452",
+      "motivos": [
+        "Solo venta/tasación, sin reparación visible acreditada"
+      ]
+    },
+    {
+      "id": "7a02fc97",
+      "slug": "reparacion-de-automoviles-jesus-selguera-albalat-dels-sorells-7a02fc97",
+      "motivos": [
+        "Cierre temporal vigente en base"
+      ]
+    },
+    {
+      "id": "113c2ff7",
+      "slug": "talleres-rufino-s-l-orpesa-oropesa-del-mar-113c2ff7",
+      "motivos": [
+        "Duplicado confirmado por web de taller y red Confortauto; unificar en operación separada preservando redirección y teléfonos"
+      ]
+    },
+    {
+      "id": "fcff7008",
+      "slug": "taller-boxes-castellon-castello-de-la-plana-fcff7008",
+      "motivos": [
+        "Alquiler de boxes, no reparación acreditada; clasificar por separado"
+      ]
+    },
+    {
+      "id": "a73224df",
+      "slug": "talleres-manolo-castellon-castello-de-la-plana-a73224df",
+      "motivos": [
+        "Cierre temporal vigente en base"
+      ]
+    },
+    {
+      "id": "317edb11",
+      "slug": "autofacil-aq-albalat-dels-sorells-317edb11",
+      "motivos": [
+        "Cierre temporal vigente en base"
+      ]
+    },
+    {
+      "id": "cf401491",
+      "slug": "talleres-saetabis-multimarca-s-l-xativa-cf401491",
+      "motivos": [
+        "Sucursal de Xàtiva no confirmada con dos fuentes actuales"
+      ]
+    },
+    {
+      "id": "6dec7492",
+      "slug": "talleres-saetabis-multimarca-xativa-6dec7492",
+      "motivos": [
+        "Posible duplicidad con otra ficha Saetabis de Xàtiva, preservar hasta contraste de ambas"
+      ]
+    },
+    {
+      "id": "31984ff1",
+      "slug": "xeraco-motor-xeraco-31984ff1",
+      "motivos": [
+        "Posible duplicado de Xeraco Motor: revisar ficha homónima antes de unificar"
+      ]
+    },
+    {
+      "id": "07c3517f",
+      "slug": "mecanica-gilet-gilet-07c3517f",
+      "motivos": [
+        "Dirección no confirmada"
+      ]
+    }
+  ],
+  "fuentes_telefonos_compartidos": [
+    "https://brianneumaticosyeray.com/",
+    "https://www.talleresparodi.es/c%C3%B3mo-llegar/",
+    "https://locator.glassdrive.es/valencia/alicante/elda/glassdrive-elda",
+    "https://locator.glassdrive.es/valencia/alicante/elche/glassdrive-elche",
+    "https://locator.glassdrive.es/valencia/castellon/castellon/glassdrive-castellon-poligono",
+    "https://locator.glassdrive.es/valencia/castellon/la-vall-duixo/glassdrive-vall-de-uxo",
+    "https://locator.glassdrive.es/valencia/castellon/vila-real/glassdrive-villarreal",
+    "https://locator.glassdrive.es/valencia/castellon/vinaros/glassdrive-vinaroz",
+    "https://concesionario.dacia.es/?page=8"
+  ],
+  "fuentes_duplicado_rufino": [
+    "https://talleresrufinosl.lawebdetutaller.com/",
+    "https://www.confortauto.com/pages/talleres-mecanicos-neumaticos/castellon-talleres-rufino-sl"
+  ],
+  "verificacion_http": "pendiente",
+  "verificacion_despliegue": "pendiente en momento del commit"
+}
