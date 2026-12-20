@@ -1,0 +1,622 @@
+{
+  "fecha": "2026-12-20",
+  "fuente": "Supabase y HTML estático de GitHub, Search Console 20-11 a 17-12",
+  "total_publicadas": 4794,
+  "anterior": 4150,
+  "revisadas": 644,
+  "optimizadas_nuevas": 558,
+  "ya_conformes": 0,
+  "acumuladas": 4708,
+  "pendientes": 86,
+  "pendientes_detalle": [
+    {
+      "id": "3729340c",
+      "slug": "taller-el-pla-alicante-3729340c",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "e4b4d468",
+      "slug": "talleres-paco-alicante-e4b4d468",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "4774d1a7",
+      "slug": "grupo-mora-rodriguez-e-hijos-s-l-almoradi-4774d1a7",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "73c5a26d",
+      "slug": "llantas-fames-aspe-73c5a26d",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "a527b95e",
+      "slug": "juan-sempere-blanes-e-hijos-s-l-renault-banyeres-de-mariola-a527b95e",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "2a00405c",
+      "slug": "autoben-benissa-2a00405c",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "55d55322",
+      "slug": "renault-ginestar-benissa-benissa-55d55322",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "95a48da0",
+      "slug": "talleres-parodi-biar-biar-95a48da0",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "eefad1ad",
+      "slug": "renault-juan-sempere-blanes-e-hijos-castalla-castalla-eefad1ad",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "453f1e92",
+      "slug": "deniauto-import-denia-453f1e92",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "49904578",
+      "slug": "campello-motor-s-l-u-el-campello-49904578",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "7ac5a434",
+      "slug": "talleres-paco-pinoso-7ac5a434",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "8faf337e",
+      "slug": "glassdrive-elda-elda-8faf337e",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "c677a8df",
+      "slug": "royber-automocion-elda-c677a8df",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "a41f7d16",
+      "slug": "srk-autos-multimarca-elda-a41f7d16",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "a8d843c9",
+      "slug": "glassdrive-elche-elx-elche-a8d843c9",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "865a8bb9",
+      "slug": "jc-motor-elx-s-c-elche-865a8bb9",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "43ee6ab4",
+      "slug": "llantas-gama-elx-elche-43ee6ab4",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "e1b92d14",
+      "slug": "talleres-beneyto-servicio-oficial-citroen-ibi-e1b92d14",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "9edb0b2c",
+      "slug": "talleres-mestre-monforte-del-cid-9edb0b2c",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "dfa48dc6",
+      "slug": "talleres-cano-monovar-dfa48dc6",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "4fa2d52d",
+      "slug": "taller-el-pla-relleu-4fa2d52d",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "65f2db84",
+      "slug": "talleres-tecnocars-san-fulgencio-65f2db84",
+      "motivos": [
+        "dirección incompleta"
+      ]
+    },
+    {
+      "id": "5158d620",
+      "slug": "brian-neumaticos-yeray-san-isidro-5158d620",
+      "motivos": [
+        "exclusión previa",
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "1481b8c9",
+      "slug": "motovicio-sant-joan-d-alacant-1481b8c9",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "39cdfac4",
+      "slug": "talleres-paco-santa-pola-39cdfac4",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "a5d6c155",
+      "slug": "brian-neumaticos-yeray-torrevieja-a5d6c155",
+      "motivos": [
+        "exclusión previa",
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "ff152b37",
+      "slug": "delfincar-villena-ff152b37",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "6ee2526e",
+      "slug": "autodial-castellon-almassora-6ee2526e",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "5f49540c",
+      "slug": "tren-21-almassora-5f49540c",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "272a805b",
+      "slug": "sermoto-sergio-garcia-borriana-272a805b",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "38228a20",
+      "slug": "glassdrive-castellon-poligono-castello-de-la-plana-38228a20",
+      "motivos": [
+        "exclusión previa",
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "1e8d8074",
+      "slug": "mavi-motos-castello-de-la-plana-1e8d8074",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "6de3473c",
+      "slug": "meccanica-2005-castello-de-la-plana-6de3473c",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "19d71247",
+      "slug": "montemar-motor-castello-de-la-plana-19d71247",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "74b51713",
+      "slug": "moto-activa-castello-de-la-plana-74b51713",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "6faba358",
+      "slug": "moto-motor-molina-castello-de-la-plana-6faba358",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "2d889a1b",
+      "slug": "motocas-castellon-castello-de-la-plana-2d889a1b",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "29325df3",
+      "slug": "motocircuit-castellon-castello-de-la-plana-29325df3",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "29d2c8ac",
+      "slug": "motos-talleres-victor-castello-de-la-plana-29d2c8ac",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "56e916fa",
+      "slug": "motoservicio-castellon-castello-de-la-plana-56e916fa",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "fcff7008",
+      "slug": "taller-boxes-castellon-castello-de-la-plana-fcff7008",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "097e2588",
+      "slug": "talleres-europa-castello-de-la-plana-097e2588",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "a73224df",
+      "slug": "talleres-manolo-castellon-castello-de-la-plana-a73224df",
+      "motivos": [
+        "cierre temporal"
+      ]
+    },
+    {
+      "id": "3f35c095",
+      "slug": "glassdrive-vall-de-uxo-la-vall-d-uixo-3f35c095",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "5b9fda11",
+      "slug": "monti-cars-onda-5b9fda11",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "fe004843",
+      "slug": "taller-de-mecanica-luciano-onda-fe004843",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "113c2ff7",
+      "slug": "talleres-rufino-s-l-orpesa-oropesa-del-mar-113c2ff7",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "5be2f10e",
+      "slug": "talleres-granana-traiguera-5be2f10e",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "7f7cc60f",
+      "slug": "glassdrive-villarreal-vila-real-7f7cc60f",
+      "motivos": [
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "bb673240",
+      "slug": "talleres-salon-auto-villarreal-vila-real-bb673240",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "352682b6",
+      "slug": "adell-motos-vinaros-352682b6",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "00759682",
+      "slug": "glassdrive-vinaroz-vinaros-00759682",
+      "motivos": [
+        "exclusión previa",
+        "posible duplicado"
+      ]
+    },
+    {
+      "id": "317edb11",
+      "slug": "autofacil-aq-albalat-dels-sorells-317edb11",
+      "motivos": [
+        "cierre temporal"
+      ]
+    },
+    {
+      "id": "7a02fc97",
+      "slug": "reparacion-de-automoviles-jesus-selguera-albalat-dels-sorells-7a02fc97",
+      "motivos": [
+        "cierre temporal"
+      ]
+    },
+    {
+      "id": "5c92006e",
+      "slug": "talleres-mestre-alberic-5c92006e",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "91489cc3",
+      "slug": "talleres-momparler-castello-91489cc3",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "70e8898d",
+      "slug": "mazauto-catarroja-70e8898d",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "a1d7d95e",
+      "slug": "talleuropa-s-l-cullera-a1d7d95e",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "07c3517f",
+      "slug": "mecanica-gilet-gilet-07c3517f",
+      "motivos": [
+        "exclusión previa",
+        "dirección incompleta"
+      ]
+    },
+    {
+      "id": "43cbe670",
+      "slug": "talleres-andres-perez-manises-43cbe670",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "f4609195",
+      "slug": "talleres-manjon-automocion-s-l-manises-f4609195",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "39aafa09",
+      "slug": "autocentro-poligono-s-l-paterna-39aafa09",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "e0b92381",
+      "slug": "automoviles-carvi-requena-e0b92381",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "325c2cb6",
+      "slug": "pinauto-requena-325c2cb6",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "bff83c9d",
+      "slug": "automocion-navarro-paredes-riba-roja-de-turia-bff83c9d",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "c53dbea9",
+      "slug": "talleres-ribarroja-s-l-riba-roja-de-turia-c53dbea9",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "112924de",
+      "slug": "traverauto-riba-roja-de-turia-112924de",
+      "motivos": [
+        "clasificación comercial"
+      ]
+    },
+    {
+      "id": "0689e452",
+      "slug": "autocober-sagunto-0689e452",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "7a9d720a",
+      "slug": "saguncar-sagunto-7a9d720a",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "21f9121a",
+      "slug": "talleres-humar-tavernes-blanques-21f9121a",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "67b47fa8",
+      "slug": "pinauto-valencia-67b47fa8",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "9c0dc13c",
+      "slug": "talleres-europa-valencia-9c0dc13c",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "361d1777",
+      "slug": "talleres-humar-valencia-361d1777",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "6dec7492",
+      "slug": "talleres-saetabis-multimarca-xativa-6dec7492",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "cf401491",
+      "slug": "talleres-saetabis-multimarca-s-l-xativa-cf401491",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "31984ff1",
+      "slug": "xeraco-motor-xeraco-31984ff1",
+      "motivos": [
+        "exclusión previa"
+      ]
+    },
+    {
+      "id": "a8bf2ca5",
+      "slug": "repris-talleres-alcossebre-b7c774f3",
+      "motivos": [
+        "Error: a8bf2ca5: invalid canonical"
+      ]
+    },
+    {
+      "id": "2125aa75",
+      "slug": "bosch-car-service-electrodiesel-castellon-almassora-982a3c44",
+      "motivos": [
+        "Error: 2125aa75: invalid canonical"
+      ]
+    },
+    {
+      "id": "4111c40a",
+      "slug": "juan-lopez-niceto-almassora-c62d0d98",
+      "motivos": [
+        "Error: 4111c40a: invalid canonical"
+      ]
+    },
+    {
+      "id": "c8c6a0ec",
+      "slug": "autotaller-manolo-motor-castello-de-la-plana-a8c46aa5",
+      "motivos": [
+        "Error: c8c6a0ec: invalid canonical"
+      ]
+    },
+    {
+      "id": "43d79a24",
+      "slug": "talleres-granana-castello-de-la-plana-43d79a24",
+      "motivos": [
+        "Error: 43d79a24: H1 and schema name mismatch"
+      ]
+    },
+    {
+      "id": "c09a485c",
+      "slug": "diego-manuel-canete-ruiz-algemesi-97188c6f",
+      "motivos": [
+        "Error: c09a485c: invalid canonical"
+      ]
+    },
+    {
+      "id": "87a1b36d",
+      "slug": "juan-francisco-avellaneda-palau-alginet-5e4b2841",
+      "motivos": [
+        "Error: 87a1b36d: invalid canonical"
+      ]
+    },
+    {
+      "id": "818a9221",
+      "slug": "tallers-fixbocar-alginet-25f053ef",
+      "motivos": [
+        "Error: 818a9221: invalid canonical"
+      ]
+    },
+    {
+      "id": "af5588fb",
+      "slug": "talleuropa-s-l-el-marenyet-af5588fb",
+      "motivos": [
+        "Error: af5588fb: H1 and schema name mismatch"
+      ]
+    }
+  ],
+  "verificacion_http": "pendiente",
+  "verificacion_despliegue": "pendiente"
+}
