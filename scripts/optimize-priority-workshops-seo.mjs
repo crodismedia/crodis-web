@@ -5,7 +5,7 @@ import path from 'node:path';
 // El contenido se vuelve a construir desde datos publicados al sincronizar el Editor V4.
 const priorityIds = new Set(["89a0785e","8af1ca0e","8646ff72","8efce4f1","5da9b345","68b1a755","f9c29d18","95a14689","aa8e5ecd","d380f834","934d1f75","01077b3f","55236acf","7ac9a6aa","fc0fc0cf","b6d9c4ad","25137b61","2cdf994a","702c0426","8205e7f5","e67c5091","217a176e","a81e7206","ef422d8a","8aebb1be","d7951eb8","32992b45","19d5111c","3296e846","d798d223","c5c6aa3a","960e52f5","a829ae34","e63f24c3","7c86e6c1","1fc92773","8f0333f1","6df420bf","6042ebef","b9b4f00d","4c586a5e","71d7600b","d4560401","526a0a4b","15146fa8","428562ed","ed70f023","bba79160","37ff223c","202001fe"]);
 
-function optimizeWorkshop(html,id){
+function optimizeWorkshop(html,id,production=false){
   const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){const n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
   const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
   const clean=s=>String(s??"").replace(/\s+/g," ").trim();
@@ -46,7 +46,15 @@ function optimizeWorkshop(html,id){
   const landmark=landmarks[id];
   const titleBase=landmark&&norm(schema.address.streetAddress).includes(norm(landmark))&&!norm(base).includes(norm(landmark))?`${base} (${landmark})`:base;
   const titleCandidates=[`${titleBase}: ${titleDetail} | TallerMap`,`${titleBase} | TallerMap`,`${base}: ${titleDetail} | TallerMap`,`${base} | TallerMap`,`${base}: ${titleDetail}`,base];
-  const title=titleCandidates.find(t=>t.length>=30&&t.length<=65);
+  let title=titleCandidates.find(t=>t.length>=30&&t.length<=65);
+  if(id==="6042ebef"&&services.includes("servicio oficial nissan")){const t=base+" | Taller oficial Nissan | TallerMap";if(t.length<=65)title=t}
+  if(id==="428562ed"&&services.includes("enganches remolque")){const t=base+": enganches de remolque | TallerMap";if(t.length<=65)title=t}
+  // The earlier build contains individually optimized, query-specific titles.
+  // Keep the valid ones; only replace titles with a confirmed new differentiator.
+  const currentTitle=clean(dec(head.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)?.[1]));
+  const replaceTitle=new Set(["f9c29d18","6042ebef","428562ed","71d7600b"]);
+  if(production&&!replaceTitle.has(id)&&currentTitle.length>=30&&currentTitle.length<=65)title=currentTitle;
+
   if(!title)throw Error(id+": cannot form intact title");
   const street=clean(schema.address.streetAddress).replace(/[.,;]+$/,"");
   const cta=`Consulta ${[contact?"teléfono":null,hours?"horario":null,"cómo llegar"].filter(Boolean).join(", ").replace(/, ([^,]+)$/," y $1")}.`;
@@ -58,6 +66,13 @@ function optimizeWorkshop(html,id){
   for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}${street?", "+street:""}. ${facts(n)}${cta}`;if(d.length<=165&&d.length>=70&&n>0)desc=d}
   if(!desc){for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}. ${facts(n)}${cta}`;if(d.length<=165&&d.length>=70)desc=d}}
   if(!desc)throw Error(id+": cannot form complete description");
+  // Preserve the five previously tailored high-priority commercial-centre/location snippets;
+  // their local place names were checked against this workshop's published address.
+  const preservedDescriptions=new Set(["89a0785e","8af1ca0e","8646ff72","8efce4f1","5da9b345"]);
+  const currentMeta=[...head.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).find(m=>attr(m,"name").toLowerCase()==="description");
+  const currentDesc=clean(attr(currentMeta??"","content"));
+  if(production&&preservedDescriptions.has(id)&&currentDesc.length>=70&&currentDesc.length<=165&&(hours||!/\bhorario\b/i.test(currentDesc)))desc=currentDesc;
+
   const sdDescription=`${base}.${selected.length?" Servicios: "+selected.slice(0,4).join(", ")+".":""}`;
   // Keep the business identity, address, telephone, services and hours intact.
   let t=0,d=0;
@@ -72,6 +87,7 @@ function optimizeWorkshop(html,id){
 const dir=path.join(process.cwd(),'talleres');
 if(!fs.existsSync(dir))throw new Error('No existe /talleres');
 const dirs=fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory());
+const production=process.argv.includes('--production');
 let scanned=0,changed=0,skipped=0;
 for(const id of priorityIds){
   const matches=dirs.filter(x=>x.name.endsWith('-'+id));
@@ -79,8 +95,8 @@ for(const id of priorityIds){
   const file=path.join(dir,matches[0].name,'index.html');
   if(!fs.existsSync(file)){console.warn('SEO prioritario: omitida '+id+' (sin HTML)');skipped++;continue;}
   try{
-    const html=fs.readFileSync(file,'utf8');const optimized=optimizeWorkshop(html,id);
-    if(optimizeWorkshop(optimized.html,id).html!==optimized.html)throw new Error('transformación no idempotente');
+    const html=fs.readFileSync(file,'utf8');const optimized=optimizeWorkshop(html,id,production);
+    if(optimizeWorkshop(optimized.html,id,production).html!==optimized.html)throw new Error('transformación no idempotente');
     if(html.match(/<body\\b[\\s\\S]*/i)?.[0]!==optimized.html.match(/<body\\b[\\s\\S]*/i)?.[0])throw new Error('cuerpo HTML alterado');
     scanned++;if(html!==optimized.html){fs.writeFileSync(file,optimized.html,'utf8');changed++;}
   }catch(e){console.warn('SEO prioritario: omitida '+id+' ('+e.message+')');skipped++;}

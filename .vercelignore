@@ -5,6 +5,7 @@
 supabase
 scripts/*
 !scripts/optimize-municipio-seo.mjs
+!scripts/optimize-priority-workshops-seo.mjs
 !scripts/audit-analytics-consent.mjs
 !scripts/test-seo-control.mjs
 !scripts/build-vercel.sh
