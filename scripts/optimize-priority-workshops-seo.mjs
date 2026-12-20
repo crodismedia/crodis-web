@@ -1,11 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-// Search Console 20-11-2026 a 17-12-2026: 50 fichas prioritarias (por impresiones, posición 5-20).
+// Search Console 20-11-2026 a 17-12-2026: 100 fichas prioritarias en dos bloques de 50 (por impresiones, posición 5-20).
 // El contenido se vuelve a construir desde datos publicados al sincronizar el Editor V4.
-const priorityIds = new Set(["89a0785e","8af1ca0e","8646ff72","8efce4f1","5da9b345","68b1a755","f9c29d18","95a14689","aa8e5ecd","d380f834","934d1f75","01077b3f","55236acf","7ac9a6aa","fc0fc0cf","b6d9c4ad","25137b61","2cdf994a","702c0426","8205e7f5","e67c5091","217a176e","a81e7206","ef422d8a","8aebb1be","d7951eb8","32992b45","19d5111c","3296e846","d798d223","c5c6aa3a","960e52f5","a829ae34","e63f24c3","7c86e6c1","1fc92773","8f0333f1","6df420bf","6042ebef","b9b4f00d","4c586a5e","71d7600b","d4560401","526a0a4b","15146fa8","428562ed","ed70f023","bba79160","37ff223c","202001fe"]);
+const priorityIds = new Set(["89a0785e","8af1ca0e","8646ff72","8efce4f1","5da9b345","68b1a755","f9c29d18","95a14689","aa8e5ecd","d380f834","934d1f75","01077b3f","55236acf","7ac9a6aa","fc0fc0cf","b6d9c4ad","25137b61","2cdf994a","702c0426","8205e7f5","e67c5091","217a176e","a81e7206","ef422d8a","8aebb1be","d7951eb8","32992b45","19d5111c","3296e846","d798d223","c5c6aa3a","960e52f5","a829ae34","e63f24c3","7c86e6c1","1fc92773","8f0333f1","6df420bf","6042ebef","b9b4f00d","4c586a5e","71d7600b","d4560401","526a0a4b","15146fa8","428562ed","ed70f023","bba79160","37ff223c","202001fe","84679606","2d1946cf","e34dfce6","907c85e1","88854e3d","d039b88b","ab3bad21","4638fc33","5a163e9b","d8a1534d","fdd17b51","8fe28d11","2d7d0138","e797e4ee","c05d0c9b","bcba5d33","285aea51","24ed118c","015995b9","920f8480","e8cdc37e","304a152d","2164148b","1fc5acce","e6447465","dff12745","cd5defa9","e3032f21","1135d9fc","1a64dd73","8a26b913","9c5ee521","fe87facb","54fe56e4","3aca040a","a3238e88","89199046","728e8d5a","a45d403f","62fed93e","97341e5e","465f2cf9","0e0a997f","5c117312","d2a96bf5","f017ae01","0f15fa6e","9f8e1e48","7ac1054e","92b7029f"]);
 
 function optimizeWorkshop(html,id,production=false){
+  const secondBlock=new Set(["84679606","2d1946cf","e34dfce6","907c85e1","88854e3d","d039b88b","ab3bad21","4638fc33","5a163e9b","d8a1534d","fdd17b51","8fe28d11","2d7d0138","e797e4ee","c05d0c9b","bcba5d33","285aea51","24ed118c","015995b9","920f8480","e8cdc37e","304a152d","2164148b","1fc5acce","e6447465","dff12745","cd5defa9","e3032f21","1135d9fc","1a64dd73","8a26b913","9c5ee521","fe87facb","54fe56e4","3aca040a","a3238e88","89199046","728e8d5a","a45d403f","62fed93e","97341e5e","465f2cf9","0e0a997f","5c117312","d2a96bf5","f017ae01","0f15fa6e","9f8e1e48","7ac1054e","92b7029f"]).has(id);
   const dec=s=>String(s??"").replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==="#"){const n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):parseInt(k.slice(1),10);return n>=0&&n<=0x10ffff?String.fromCodePoint(n):m}return ({amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "})[k.toLowerCase()]??m});
   const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
   const clean=s=>String(s??"").replace(/\s+/g," ").trim();
@@ -25,9 +26,12 @@ function optimizeWorkshop(html,id,production=false){
   if(schema["@type"]!=="AutoRepair"||schema.url!==canonical||!schema.name||!schema.address?.addressLocality)throw Error(id+": wrong business schema");
   const h1s=[...html.matchAll(/<h1\b[^>]*>[\s\S]*?<\/h1\s*>/gi)];
   if(h1s.length!==1||norm(dec(h1s[0][0].replace(/<[^>]+>/g,"")))!==norm(schema.name))throw Error(id+": H1 and schema name mismatch");
-  const name=clean(schema.name).replace(/,?\s+\bS\.?\s*L\.?\s*U?\.?(?=\s*(?:-|$))/gi,"").replace(/\s*-\s+/g," - ").replace(/\s+/g," ").trim();
-  const local=clean(schema.address.addressLocality.split("/").at(-1)).replace(/^València$/i,"Valencia");
-  const locAliases=[norm(local),...(norm(local)==="alcoy"?["alcoi"]:[]),...(norm(local)==="vinaros"?["vinaroz"]:[])];
+  let name=clean(schema.name).replace(/,?\s+\bS\.?\s*L\.?\s*U?\.?(?=\s*(?:-|$))/gi,"").replace(/\s*-\s+/g," - ").replace(/\s+/g," ").trim();
+  let local=clean(schema.address.addressLocality.split("/").at(-1)).replace(/^València$/i,"Valencia");
+  if(secondBlock&&norm(local)==="castellon de la plana")local="Castellón de la Plana";
+  if(secondBlock&&id==="bcba5d33")name="Electronic Diesel Center";
+  if(secondBlock&&id==="5a163e9b")name="Confortauto Neumáticos Soledad Carrus";
+  const locAliases=[norm(local),...(norm(local)==="alcoy"?["alcoi"]:[]),...(secondBlock&&norm(local)==="castellon de la plana"?["castellon","castello"]:[]),...(norm(local)==="vinaros"?["vinaroz"]:[])];
   const base=locAliases.some(c=>(" "+norm(name)+" ").includes(" "+c+" "))?name:`${name} en ${local}`;
   const contact=!!schema.telephone&&/href=["']tel:/i.test(html);
   const hours=Array.isArray(schema.openingHoursSpecification)&&schema.openingHoursSpecification.length>0&&/<dl\b[^>]*class=["'][^"']*taller-horario-visible/i.test(html);
@@ -37,10 +41,26 @@ function optimizeWorkshop(html,id,production=false){
     ["servicio oficial nissan","servicio oficial Nissan"],["enganches remolque","enganches de remolque"],["reparacion remolques","reparación de remolques"],["vehiculos industriales","vehículos industriales"],["vehiculos hibridos y electricos","vehículos híbridos y eléctricos"],
     ["neumaticos","neumáticos"],["chapa y pintura","chapa y pintura"],["cambio de aceite y filtros","cambio de aceite y filtros"],["revision y mantenimiento programado","mantenimiento"],["mecanica general","mecánica general"],["mecanica rapida","mecánica rápida"],["diagnosis electronica","diagnosis electrónica"],["revision pre itv","revisión pre-ITV"],["reparacion de motor","reparación de motor"],["frenos","frenos"],["electricidad del automovil","electricidad del automóvil"],["alineacion y direccion","alineación de dirección"],["reparacion de carroceria","reparación de carrocería"],["equilibrado de ruedas","equilibrado de ruedas"],["aire acondicionado","aire acondicionado"],["baterias","baterías"],["caja de cambios","caja de cambios"]
   ].filter(([k])=>services.includes(k)).map(([,label])=>label);
+  if(secondBlock){
+    const extra=[["inyeccion diesel","inyección diésel"],["centralitas y electronica","centralitas y electrónica"],["turbo","turbo"],["servicio oficial seat","servicio oficial SEAT"],["servicio cupra","servicio CUPRA"],["recambios originales","recambios originales"],["garantia oficial y campanas de marca","garantía oficial"],["garantia oficial","garantía oficial"]].filter(([k])=>services.includes(k)).map(([,label])=>label);
+    options.push(...extra);
+  }
   const chosen=[...new Set(options)];
   // Prefer one or two distinctive services without repeating the business name.
   const relevant=chosen.filter(x=>!(" "+norm(base)+" ").includes(" "+norm(x)+" "));
-  const selected=relevant.length?relevant:chosen;
+  let selected=relevant.length?relevant:chosen;
+  if(secondBlock){
+    let preferred=[];
+    if(/neumatic|tyres|wheels/.test(norm(name)))preferred=["neumáticos","alineación de dirección","equilibrado de ruedas","cambio de aceite y filtros"];
+    else if(/diesel/.test(norm(name)))preferred=["inyección diésel","diagnosis electrónica","centralitas y electrónica","turbo"];
+    else if(/chapa|pintura/.test(norm(name)))preferred=["chapa y pintura","reparación de carrocería"];
+    else if(/electric/.test(norm(name)))preferred=["electricidad del automóvil","diagnosis electrónica","centralitas y electrónica"];
+    else if(/(^| )man( |$)/.test(norm(name)))preferred=["vehículos industriales","recambios originales","mantenimiento"];
+    else if(id==="e3032f21")preferred=["servicio oficial SEAT","recambios originales","diagnosis electrónica"];
+    else if(id==="907c85e1")preferred=["recambios originales","diagnosis electrónica","mantenimiento"];
+    else if(id==="2d1946cf")preferred=["electricidad del automóvil","mantenimiento"];
+    selected=[...new Set([...preferred.filter(x=>chosen.includes(x)),...selected])];
+  }
   const titleDetail=contact&&hours?"teléfono y horario":contact?"teléfono y ubicación":hours?"horario y ubicación":"ubicación y servicios";
   const landmarks={"89a0785e":"El Osito","8af1ca0e":"Bonaire","8646ff72":"Portal Mediterráneo","5da9b345":"Vidanova Parc","f9c29d18":"Gran Turia"};
   const landmark=landmarks[id];
@@ -52,7 +72,9 @@ function optimizeWorkshop(html,id,production=false){
   // The earlier build contains individually optimized, query-specific titles.
   // Keep the valid ones; only replace titles with a confirmed new differentiator.
   const currentTitle=clean(dec(head.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)?.[1]));
-  const replaceTitle=new Set(["f9c29d18","6042ebef","428562ed","71d7600b"]);
+  if(secondBlock&&id==="e3032f21"&&services.includes("servicio oficial seat"))title=base+" | Taller oficial SEAT | TallerMap";
+  if(secondBlock&&id==="9f8e1e48"&&norm(name).includes("jordi motors")&&norm(local)==="tavernes de la valldigna")title="MAN Jordi Motors en "+local+" | TallerMap";
+  const replaceTitle=new Set(["f9c29d18","6042ebef","428562ed","71d7600b","d039b88b","bcba5d33","e8cdc37e","e3032f21","9f8e1e48","7ac1054e","8fe28d11","8a26b913","54fe56e4","5a163e9b"]);
   if(production&&!replaceTitle.has(id)&&currentTitle.length>=30&&currentTitle.length<=65)title=currentTitle;
 
   if(!title)throw Error(id+": cannot form intact title");
