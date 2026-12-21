@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-12-21",
+  "actualizados": [
+    {
+      "id": "4f14b870-13c1-4465-8497-50b5d047cf43",
+      "nombre": "Chapa y Pintura Abellán",
+      "horario": "L-V 08:30–13:30 y 15:30–20:30; S-D cerrado",
+      "fuentes": [
+        "https://www.paginasamarillas.es/f/el-pinos-pinoso/talleres-abellan-chapa-y-pintura_021838990_000000001.html",
+        "https://firmania.es/pinoso/talleres-abell%C3%A1n-chapa-y-pintura-1346409",
+        "https://mcmpinoso.com/data-content/uploads/2025/07/Revista-Fiestas-Pedania-Ubeda.pdf#page=35",
+        "https://carfy.es/talleres/alicante/el-pinoso-pinos/talleres-abellan-1371"
+      ],
+      "verificacion": "UPDATE condicionado devolvió ID y JSON semanal; teléfono móvil y dirección corroborados; fijo alternativo consta en Carfy"
+    }
+  ],
+  "descartados": [],
+  "limitaciones": "Auditorías recientes localizadas, no revisadas íntegramente; lote nuevo pendiente."
+}
