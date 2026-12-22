@@ -10,4 +10,6 @@ node scripts/audit-analytics-consent.mjs --fix
 rm scripts/audit-analytics-consent.mjs
 node scripts/fix-valencia-context-buttons.mjs
 rm scripts/fix-valencia-context-buttons.mjs
+node scripts/index-insignias.mjs
+rm scripts/index-insignias.mjs
 rm scripts/build-vercel.sh

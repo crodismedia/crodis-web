@@ -156,7 +156,20 @@
       <div id="v4-openseo-results" class="v4-csv-preview"></div>
       <p><a href="https://app.openseo.so/p/eeffbd6b-b906-41af-abdf-65b56e3d3163/audit" target="_blank" rel="noopener noreferrer">Abrir OpenSEO</a></p>
     </section>
-    <section id="v4-seo-audit" class="v4-csv-import" aria-labelledby="v4-seo-title">
+    <section class="v4-csv-import" id="enlaces-v4">
+<h2>Insignias y enlaces externos</h2>
+<p>Abre la web del taller y comprueba si enlaza a su ficha. Registra la URL de la página de origen. El historial recoge revisiones manuales.</p>
+<button type="button" class="v4-btn v4-primary" id="ev-load">Cargar y actualizar</button>
+<p role="status" id="ev-msg"></p>
+<div id="ev-data" hidden>
+<p id="ev-kpi"></p>
+<details><summary>Evolución mensual e historial</summary><div id="ev-month"></div><div style="max-height:230px;overflow:auto;overflow-wrap:anywhere" id="ev-log"></div></details>
+<div class="v4-actions"><input id="ev-q" type="search" placeholder="Taller, municipio o dominio" aria-label="Buscar taller o dominio">
+<select id="ev-filter" aria-label="Filtrar revisiones"><option>Con web</option><option>Todos</option><option>Sin web</option><option>Sin revisar</option><option>Activo</option><option>Retirado</option><option>Sin enlace</option><option>Pendiente</option></select></div>
+<div id="ev-list"></div>
+<div class="v4-actions"><button type="button" class="v4-btn" id="ev-prev">Anterior</button><span id="ev-page"></span><button type="button" class="v4-btn" id="ev-next">Siguiente</button></div>
+</div></section>
+<section id="v4-seo-audit" class="v4-csv-import" aria-labelledby="v4-seo-title">
       <h2 id="v4-seo-title">🔎 Auditor SEO</h2>
       <div class="v4-csv-help">Audita <strong>todo TallerMap de forma global</strong>: portada, provincias, municipios, servicios, talleres y desguaces. Revisa title, description, robots, canonical, H1, contenido, imágenes ALT, enlaces y JSON-LD. La auditoría es solo lectura; “Corregir y guardar” aplica únicamente arreglos automáticos seguros.</div>
       <div class="v4-actions"><button id="v4-seo-ejecutar" class="v4-btn v4-primary" type="button">Ejecutar Auditor SEO</button><button id="v4-seo-corregir" class="v4-btn v4-green" type="button">Corregir y guardar</button></div>
@@ -315,5 +328,6 @@ $('stop').onclick=()=>{stop=true};$('export').onclick=()=>{const fields=['url','
 </script>
 <script src="../js/admin-openseo.js?v=20261217-4" defer></script>
 <script type="module" src="../js/admin-seo-control.js?v=20261217-1"></script>
+<script defer src="/js/admin-enlaces.js?v=1"></script>
 </body>
 </html>
