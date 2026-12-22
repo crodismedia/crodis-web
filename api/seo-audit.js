@@ -43,6 +43,9 @@ export default async function handler(request, response) {
     const auth = await requireAdmin(request);
     if (!auth.ok) return response.status(auth.status).json({ error: auth.error });
 
+    if (request.query?.tmCheck === 'guardian' || request.url?.split('?')[0] === '/api/guardian') {
+      return runGuardian(response);
+    }
     if (request.body?.source === 'openseo') return await openSEOHandler(request, response);
 
     const auditor = new GlobalSEOAuditor(process.cwd());
@@ -88,4 +91,37 @@ export default async function handler(request, response) {
     console.error('seo-audit', error);
     return response.status(500).json({ error: 'No se pudo ejecutar Auditor SEO global', detail: error?.message || String(error) });
   }
+}
+
+function runGuardian(response) {
+  const { QualityGuard } = require('../quality-guard.cjs');
+  const guard = new QualityGuard();
+  guard.log = () => {};
+  guard.generateReport = () => {};
+  const files = guard.getAllFiles();
+  if (!files.some(file => file.startsWith('talleres/') && file.endsWith('.html'))) {
+    return response.status(503).json({ error: 'Faltan las fichas HTML en el despliegue de Guardian' });
+  }
+  guard.getAllFiles = () => files;
+  guard.analyzeProject();
+  const issues = guard.issues || [];
+  const infos = issues.filter(issue => issue.severity === 'info').length;
+  return response.status(200).json({
+    ok: true,
+    source: 'quality-guard.cjs',
+    branch: process.env.VERCEL_GIT_COMMIT_REF || 'main',
+    commit: process.env.VERCEL_GIT_COMMIT_SHA || null,
+    generatedAt: new Date().toISOString(),
+    summary: {
+      score: guard.metrics.score,
+      grade: guard.getGrade(guard.metrics.score),
+      errors: guard.metrics.totalErrors,
+      warnings: guard.metrics.totalWarnings,
+      infos,
+      totalIssues: issues.length
+    },
+    metrics: guard.metrics,
+    issues: issues.slice(0, 500),
+    truncated: issues.length > 500
+  });
 }

@@ -2,10 +2,13 @@
   "buildCommand": "bash scripts/build-vercel.sh",
   "outputDirectory": ".",
   "functions": {
-    "api/guardian.js": {
+    "api/seo-audit.js": {
       "includeFiles": "{talleres,municipios,pages,provincias,servicios,templates,css,js,lib,api}/**/*.{html,htm,js,mjs,cjs,css,ts,jsx,tsx,scss}"
     }
   },
+  "rewrites": [
+    { "source": "/api/guardian", "destination": "/api/seo-audit?tmCheck=guardian" }
+  ],
   "redirects": [
     {
       "source": "/talleres/casanova-miralles-carlos-vinaros-ddfe49c3",
