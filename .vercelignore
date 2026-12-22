@@ -18,3 +18,5 @@ crodis-web-main
 *.txt
 !robots.txt
 talleres-temporal/
+
+!scripts/index-insignias.mjs
