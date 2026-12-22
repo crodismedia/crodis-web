@@ -161,16 +161,16 @@
     origen=null;
   }
 
-  ventana.addEventListener('click',function(evento){
+  ventana.addEventListener('click',evento=>{
     if(performance.now()<suprimirHasta){evento.preventDefault();return;}
     const boton=evento.target.closest('.tm-marca-boton');
     if(boton&&ventana.contains(boton))abrir(boton);
   });
   grande.addEventListener('click',cerrar);
-  overlay.addEventListener('click',function(evento){
+  overlay.addEventListener('click',evento=>{
     if(evento.target===overlay||evento.target.classList.contains('tm-logo-panel'))cerrar();
   });
-  document.addEventListener('keydown',function(evento){
+  document.addEventListener('keydown',evento=>{
     if(!overlay.classList.contains('abierto'))return;
     if(evento.key==='Escape'){evento.preventDefault();cerrar();}
     if(evento.key==='Tab'){evento.preventDefault();grande.focus({preventScroll:true});}

@@ -8,22 +8,26 @@
   const ventana=seccion.querySelector('.tm-marcas-ventana');
   if(!tira||!ventana)return;
 
-  const overlay=document.createElement('div');
-  overlay.className='tm-logo-overlay';
-  overlay.setAttribute('role','dialog');
-  overlay.setAttribute('aria-modal','true');
-  overlay.setAttribute('aria-hidden','true');
-  overlay.setAttribute('aria-labelledby','tm-logo-nombre');
-  overlay.setAttribute('aria-describedby','tm-logo-instruccion');
-  overlay.inert=true;
-  overlay.innerHTML=
-    '<div class="tm-logo-panel">'+
-    '<button class="tm-logo-ampliado" type="button" aria-label="Cerrar insignia ampliada">'+
-    '<img alt="" width="420" height="320" decoding="async"></button>'+
-    '<strong class="tm-logo-nombre" id="tm-logo-nombre"></strong>'+
-    '<p class="tm-logo-instruccion" id="tm-logo-instruccion">Toca de nuevo la insignia para cerrarla</p>'+
-    '</div>';
-  document.body.appendChild(overlay);
+  function crearDialogo(){
+    const overlay=document.createElement('div');
+    overlay.className='tm-logo-overlay';
+    overlay.setAttribute('role','dialog');
+    overlay.setAttribute('aria-modal','true');
+    overlay.setAttribute('aria-hidden','true');
+    overlay.setAttribute('aria-labelledby','tm-logo-nombre');
+    overlay.setAttribute('aria-describedby','tm-logo-instruccion');
+    overlay.inert=true;
+    overlay.innerHTML=
+      '<div class="tm-logo-panel">'+
+      '<button class="tm-logo-ampliado" type="button" aria-label="Cerrar insignia ampliada">'+
+      '<img alt="" width="420" height="320" decoding="async"></button>'+
+      '<strong class="tm-logo-nombre" id="tm-logo-nombre"></strong>'+
+      '<p class="tm-logo-instruccion" id="tm-logo-instruccion">Toca de nuevo la insignia para cerrarla</p>'+
+      '</div>';
+    document.body.appendChild(overlay);
+    return overlay;
+  }
+  const overlay=crearDialogo();
   const botonGrande=overlay.querySelector('.tm-logo-ampliado');
   const imagenGrande=botonGrande.querySelector('img');
   const textoNombre=overlay.querySelector('.tm-logo-nombre');
@@ -100,28 +104,27 @@
     origen=null;
   }
 
-  ventana.addEventListener('click',function(evento){
+  ventana.addEventListener('click',evento=>{
     const boton=evento.target.closest('.tm-marca-boton');
     if(boton&&ventana.contains(boton))abrir(boton);
   });
   botonGrande.addEventListener('click',cerrar);
-  overlay.addEventListener('click',function(evento){
+  overlay.addEventListener('click',evento=>{
     if(evento.target===overlay||evento.target.classList.contains('tm-logo-panel'))cerrar();
   });
-  document.addEventListener('keydown',function(evento){
+  document.addEventListener('keydown',evento=>{
     if(!overlay.classList.contains('abierto'))return;
     if(evento.key==='Escape'){evento.preventDefault();cerrar();}
     if(evento.key==='Tab'){evento.preventDefault();botonGrande.focus({preventScroll:true});}
   });
 
-  fetch('/data/marcas-insignias.json',{cache:'force-cache'})
-    .then(function(resp){
+  async function cargarMarcas(){
+    try{
+      const resp=await fetch('/data/marcas-insignias.json',{cache:'force-cache'});
       if(!resp.ok)throw new Error('Catálogo de insignias no disponible');
-      return resp.json();
-    })
-    .then(function(data){
+      const data=await resp.json();
       if(!data||!Array.isArray(data.marcas)||data.marcas.length<101)throw new Error('Catálogo incompleto');
-      const marcas=data.marcas.filter(function(m){
+      const marcas=data.marcas.filter(m=>{
         return m&&typeof m.nombre==='string'&&typeof m.url==='string'&&
           m.url.startsWith('https://cdn.jsdelivr.net/gh/vehiclespecs/brand-logos@')&&
           /\.(svg|png)$/.test(m.url);
@@ -130,11 +133,12 @@
       tira.replaceChildren(crearBloque(marcas,false),crearBloque(marcas,true));
       seccion.querySelector('.tm-marcas-numero').textContent=String(marcas.length);
       seccion.style.setProperty('--tm-marcas-inicio',(-Math.random()*200).toFixed(2)+'s');
-      seccion.removeAttribute('aria-busy');
-    })
-    .catch(function(error){
+    }catch(error){
       tira.textContent='No se han podido cargar las insignias.';
-      seccion.removeAttribute('aria-busy');
       console.warn('[TallerMap] El carrusel no se ha cargado:',error.message);
-    });
+    }finally{
+      seccion.removeAttribute('aria-busy');
+    }
+  }
+  cargarMarcas();
 })();

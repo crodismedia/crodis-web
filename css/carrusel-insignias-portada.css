@@ -5,7 +5,7 @@ body.tm-fondo-azul .tm-marcas {
   padding:13px 0 18px;
   background:transparent;
 }
-body.tm-fondo-azul .tm-marcas[hidden]{display:none!important}
+body.tm-fondo-azul .tm-marcas[hidden]{display:none}
 .tm-marcas .tm-marcas-tira .tm-marcas-cargando{padding:8px 16px;color:#d7e8f8;font-size:.82rem}
 .tm-marcas[aria-busy="true"] .tm-marcas-tira{animation:none;min-height:48px}
 .tm-marcas .tm-marcas-marco{
@@ -68,14 +68,13 @@ body.tm-fondo-azul .tm-marcas[hidden]{display:none!important}
 .tm-marcas .tm-marca-boton:focus-visible .tm-marca-sello{
   transform:scale(1.12);
 }
-.tm-marcas .tm-marca-boton:hover .tm-marca-sello img,
-.tm-marcas .tm-marca-boton:focus-visible .tm-marca-sello img{
+.tm-marcas .tm-marca-boton:where(:hover, :focus-visible) .tm-marca-sello img{
   filter:drop-shadow(0 0 7px rgba(126,214,255,.75));
 }
 .tm-marcas .tm-marca-item figcaption{
-  position:absolute!important;width:1px!important;height:1px!important;
-  overflow:hidden!important;clip:rect(0,0,0,0)!important;
-  white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;
+  position:absolute;width:1px;height:1px;
+  overflow:hidden;clip:rect(0,0,0,0);
+  white-space:nowrap;margin:-1px;padding:0;border:0;
 }
 @keyframes tm-marcas-desplazar{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 .tm-marcas.tm-marcas-ampliando .tm-marcas-tira{animation-play-state:paused}
@@ -128,7 +127,7 @@ body.tm-fondo-azul .tm-marcas[hidden]{display:none!important}
     overflow-x:auto;-webkit-mask-image:none;mask-image:none;
     scrollbar-color:#7099b4 #112236;
   }
-  .tm-marcas .tm-marcas-duplicado{display:none!important}
+  .tm-marcas .tm-marcas-duplicado{display:none}
   .tm-logo-overlay,.tm-logo-panel,.tm-marca-sello{transition:none!important}
 }
 
@@ -194,35 +193,35 @@ border-color:#e2f1ff;
 body.tm-fondo-azul .tm-marcas .tm-marca-boton .tm-marca-sello,
 body.tm-fondo-azul .tm-marcas .tm-marca-boton:hover .tm-marca-sello,
 body.tm-fondo-azul .tm-marcas .tm-marca-boton:focus-visible .tm-marca-sello{
-background:transparent!important;border:0!important;box-shadow:none!important;
+background:transparent;border:0;box-shadow:none;
 }
-body.tm-fondo-azul .tm-marcas .tm-marca-sello::before{display:none!important}
-body.tm-fondo-azul .tm-marcas .tm-marca-sello::after{background:transparent!important;border:0!important;box-shadow:none!important}
+body.tm-fondo-azul .tm-marcas .tm-marca-sello::before{display:none}
+body.tm-fondo-azul .tm-marcas .tm-marca-sello::after{background:transparent;border:0;box-shadow:none}
 
 /* La luz central actúa sobre el logotipo, sin rellenar su fondo. */
 body.tm-fondo-azul .tm-marcas .tm-marca-sello img{
-filter:brightness(calc(1 + var(--tm-luz-centro,0) * .45)) drop-shadow(0 2px 3px #00000080) drop-shadow(0 0 4px rgba(174,227,255,var(--tm-luz-centro,0)))!important;
+filter:brightness(calc(1 + var(--tm-luz-centro,0) * .45)) drop-shadow(0 2px 3px #00000080) drop-shadow(0 0 4px rgba(174,227,255,var(--tm-luz-centro,0)));
 }
 
 /* Borde visible con interior completamente transparente. */
 body.tm-fondo-azul .tm-marcas .tm-marca-boton .tm-marca-sello{
-background:transparent!important;border:1px solid rgba(172,218,249,.72)!important;
-box-shadow:0 2px 3px rgba(0,0,0,.35)!important;
+background:transparent;border:1px solid rgba(172,218,249,.72);
+box-shadow:0 2px 3px rgba(0,0,0,.35);
 }
 body.tm-fondo-azul .tm-marcas .tm-marca-boton:hover .tm-marca-sello,
 body.tm-fondo-azul .tm-marcas .tm-marca-boton:focus-visible .tm-marca-sello{
-background:transparent!important;border:1px solid #d6f0ff!important;
-box-shadow:0 0 8px rgba(124,214,255,.4)!important;
+background:transparent;border:1px solid #d6f0ff;
+box-shadow:0 0 8px rgba(124,214,255,.4);
 }
 body.tm-fondo-azul .tm-marcas .tm-marca-sello::after{
-background:transparent!important;border:1px solid rgba(217,244,255,.95)!important;
-box-shadow:0 0 9px rgba(123,214,255,.65)!important;
+background:transparent;border:1px solid rgba(217,244,255,.95);
+box-shadow:0 0 9px rgba(123,214,255,.65);
 }
 
 /* Ampliación legible sobre una superficie oscura uniforme. */
-.tm-logo-overlay{background:rgba(2,7,15,.97)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.tm-logo-ampliado img{filter:brightness(1.45) contrast(1.2) drop-shadow(0 0 2px rgba(237,249,255,.7)) drop-shadow(0 6px 16px #000)!important}
-.tm-logo-nombre{color:#fff!important;text-shadow:0 2px 4px #000}
+.tm-logo-overlay{background:rgba(2,7,15,.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.tm-logo-ampliado img{filter:brightness(1.45) contrast(1.2) drop-shadow(0 0 2px rgba(237,249,255,.7)) drop-shadow(0 6px 16px #000)}
+.tm-logo-nombre{color:#fff;text-shadow:0 2px 4px #000}
 
 /* Luz central intensa; desaparece al alejarse del centro. */
 body.tm-fondo-azul .tm-marcas .tm-marca-sello img{
@@ -230,11 +229,11 @@ filter:brightness(calc(1 + var(--tm-luz-centro,0) * 1.35))
 drop-shadow(0 2px 3px #00000080)
 drop-shadow(0 0 3px rgba(240,252,255,var(--tm-luz-centro,0)))
 drop-shadow(0 0 9px rgba(117,222,255,var(--tm-luz-centro,0)))
-drop-shadow(0 0 16px rgba(55,166,255,var(--tm-luz-centro,0)))!important;
+drop-shadow(0 0 16px rgba(55,166,255,var(--tm-luz-centro,0)));
 }
 body.tm-fondo-azul .tm-marcas .tm-marca-sello::after{
-background:transparent!important;border:2px solid #e9fbff!important;
-box-shadow:0 0 5px #fff,0 0 13px #7bdfff,0 0 24px #389eff,inset 0 0 5px #aeefff!important;
+background:transparent;border:2px solid #e9fbff;
+box-shadow:0 0 5px #fff,0 0 13px #7bdfff,0 0 24px #389eff,inset 0 0 5px #aeefff;
 }
 
 /* Reflejo de espejo ligado a la luz del centro, con desvanecimiento. */
@@ -255,7 +254,7 @@ filter:brightness(calc(1 + var(--tm-luz-centro,0) * 1.0125))
 drop-shadow(0 2px 3px #00000080)
 drop-shadow(0 0 3px rgba(240,252,255,calc(var(--tm-luz-centro,0) * .75)))
 drop-shadow(0 0 9px rgba(117,222,255,calc(var(--tm-luz-centro,0) * .75)))
-drop-shadow(0 0 16px rgba(55,166,255,calc(var(--tm-luz-centro,0) * .75)))!important;
+drop-shadow(0 0 16px rgba(55,166,255,calc(var(--tm-luz-centro,0) * .75)));
 }
 body.tm-fondo-azul .tm-marcas .tm-marca-sello::after{
 opacity:calc(var(--tm-luz-centro,0) * .75);
@@ -265,17 +264,17 @@ opacity:calc(var(--tm-luz-centro,0) * .75);
 body.tm-fondo-azul .tm-marcas .tm-marca-boton[aria-label="Ampliar insignia de Peugeot"] .tm-marca-sello img{
 filter:brightness(0) invert(1)
 drop-shadow(0 2px 3px #00000080)
-drop-shadow(0 0 9px rgba(117,222,255,calc(var(--tm-luz-centro,0) * .75)))!important;
+drop-shadow(0 0 9px rgba(117,222,255,calc(var(--tm-luz-centro,0) * .75)));
 }
 .tm-logo-ampliado img[alt="Insignia de Peugeot"]{
-filter:brightness(0) invert(1) drop-shadow(0 3px 8px #00000080)!important;
+filter:brightness(0) invert(1) drop-shadow(0 3px 8px #00000080);
 }
 
 /* Nombre visible solo cerca del centro, sincronizado con la luz. */
 body.tm-fondo-azul .tm-marcas .tm-marca-item figcaption{
-position:absolute!important;top:100%!important;left:50%!important;
-width:100px!important;height:auto!important;clip:auto!important;
-overflow:visible!important;margin:4px 0 0!important;padding:0!important;
+position:absolute;top:100%;left:50%;
+width:100px;height:auto;clip:auto;
+overflow:visible;margin:4px 0 0;padding:0;
 transform:translateX(-50%);font-size:11px;line-height:16px;font-weight:700;
 color:#fff;text-align:center;text-shadow:0 1px 4px #000;
 opacity:var(--tm-luz-centro,0);pointer-events:none;
@@ -289,19 +288,19 @@ body.tm-fondo-azul .tm-marcas .tm-marcas-ventana{padding-bottom:34px}
  .tm-marcas .tm-marca-sello img{transition:filter .4s}
 }
 @media(max-width:750px){
- body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) .tm-marca-sello img{filter:none!important}
- body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) [aria-label="Ampliar insignia de Peugeot"] .tm-marca-sello img{filter:brightness(0) invert(1)!important}
+ body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) .tm-marca-sello img{filter:none}
+ body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) [aria-label="Ampliar insignia de Peugeot"] img{filter:brightness(0) invert(1)}
  body.tm-fondo-azul .tm-marcas .tm-marca-item:not(.tm-en-centro) .tm-marca-sello{-webkit-box-reflect:none}
 }
 
 /* Movimiento nativo: gesto táctil y ciclo continuo comparten la misma posición. */
 .tm-marcas.tm-marcas-nativo .tm-marcas-ventana{
-  overflow-x:auto;overflow-y:hidden;scroll-behavior:auto!important;
+  overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;
   scroll-snap-type:none;scrollbar-width:none;overscroll-behavior-x:contain;
   touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;
 }
 .tm-marcas.tm-marcas-nativo .tm-marcas-ventana::-webkit-scrollbar{display:none}
-.tm-marcas.tm-marcas-nativo .tm-marcas-tira{animation:none!important;transform:none!important;will-change:auto}
+.tm-marcas.tm-marcas-nativo .tm-marcas-tira{animation:none;transform:none;will-change:auto}
 .tm-marcas.tm-marcas-nativo .tm-marca-boton{touch-action:pan-x pan-y}
 .tm-marcas.tm-marcas-nativo .tm-marca-sello img{user-select:none;-webkit-user-drag:none}
 @media(prefers-reduced-motion:reduce){

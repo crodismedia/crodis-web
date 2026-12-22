@@ -36,13 +36,13 @@ h1{font-size:clamp(2rem,5vw,4.4rem);line-height:1.04;margin:12px 0 20px;font-wei
 .insignia-ampliada:focus-visible{outline:4px solid #ffc16a;outline-offset:6px}
 .insignia-nombre{font-size:clamp(1.45rem,4vw,2rem);font-weight:850;color:#fff;text-align:center;letter-spacing:.015em}
 .insignia-ayuda{margin:0;text-align:center;font-size:.95rem;color:#d3e4ee}
-@media(prefers-reduced-motion:reduce){.insignia-overlay,.insignia-panel{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.insignia-overlay,.insignia-panel{transition:none}}
 
 .notas{max-width:860px;margin:27px auto 0;text-align:center;color:#b8c8d7;font-size:.92rem}
 .notas a{color:#c6e7ff}
 .pildora{display:inline-block;padding:6px 13px;border:1px solid #ffffff41;border-radius:99px;background:#ffffff14;color:#b8eeff;font-weight:800;font-size:.81rem}
 @media(max-width:600px){:root{--marca-ancho:98px;--marca-separacion:11px}.pagina-demo{padding:26px 12px}.encabezado{margin:48px auto 26px}h1{font-size:2.5rem}.banner-marcas{border-radius:19px;padding-top:20px}.banner-barra{padding:0 15px 18px}.marca-sello{height:75px;padding:10px}.marca-item figcaption{font-size:.69rem}}
-@media(prefers-reduced-motion:reduce){.insignias-cinta{animation:none!important;transform:none!important}.ventana-carrusel{overflow-x:auto;mask-image:none;-webkit-mask-image:none;scrollbar-color:#739bb3 #142538}}
+@media(prefers-reduced-motion:reduce){.insignias-cinta{animation:none;transform:none}.ventana-carrusel{overflow-x:auto;mask-image:none;-webkit-mask-image:none;scrollbar-color:#739bb3 #142538}}
 
 
 /* VERSION 2 - CINTA COMPACTA PREMIUM.
@@ -117,9 +117,9 @@ body::before{
 .marca-accion:focus-visible{outline:3px solid #ffbd66;outline-offset:3px}
 /* El nombre se conserva en el HTML y en el modal, pero no ocupa espacio en la cinta. */
 .marca-item figcaption{
-  position:absolute!important;width:1px!important;height:1px!important;
-  overflow:hidden!important;margin:-1px!important;padding:0!important;
-  clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;
+  position:absolute;width:1px;height:1px;
+  overflow:hidden;margin:-1px;padding:0;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0;
 }
 .versiones{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:0 0 20px}
 .versiones a{display:inline-flex;align-items:center;min-height:39px;padding:8px 15px;border-radius:99px;
@@ -137,5 +137,5 @@ body::before{
   
 }
 @media(prefers-reduced-motion:reduce){
-  .marca-sello{transition:none!important}
+  .marca-sello{transition:none}
 }

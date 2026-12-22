@@ -117,53 +117,53 @@ body.tm-fondo-azul .selector-provincia:hover {
 
 /* Cabecera compacta del directorio unificado en móvil. */
 @media(max-width:1050px){
-body.tm-fondo-azul:has(#form-buscar)>header.cabecera{position:relative!important;top:auto!important}
-body.tm-fondo-azul:has(#form-buscar) .cabecera-contenido{padding-top:10px;padding-bottom:10px;gap:10px!important}
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{width:100%;gap:8px 16px!important}
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu a{padding:8px 0!important;font-size:14px!important}
+body.tm-fondo-azul:has(#form-buscar)>header.cabecera{position:relative;top:auto}
+body.tm-fondo-azul:has(#form-buscar) .cabecera-contenido{padding-top:10px;padding-bottom:10px;gap:10px}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{width:100%;gap:8px 16px}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu a{padding:8px 0;font-size:14px}
 }
 
 /* Opciones del menú del directorio en una columna en móvil. */
 @media(max-width:750px){
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{flex-direction:column!important;align-items:stretch!important;gap:0!important}
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu a{display:block!important;width:100%;padding:10px 12px!important;border-bottom:1px solid #dfe6ef}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{flex-direction:column;align-items:stretch;gap:0}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu a{display:block;width:100%;padding:10px 12px;border-bottom:1px solid #dfe6ef}
 }
 
 /* Desplegable móvil compacto alineado con el botón del menú. */
 @media(max-width:1050px){
 body.tm-fondo-azul .cabecera .menu-movil-panel{
-left:auto!important;right:12px!important;width:min(280px,calc(100vw - 24px))!important;
-box-sizing:border-box!important;padding:10px 12px 14px!important;border:1px solid #dfe6ef!important;
-border-radius:12px!important;max-height:calc(100dvh - 84px);overflow-y:auto;
+left:auto;right:12px;width:min(280px,calc(100vw - 24px));
+box-sizing:border-box;padding:10px 12px 14px;border:1px solid #dfe6ef;
+border-radius:12px;max-height:calc(100dvh - 84px);overflow-y:auto;
 }
-body.tm-fondo-azul .cabecera .menu-movil-panel a{padding:11px 12px!important;font-size:15px!important}
+body.tm-fondo-azul .cabecera .menu-movil-panel a{padding:11px 12px!important;font-size:15px}
 }
 
 /* El directorio usa un menú plegable, no una lista permanente. */
 @media(max-width:1050px){
-body.tm-fondo-azul:has(#form-buscar)>header.cabecera{position:relative!important}
-body.tm-fondo-azul:has(#form-buscar) .cabecera-contenido{position:relative;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;min-height:64px}
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{display:none!important}
-body.tm-fondo-azul:has(#form-buscar) .menu-movil-control{display:block!important;position:absolute;width:1px;height:1px;opacity:0}
-body.tm-fondo-azul:has(#form-buscar) .menu-movil-label{display:flex!important;align-items:center;justify-content:center;margin-left:auto;width:44px;height:44px;border:1px solid #dfe6ef;border-radius:10px;background:#fff;color:#071a33;cursor:pointer}
+body.tm-fondo-azul:has(#form-buscar)>header.cabecera{position:relative}
+body.tm-fondo-azul:has(#form-buscar) .cabecera-contenido{position:relative;flex-direction:row;flex-wrap:nowrap;align-items:center;min-height:64px}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{display:none}
+body.tm-fondo-azul:has(#form-buscar) .menu-movil-control{display:block;position:absolute;width:1px;height:1px;opacity:0}
+body.tm-fondo-azul:has(#form-buscar) .menu-movil-label{display:flex;align-items:center;justify-content:center;margin-left:auto;width:44px;height:44px;border:1px solid #dfe6ef;border-radius:10px;background:#fff;color:#071a33;cursor:pointer}
 body.tm-fondo-azul:has(#form-buscar) .menu-movil-label .solo-lectores{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
 body.tm-fondo-azul:has(#form-buscar) .menu-movil-icono::before{content:"☰";font-size:26px}
 body.tm-fondo-azul:has(#form-buscar) .menu-movil-control:checked+.menu-movil-label .menu-movil-icono::before{content:"×";font-size:32px}
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu-movil-panel{display:none!important;position:absolute!important;top:100%!important;z-index:1000;background:#fff;color:#071a33;box-shadow:0 12px 28px #071a3333}
-body.tm-fondo-azul:has(#form-buscar) .menu-movil-control:checked~.menu-movil-panel{display:flex!important;flex-direction:column;gap:2px}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu-movil-panel{display:none;position:absolute;top:100%;z-index:1000;background:#fff;color:#071a33;box-shadow:0 12px 28px #071a3333}
+body.tm-fondo-azul:has(#form-buscar) .menu-movil-control:checked~.menu-movil-panel{display:flex;flex-direction:column;gap:2px}
 body.tm-fondo-azul:has(#form-buscar) .menu-movil-panel a{color:#071a33;text-decoration:none}
 body.tm-fondo-azul:has(#form-buscar) .menu-movil-panel .menu-movil-registro{background:#1457d9;color:#fff;border-radius:8px;text-align:center}
 }
 @media(min-width:1051px){
-body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{display:flex!important;flex-direction:row!important;align-items:center;width:auto}
-body.tm-fondo-azul:has(#form-buscar) .menu-movil-label,body.tm-fondo-azul:has(#form-buscar) .menu-movil-panel,body.tm-fondo-azul:has(#form-buscar) .menu-movil-control{display:none!important}
+body.tm-fondo-azul:has(#form-buscar) .cabecera .menu{display:flex;flex-direction:row;align-items:center;width:auto}
+body.tm-fondo-azul:has(#form-buscar) .menu-movil-label,body.tm-fondo-azul:has(#form-buscar) .menu-movil-panel,body.tm-fondo-azul:has(#form-buscar) .menu-movil-control{display:none}
 }
 
 /* Navegación de escritorio visible y legible sobre cabecera blanca. */
 @media(min-width:1051px){
-body.tm-fondo-azul .cabecera .menu{display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:row!important;align-items:center;gap:18px!important}
-body.tm-fondo-azul .cabecera .menu a{display:block!important;color:#071a33!important;opacity:1!important;visibility:visible!important;text-shadow:none!important;white-space:nowrap}
-body.tm-fondo-azul .cabecera .menu a:hover{color:#1457d9!important}
+body.tm-fondo-azul .cabecera .menu{display:flex;visibility:visible;opacity:1;flex-direction:row;align-items:center;gap:18px}
+body.tm-fondo-azul .cabecera .menu a{display:block;color:#071a33;opacity:1;visibility:visible;text-shadow:none;white-space:nowrap}
+body.tm-fondo-azul .cabecera .menu a:hover{color:#1457d9}
 body.tm-fondo-azul .cabecera .cabecera-contenido{display:flex;align-items:center;justify-content:space-between}
 }
 

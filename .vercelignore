@@ -20,3 +20,7 @@ crodis-web-main
 talleres-temporal/
 
 !scripts/index-insignias.mjs
+
+# Guardian verifica estos archivos antes de empaquetar la web.
+!README.md
+!.gitignore

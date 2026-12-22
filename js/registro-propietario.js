@@ -17,18 +17,22 @@
     // correo verificado como criterio único de propiedad de la futura ficha.
     const cliente = window.supabaseClient;
     const fromOriginal = cliente.from.bind(cliente);
-    cliente.from = function (tabla) {
-        const builder = fromOriginal(tabla);
-        if (tabla !== "solicitudes_alta_taller" || !builder?.insert) return builder;
-
+    function insertarConEmail(builder) {
         const insertOriginal = builder.insert.bind(builder);
-        builder.insert = function (valores, opciones) {
+        return function insertarConCorreo(valores, opciones) {
             const correo = String(email.value || emailEnviado || "").trim().toLowerCase();
             const filas = Array.isArray(valores)
                 ? valores.map((fila) => ({ ...fila, email: correo }))
                 : { ...valores, email: correo };
             return insertOriginal(filas, opciones);
         };
+    }
+
+    cliente.from = function desdeTabla(tabla) {
+        const builder = fromOriginal(tabla);
+        if (tabla !== "solicitudes_alta_taller" || !builder?.insert) return builder;
+
+        builder.insert = insertarConEmail(builder);
         return builder;
     };
 
