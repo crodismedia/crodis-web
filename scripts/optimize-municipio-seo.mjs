@@ -1826,7 +1826,9 @@ function resolveOpenSeoNotices(){
  for(const u of g["canonicalized-page"]){const expected=u.endsWith("/servicios/index.html")?origin+"/servicios/":origin+"/";if(canonical(read(u))===expected&&exists(expected))stats.canonical++;else skipped.push({type:"canonical",u,reason:"Unexpected alias canonical"})}
  const provinces={"03":{name:"Alicante",url:origin+"/provincias/alicante.html",rows:[]},"12":{name:"Castellón",url:origin+"/provincias/castellon.html",rows:[]},"46":{name:"Valencia",url:origin+"/provincias/valencia.html",rows:[]}};
  const owners=new Map();for(const r of results){for(const m of r.html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article\s*>/gi)){const op=m[0].match(/^<article\b[^>]*>/i)[0];if(!attr(op,"class").split(/\s+/).includes("taller-card"))continue;const a=m[0].match(/<h3\b[^>]*>\s*(<a\b[^>]*>)([\s\S]*?)<\/a\s*>/i);if(!a)continue;const href=attr(a[1],"href");try{const p=route(href).replace(/\/$/,"");if(!/^\/talleres\/[^/]+$/.test(p))continue;const u=origin+p;const prev=owners.get(u)??[];prev.push(r);owners.set(u,prev)}catch{}}}
- for(const u of g["deep-page"]){try{
+ const audit21=JSON.parse(fs.readFileSync(new URL("./openseo-20261221.json",import.meta.url),"utf8"));
+ const directTargets=new Set([...g["deep-page"],...audit21["deep-page"].map(p=>origin+p)]);
+ for(const u of directTargets){try{
   const h=read(u);valid(h,u);
   let r,b;if(u.includes("/municipios/"))r=results.find(r=>u===origin+"/municipios/"+r.file);else{b=biz(h,u);const own=owners.get(u)??[];if(own.length===1)r=own[0];if(!r&&b){const crumbs=schema(h).find(x=>x["@type"]==="BreadcrumbList")?.itemListElement??[];r=results.find(r=>crumbs.some(x=>x.item===origin+"/municipios/"+r.file));}}
   if(!r||!provinces[r.code.slice(0,2)]||!r.count)throw Error("Missing verified municipal association");
@@ -1845,7 +1847,7 @@ function resolveOpenSeoNotices(){
  }
  const home=read(origin+"/");const homeLinks=[...home.matchAll(/<a\b[^>]*>/gi)].map(m=>attr(m[0],"href"));if(!Object.values(provinces).every(v=>homeLinks.some(h=>{try{return route(h)===route(v.url)}catch{return false}})))throw Error("Missing direct homepage route to province");
  if(!process.argv.includes("--dry-run"))for(const [f,h] of pending)if(fs.readFileSync(f,"utf8")!==h)fs.writeFileSync(f,h,"utf8");
- console.log("OPENSEO NOTICE SUMMARY "+JSON.stringify({targets:Object.values(g).reduce((s,a)=>s+a.length,0),...stats,files:pending.size,provinceDepth:Object.values(provinces).map(v=>({province:v.name,targets:v.rows.length})),skipped}));
+ console.log("OPENSEO NOTICE SUMMARY "+JSON.stringify({targets:Object.values(g).reduce((s,a)=>s+a.length,0)+directTargets.size-g["deep-page"].length,...stats,files:pending.size,provinceDepth:Object.values(provinces).map(v=>({province:v.name,targets:v.rows.length})),skipped}));
 }
 resolveOpenSeoNotices();
 

@@ -24,3 +24,5 @@ talleres-temporal/
 # Guardian verifica estos archivos antes de empaquetar la web.
 !README.md
 !.gitignore
+!scripts/openseo-20261221.json
+!scripts/verify-openseo-20261221.mjs

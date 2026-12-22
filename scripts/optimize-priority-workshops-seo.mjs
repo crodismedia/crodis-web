@@ -472,10 +472,12 @@ function optimizeWorkshop(html,id,production=false){
   const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
   const format=a=>a.length===1?a[0]:a.slice(0,-1).join(", ")+" y "+a.at(-1);
   const facts=n=>n?`Servicios: ${selected.slice(0,n).join(", ")}. `:"";
+  // Conservar dirección y servicios antes de reducir la lista.
+  const fitSnippet = value => value.length <= 160 ? value : value.replace(/\. Consulta (teléfono|horario|cómo llegar)\b/, (_,word)=>". "+cap(word));
   let desc;
   // Try descriptive service snippets and the public address; never cut a sentence mid-word.
-  for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}${street?", "+street:""}. ${facts(n)}${cta}`;if(d.length<=165&&d.length>=70&&n>0)desc=d}
-  if(!desc){for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}. ${facts(n)}${cta}`;if(d.length<=165&&d.length>=70)desc=d}}
+  for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}${street?", "+street:""}. ${facts(n)}${cta}`;if(fitSnippet(d).length<=160&&d.length>=70&&n>0)desc=fitSnippet(d)}
+  if(!desc){for(let n=Math.min(3,selected.length);n>=0&&!desc;n--){const d=`${base}. ${facts(n)}${cta}`;if(fitSnippet(d).length<=160&&d.length>=70)desc=fitSnippet(d)}}
   if(thirdBlock&&id==="a809a234"&&schema["@type"]==="AutoDealer")desc=`${base}, Avenida Teular, s/n. Venta de vehículos nuevos y de ocasión. ${cta}`;
   if(!desc)throw Error(id+": cannot form complete description");
   // Preserve the five previously tailored high-priority commercial-centre/location snippets;
@@ -483,7 +485,7 @@ function optimizeWorkshop(html,id,production=false){
   const preservedDescriptions=new Set(["89a0785e","8af1ca0e","8646ff72","8efce4f1","5da9b345"]);
   const currentMeta=[...head.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).find(m=>attr(m,"name").toLowerCase()==="description");
   const currentDesc=clean(attr(currentMeta??"","content"));
-  if(production&&preservedDescriptions.has(id)&&currentDesc.length>=70&&currentDesc.length<=165&&(hours||!/\bhorario\b/i.test(currentDesc)))desc=currentDesc;
+  if(production&&preservedDescriptions.has(id)&&currentDesc.length>=70&&fitSnippet(currentDesc).length<=160&&(hours||!/\bhorario\b/i.test(currentDesc)))desc=fitSnippet(currentDesc);
 
   const sdDescription=`${base}.${selected.length?" Servicios: "+selected.slice(0,4).join(", ")+".":""}`;
   // Keep the business identity, address, telephone, services and hours intact.
