@@ -406,7 +406,7 @@ class JSAnalyzer {
         type: 'security',
         severity: 'error',
         line: 0,
-        message: 'Uso de eval() detectado (riesgo de seguridad)'
+        message: 'Uso de eval detectado (riesgo de seguridad)'
       });
     }
 
