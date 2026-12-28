@@ -1,0 +1,290 @@
+{
+  "norauto-alicante-fortuny-alicante-25137b61": {
+    "text": "Una opción para realizar revisiones periódicas y cambiar neumáticos.",
+    "services": [
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "villenauto-compraventa-y-taller-villena-b5482ca2": {
+    "text": "Combina mantenimiento mecánico y compraventa de vehículos de ocasión.",
+    "services": [
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Venta vehiculos ocasion"
+    ]
+  },
+  "nuevo-auto-alcoy-s-l-alcoi-f12f1aff": {
+    "text": "Su oferta abarca desde el mantenimiento hasta la chapa y pintura.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Chapa y pintura",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "bosch-car-service-electromecanica-e-inyeccion-cortijo-sanchez-orihuela-4c46839e": {
+    "text": "Una opción para localizar averías electrónicas y problemas eléctricos.",
+    "services": [
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Mecánica general",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "autofima-petrer-cfce3580": {
+    "text": "Reúne servicios de taller y venta de vehículos nuevos y usados.",
+    "services": [
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Venta vehiculos nuevos",
+      "Venta vehiculos ocasion"
+    ]
+  },
+  "taller-de-coches-grw-garage-benejuzar-8a6029c1": {
+    "text": "Además del mantenimiento habitual, ofrece montaje de accesorios.",
+    "services": [
+      "Mecánica general",
+      "Montaje de accesorios",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "autocentro-majid-granja-de-rocamora-8dcb997f": {
+    "text": "Permite combinar el cambio de aceite y filtros con la revisión de frenos y neumáticos.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "taller-mediterraneo-albir-e32dcb79": {
+    "text": "Combina reparaciones mecánicas con trabajos de carrocería y pintura.",
+    "services": [
+      "Chapa y pintura",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "euromaster-benissa-neumaticos-a-g-f-benissa-98e1a6f9": {
+    "text": "Una opción especialmente orientada a neumáticos y mecánica rápida.",
+    "services": [
+      "Mecanica rapida",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "neumago-mecanica-y-neumaticos-laufenn-san-vicente-del-raspeig-0a6489ac": {
+    "text": "Su oferta se centra en neumáticos, revisiones y mantenimiento habitual.",
+    "services": [
+      "Mecanica rapida",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "realcar-vila-real-vila-real-b5166d5d": {
+    "text": "Combina diagnosis electrónica, mantenimiento y trabajos de chapa y pintura.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Chapa y pintura",
+      "Diagnosis electrónica",
+      "Mecánica general",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "yasmin-cars-taller-castello-de-la-plana-6c0fde7f": {
+    "text": "Destaca por incluir revisión pre-ITV, electricidad y diagnosis electrónica.",
+    "services": [
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Mecánica general",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Tasacion vehiculos",
+      "Venta vehiculos ocasion"
+    ]
+  },
+  "vilavella-motors-s-l-la-vilavella-6d750a3a": {
+    "text": "Atiende vehículos industriales y ofrece trabajos de carrocería y montaje de accesorios.",
+    "services": [
+      "Mecánica general",
+      "Montaje de accesorios",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado",
+      "Vehículos industriales"
+    ]
+  },
+  "talleres-noulas-s-l-nules-a45d403f": {
+    "text": "Reúne mecánica, neumáticos y reparación de carrocería.",
+    "services": [
+      "Chapa y pintura",
+      "Mecánica general",
+      "Neumáticos",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "ayalauto-san-rafael-del-rio-7241d78a": {
+    "text": "Una opción local para reparaciones mecánicas y trabajos de pintura.",
+    "services": [
+      "Chapa y pintura",
+      "Mecánica general",
+      "Reparación de carrocería"
+    ]
+  },
+  "taller-l-aqueducte-la-vall-d-uixo-cd5b2aca": {
+    "text": "Su oferta abarca la reparación de motores, cajas de cambio y suspensiones.",
+    "services": [
+      "Caja de cambios",
+      "Electricidad del automóvil",
+      "Frenos",
+      "Mecánica general",
+      "Reparación de motor",
+      "Revisión y mantenimiento programado",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "automocion-silvan-s-l-vinaros-9f507196": {
+    "text": "Atiende automóviles y motocicletas, además de ofrecer recambios.",
+    "services": [
+      "Chapa y pintura",
+      "Diagnosis electrónica",
+      "Mecánica general",
+      "Motocicletas",
+      "Recambios",
+      "Reparación de carrocería",
+      "Venta vehiculos ocasion"
+    ]
+  },
+  "morales-air-cooled-benicassim-8adb159b": {
+    "text": "Especialmente interesante para propietarios de vehículos clásicos con motores refrigerados por aire.",
+    "services": [
+      "Mecánica general",
+      "Motores refrigerados por aire",
+      "Revisión y mantenimiento programado",
+      "Vehiculos clasicos"
+    ]
+  },
+  "auto-tena-almassora-4630d8a5": {
+    "text": "Combina mantenimiento periódico y reparación de carrocería.",
+    "services": [
+      "Chapa y pintura",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-esteban-traver-sant-joan-de-moro-f7c363a2": {
+    "text": "Complementa la mecánica con asistencia en carretera y limpieza especializada.",
+    "services": [
+      "Grúa y asistencia en carretera",
+      "Lavado y detailing",
+      "Mecánica general",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-framber-gomez-s-l-tavernes-blanques-6fcc3656": {
+    "text": "Combina mecánica, mantenimiento y venta de vehículos nuevos y de ocasión.",
+    "services": [
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Venta vehiculos nuevos",
+      "Venta vehiculos ocasion"
+    ]
+  },
+  "talleres-aldauto-s-l-aldaia-7163e39b": {
+    "text": "Destaca por su variedad de servicios de electricidad, diagnosis y suspensión.",
+    "services": [
+      "Baterías",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "tecnocar-ontinyent-ontinyent-4b0de80c": {
+    "text": "Una alternativa práctica para el mantenimiento habitual, los frenos y los neumáticos.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "ancos-benaguasil-003fc533": {
+    "text": "Su oferta mecánica incluye diagnosis electrónica y trabajos en cajas de cambio.",
+    "services": [
+      "Caja de cambios",
+      "Cambio de aceite y filtros",
+      "Diagnosis electrónica",
+      "Frenos",
+      "Mecánica general",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "radiadores-reus-s-l-valencia-63b8cc84": {
+    "text": "Especialmente interesante para problemas de refrigeración y aire acondicionado.",
+    "services": [
+      "Aire acondicionado",
+      "Escape y catalizador",
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Sistema de refrigeración"
+    ]
+  },
+  "ruedas-y-llantas-ferpas-s-l-quart-de-poblet-72fff30c": {
+    "text": "Una opción para reparar llantas y atender vehículos industriales.",
+    "services": [
+      "Mecánica general",
+      "Neumáticos",
+      "Reparacion llantas",
+      "Vehículos industriales"
+    ]
+  },
+  "taller-savoy-oliva-1a270dbb": {
+    "text": "Reúne servicios de mantenimiento preventivo como el cambio de aceite y filtros y la revisión de frenos.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "vico-projects-riba-roja-de-turia-ddaa09a6": {
+    "text": "Combina reparación de motores, carrocería y personalización de vehículos.",
+    "services": [
+      "Chapa y pintura",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Reparación de motor",
+      "Revisión y mantenimiento programado",
+      "Tuning y personalización"
+    ]
+  },
+  "talleres-rafael-andres-navarres-08ee2674": {
+    "text": "Una alternativa local para mantenimiento y sustitución de neumáticos.",
+    "services": [
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "segarra-automocio-benifaio-1d8cac52": {
+    "text": "Ofrece una combinación práctica de mantenimiento, baterías y neumáticos.",
+    "services": [
+      "Baterías",
+      "Cambio de aceite y filtros",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  }
+}
