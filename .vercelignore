@@ -26,3 +26,5 @@ talleres-temporal/
 !.gitignore
 !scripts/openseo-20261221.json
 !scripts/verify-openseo-20261221.mjs
+!scripts/resumenes-talleres.mjs
+!scripts/resumenes-talleres.json
