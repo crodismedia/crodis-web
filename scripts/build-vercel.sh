@@ -16,6 +16,8 @@ node scripts/index-insignias.mjs
 rm scripts/index-insignias.mjs
 node scripts/verify-openseo-20261221.mjs
 rm scripts/verify-openseo-20261221.mjs scripts/openseo-20261221.json
+node scripts/indices-locales.mjs
+rm scripts/indices-locales.mjs
 # Comprobar los metadatos de origen antes de retirar los archivos privados.
 if [[ "${VERCEL:-}" == "1" ]]; then
   node --input-type=commonjs <<'NODE'
