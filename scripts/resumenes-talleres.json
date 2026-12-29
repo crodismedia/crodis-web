@@ -286,5 +286,411 @@
       "Neumáticos",
       "Revisión y mantenimiento programado"
     ]
+  },
+  "autocevi-sociedad-limitada-caudete-de-las-fuentes-f22d60d6": {
+    "text": "Una opción práctica para realizar el mantenimiento periódico y revisar frenos y neumáticos.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "electrotaller-alberola-tavernes-de-la-valldigna-0384d9e2": {
+    "text": "Combina mecánica general y diagnosis electrónica para atender averías eléctricas del automóvil.",
+    "services": [
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Mecánica general",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "ferto-silla-grupo-ferriol-silla-c1b88c90": {
+    "text": "Destaca por ofrecer desabollado sin pintura, reparación de lunas y trabajos de tapicería.",
+    "services": [
+      "Aire acondicionado",
+      "Baterías",
+      "Cambio de aceite y filtros",
+      "Correa de distribución",
+      "Desabollado sin pintura",
+      "Diagnosis electrónica",
+      "Embrague",
+      "Frenos",
+      "Lunas y cristales",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Tapicería"
+    ]
+  },
+  "patferauto-s-l-enguera-df4ea422": {
+    "text": "Integra mantenimiento mecánico, chapa y pintura y servicios de limpieza detallada.",
+    "services": [
+      "Chapa y pintura",
+      "Lavado y detailing",
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Vehículos industriales"
+    ]
+  },
+  "taller-vehiculos-alzira-alzira-5a00fd10": {
+    "text": "Su amplia oferta incluye reparación de motores, transmisión, alineación y asistencia en carretera.",
+    "services": [
+      "Aire acondicionado",
+      "Alineación y dirección",
+      "Caja de cambios",
+      "Cambio de aceite y filtros",
+      "Chapa y pintura",
+      "Correa de distribución",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Embrague",
+      "Escape y catalizador",
+      "Frenos",
+      "Grúa y asistencia en carretera",
+      "Lunas y cristales",
+      "Mecánica general",
+      "Neumáticos",
+      "Recogida entrega",
+      "Reparación de carrocería",
+      "Reparación de motor",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "talleres-tapia-montserrat-b2712740": {
+    "text": "Interesante para trabajos de carrocería y restauración de faros, con servicio de vehículo de sustitución.",
+    "services": [
+      "Chapa y pintura",
+      "Mecánica general",
+      "Pulido restauracion faros",
+      "Reparación de carrocería",
+      "Vehiculo sustitucion"
+    ]
+  },
+  "automotor-canada-s-l-la-canyada-ea2312cd": {
+    "text": "Combina preparación para la ITV, reparación de cajas de cambio y mantenimiento del aire acondicionado.",
+    "services": [
+      "Aire acondicionado",
+      "Caja de cambios",
+      "Chapa y pintura",
+      "Diagnosis electrónica",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-clemente-yatova-b091c690": {
+    "text": "Reúne mantenimiento preventivo, cambio de neumáticos y suministro de recambios.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Recambios",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-dacope-manises-1fa9c82c": {
+    "text": "Permite atender tanto las necesidades mecánicas habituales como las reparaciones de carrocería.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Chapa y pintura",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Recambios",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "motortech-puig-el-puig-de-santa-maria-4e908297": {
+    "text": "Una alternativa para la diagnosis electrónica, la electricidad del automóvil y la climatización.",
+    "services": [
+      "Aire acondicionado",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Mecánica general",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-jijona-s-l-xixona-95983ac4": {
+    "text": "Ofrece revisiones pre-ITV junto con servicios de suspensión, frenos y diagnosis electrónica.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Frenos",
+      "Mecánica general",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "motorplus-denia-denia-56e45fe9": {
+    "text": "Su oferta incluye alineación, equilibrado y mantenimiento de vehículos industriales y todoterrenos.",
+    "services": [
+      "Aire acondicionado",
+      "Alineación y dirección",
+      "Alternador y motor de arranque",
+      "Baterías",
+      "Caja de cambios",
+      "Cambio de aceite y filtros",
+      "Correa de distribución",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Embrague",
+      "Equilibrado de ruedas",
+      "Escape y catalizador",
+      "Frenos",
+      "Mecánica general",
+      "Montaje de accesorios",
+      "Neumáticos",
+      "Reparación de motor",
+      "Reprogramacion centralita",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Sistema de refrigeración",
+      "Suspensión y amortiguadores",
+      "Vehículos 4x4",
+      "Vehículos industriales"
+    ]
+  },
+  "talleres-grand-prix-benidorm-96ac70e4": {
+    "text": "Destaca por sus servicios de inyección diésel y gasolina, alternadores y motores de arranque.",
+    "services": [
+      "Aire acondicionado",
+      "Alternador y motor de arranque",
+      "Baterías",
+      "Caja de cambios",
+      "Cambio de aceite y filtros",
+      "Correa de distribución",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Embrague",
+      "Escape y catalizador",
+      "Frenos",
+      "Inyeccion diesel",
+      "Inyeccion gasolina",
+      "Mecanica rapida",
+      "Mecánica general",
+      "Montaje de accesorios",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "taller-tecno-automocion-guardamar-del-segura-7364b2d9": {
+    "text": "Combina el mantenimiento periódico con la reparación de carrocería y pintura.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Chapa y pintura",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "brian-neumaticos-yeray-san-isidro-5158d620": {
+    "text": "Una opción para revisar neumáticos y frenos antes de acudir a la ITV.",
+    "services": [
+      "Frenos",
+      "Mecánica rápida",
+      "Neumáticos",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "castrol-service-jj-bahn-redovan-4e1d3000": {
+    "text": "Reúne mecánica rápida, diagnosis electrónica y trabajos relacionados con la inyección.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Frenos",
+      "Inyeccion",
+      "Mecanica rapida",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-jose-agost-af57b299": {
+    "text": "Permite combinar el mantenimiento de la distribución con la revisión de la suspensión.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Correa de distribución",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "talleres-rocagi-c-b-el-rafol-d-almunia-8e5e6f00": {
+    "text": "Una alternativa local para cambios de aceite, filtros, frenos y neumáticos.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "taller-autotorre-torrevieja-3dadea96": {
+    "text": "Ofrece mantenimiento mecánico, electricidad del automóvil y servicios de aire acondicionado.",
+    "services": [
+      "Aire acondicionado",
+      "Electricidad del automóvil",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "automoviles-andra-callosa-de-segura-96b1dbf3": {
+    "text": "Integra diagnosis electrónica y reparación de carrocería en un mismo establecimiento.",
+    "services": [
+      "Chapa y pintura",
+      "Diagnosis electrónica",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-milan-segorbe-93109c6c": {
+    "text": "Destaca por atender sistemas de inyección, centralitas electrónicas y problemas de transmisión.",
+    "services": [
+      "Caja de cambios",
+      "Calefacción y climatización",
+      "Centralitas y electrónica",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Embrague",
+      "Frenos",
+      "Inyeccion diesel",
+      "Inyeccion gasolina",
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Sistema de dirección",
+      "Suspensión y amortiguadores"
+    ]
+  },
+  "taller-crisanto-sanz-calig-3605a92c": {
+    "text": "Combina mantenimiento mecánico y reparación de chapa y pintura.",
+    "services": [
+      "Chapa y pintura",
+      "Mecánica general",
+      "Reparación de carrocería",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "talleres-beltran-torreblanca-caceff15": {
+    "text": "Además de la mecánica general, ofrece instalación de enganches y fabricación de placas de matrícula.",
+    "services": [
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Instalacion enganches",
+      "Mecánica general",
+      "Revisión y mantenimiento programado",
+      "Troquelado placas"
+    ]
+  },
+  "auto-pla-artana-17d8aee1": {
+    "text": "Reúne venta de vehículos nuevos y de ocasión, mantenimiento y servicio posventa.",
+    "services": [
+      "Mecánica general",
+      "Postventa",
+      "Revisión y mantenimiento programado",
+      "Venta de vehiculos",
+      "Venta vehiculos nuevos",
+      "Venta vehiculos ocasion"
+    ]
+  },
+  "auto-altura-s-l-altura-008a39ba": {
+    "text": "Una opción para mantener al día los cambios de aceite, filtros, frenos y neumáticos.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "taller-mecanico-antonio-beser-caudiel-66c4a41a": {
+    "text": "Combina servicios de mantenimiento preventivo con suministro de recambios para el automóvil.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Frenos",
+      "Mecánica general",
+      "Neumáticos",
+      "Recambios",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "taller-gm-alcala-alcala-de-xivert-2276eae7": {
+    "text": "Su oferta incluye reparaciones de motor, embrague y sustitución de la correa de distribución.",
+    "services": [
+      "Cambio de aceite y filtros",
+      "Correa de distribución",
+      "Embrague",
+      "Frenos",
+      "Mecánica general",
+      "Reparación de motor",
+      "Revisión y mantenimiento programado"
+    ]
+  },
+  "jomauto-onda-s-c-onda-02f399cb": {
+    "text": "Destaca por combinar servicios de filtros de partículas, electrónica y gestión del traslado a la ITV.",
+    "services": [
+      "Aire acondicionado",
+      "Alternador y motor de arranque",
+      "Baterías",
+      "Caja de cambios",
+      "Cambio de aceite y filtros",
+      "Centralitas y electrónica",
+      "Chapa y pintura",
+      "Correa de distribución",
+      "Diagnosis electrónica",
+      "Electricidad del automóvil",
+      "Embrague",
+      "Equilibrado de ruedas",
+      "Equipos de sonido y audio para automóvil",
+      "Escape y catalizador",
+      "Frenos",
+      "Lunas y cristales",
+      "Mecánica general",
+      "Neumáticos",
+      "Reparación de carrocería",
+      "Revisión Pre-ITV",
+      "Revisión y mantenimiento programado",
+      "Sistema de dirección",
+      "Suspensión y amortiguadores",
+      "Tuning y personalización"
+    ]
+  },
+  "taller-santiago-roda-tirig-27354cf1": {
+    "text": "Ofrece montaje de accesorios, electricidad del automóvil y servicios de neumáticos.",
+    "services": [
+      "Electricidad del automóvil",
+      "Mecánica general",
+      "Montaje de accesorios",
+      "Neumáticos"
+    ]
+  },
+  "julve-chapa-y-pintura-cabanes-08cdfd8c": {
+    "text": "Especialmente interesante para trabajos de carrocería en autocaravanas, vehículos industriales y agrícolas.",
+    "services": [
+      "Autocaravanas",
+      "Chapa y pintura",
+      "Lunas y cristales",
+      "Pulido restauracion faros",
+      "Recogida entrega",
+      "Reparación de carrocería",
+      "Vehiculo sustitucion",
+      "Vehiculos agricolas",
+      "Vehículos industriales"
+    ]
   }
 }
