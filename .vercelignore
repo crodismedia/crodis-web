@@ -28,3 +28,5 @@ talleres-temporal/
 !scripts/verify-openseo-20261221.mjs
 !scripts/resumenes-talleres.mjs
 !scripts/resumenes-talleres.json
+
+!scripts/indices-locales.mjs
