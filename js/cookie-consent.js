@@ -336,8 +336,6 @@
         const destination = localUrl(raw);
         if (a.id === 'reclamar-ficha' || (destination && destination.pathname === '/pages/reclamar-taller.html' && fichaPath(window.location.pathname))) {
             recordAction('reclamar_ficha', a, destination);
-        } else if (destination && destination.pathname === '/solicitar-pieza.html' && fichaPath(window.location.pathname)) {
-            recordAction('solicitar_pieza', a, destination);
         } else if (destination && fichaPath(destination.pathname)) {
             recordAction('click_ficha', a, destination);
         } else if (/^tel:/i.test(raw)) {
