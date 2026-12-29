@@ -73,7 +73,7 @@ for(const k of ['title-too-long','duplicate-title'])for(const p of audit[k]){
 for(const f of ['index.html','servicios/index.html']){
  if(canon(read(f))===site+'/'+f.replace('index.html',''))totals.canonical++;else problems.push(['canonical',f]);
 }
-if(/\bnoindex\b/i.test(meta(read('solicitar-pieza.html'),'robots')))totals.noindex=(read('sitemap-desguaces.xml').match(/<loc>/g)||[]).length;
+if(fs.existsSync('solicitar-pieza.html'))throw Error('Formulario de piezas retirado');
 for(const [f,h] of updates)fs.writeFileSync(f,h);
 console.log('OPEN21',JSON.stringify({...totals,updated:updates.size,problems:problems.length,urls:paths.size}));
 for(const issue of problems.slice(0,20))console.warn('OPEN21_DETAIL',JSON.stringify(issue));

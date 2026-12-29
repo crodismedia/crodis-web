@@ -1697,7 +1697,6 @@ function resolveOpenSeoWarnings(){
    const actions=[...h.matchAll(/<a\b[^>]*>/gi)].map(m=>attr(m[0],"href"));
    const hasPhone=Boolean(b.telephone)&&actions.some(href=>href.startsWith("tel:")&&href.replace(/\D/g,"").replace(/^34(?=\d{9}$)/,"")===String(b.telephone).replace(/\D/g,"").replace(/^34(?=\d{9}$)/,""));
    const hasHours=/<ul\b[^>]*class=["'][^"']*\bhorario\b[^"']*["'][^>]*>/i.test(h);
-   const request=actions.find(x=>x==="/solicitar-pieza.html?desguace="+route(u).split("/").filter(Boolean).at(-1));
    let body=p("Antes de desplazarte a "+esc(name)+" en "+esc(town)+", "+(hasPhone?"utiliza el teléfono publicado en la ficha para confirmar":"consulta los datos de contacto disponibles para confirmar")+" qué gestiones pueden atenderte"+(hasHours?" y si el horario publicado se mantiene.":" y cuál es su horario de atención.")+" La ficha no permite conocer las existencias de piezas en tiempo real.");
    const tips=[];
    if(/recambio|piezas|componentes/.test(serviceText))tips.push("<strong>Recambios:</strong> indica marca, modelo, año, motorización y referencia de la pieza. Si puedes, aporta una foto de la pieza antigua y consulta compatibilidad, estado, precio y condiciones de devolución antes de comprar.");
@@ -1708,7 +1707,6 @@ function resolveOpenSeoWarnings(){
    if(/descontaminacion|reciclaje/.test(serviceText))tips.push("<strong>Tratamiento del vehículo:</strong> consulta qué tipo de vehículos admite el centro, cómo debes entregarlo y qué documentación recibirás.");
    if(!tips.length)tips.push("<strong>Antes de la visita:</strong> explica si buscas una pieza o necesitas gestionar un vehículo, solicita confirmación de los servicios disponibles y acuerda el momento de atención con el establecimiento.");
    body+='<h3>Qué conviene consultar según los servicios publicados</h3>'+list(tips);
-   if(request&&exists("/solicitar-pieza.html"))body+=p('Para buscar un recambio puedes usar <a href="'+esc(request)+'" rel="nofollow">el formulario de solicitud de pieza de este desguace</a> e indicar los datos del vehículo. El establecimiento debe confirmar la disponibilidad y el precio.');
    const same=directory.filter(d=>d.u!==u&&norm(d.region)===norm(region)&&norm(d.town)===norm(town));
    const other=directory.filter(d=>d.u!==u&&norm(d.region)===norm(region)&&norm(d.town)!==norm(town)).sort((a,b)=>a.town.localeCompare(b.town,"es")||a.name.localeCompare(b.name,"es"));
    const choices=(same.length?same:other).slice(0,3);
@@ -1807,11 +1805,11 @@ function resolveOpenSeoNotices(){
   const next=replaceHead(h,chosen,null);if(title(next)!==chosen||canonical(next)!==canonical(h)||meta(next,"robots")!==meta(h,"robots"))throw Error("Title preservation");
   occupied.get(norm(old))?.delete(u);if(!occupied.has(norm(chosen)))occupied.set(norm(chosen),new Set());occupied.get(norm(chosen)).add(u);save(u,next);stats.title.changed++;
  }catch(e){skipped.push({type:"title",u,reason:String(e.message??e)})}}
- const explicitDescriptions={"/pages/accesibilidad.html":"Consulta el compromiso de accesibilidad de TallerMap, las medidas aplicadas y cómo comunicar problemas de uso del directorio.","/pages/aviso-legal.html":"Aviso legal de TallerMap: titular del sitio, finalidad del directorio, información publicada, responsabilidad y comunicación de errores.","/pages/condiciones-fotografias.html":"Consulta las condiciones de publicación de fotografías en TallerMap: autorización, contenido permitido, datos visibles, uso y retirada de imágenes.","/talleres-oficiales.html":"Consulta talleres oficiales de la Comunidad Valenciana por marca y municipio, con fichas y datos de contacto disponibles en TallerMap.","/recambios-oficiales.html":"Encuentra establecimientos con recambios originales y fuente registrada en TallerMap. Consulta disponibilidad de piezas directamente con el negocio.","/solicitar-pieza.html":"Solicita una pieza a un desguace publicado en TallerMap. Indica los datos de tu vehículo y del recambio que necesitas para facilitar la consulta."};
+ const explicitDescriptions={"/pages/accesibilidad.html":"Consulta el compromiso de accesibilidad de TallerMap, las medidas aplicadas y cómo comunicar problemas de uso del directorio.","/pages/aviso-legal.html":"Aviso legal de TallerMap: titular del sitio, finalidad del directorio, información publicada, responsabilidad y comunicación de errores.","/pages/condiciones-fotografias.html":"Consulta las condiciones de publicación de fotografías en TallerMap: autorización, contenido permitido, datos visibles, uso y retirada de imágenes.","/talleres-oficiales.html":"Consulta talleres oficiales de la Comunidad Valenciana por marca y municipio, con fichas y datos de contacto disponibles en TallerMap.","/recambios-oficiales.html":"Encuentra establecimientos con recambios originales y fuente registrada en TallerMap. Consulta disponibilidad de piezas directamente con el negocio."};
  const descUrls=[...g["meta-description-too-long"],...g["meta-description-too-short"]];
- for(const u of descUrls){try{
+ for(const u of descUrls){if(route(u)==="/solicitar-pieza.html")continue;try{
   const h=read(u),old=meta(h,"description");if(old.length>=70&&old.length<=160){stats.description.already++;continue}
-  if(route(u)!=="/solicitar-pieza.html")valid(h,u);
+  valid(h,u);
   let d=explicitDescriptions[route(u)];
   if(!d){const b=biz(h,u);if(!b)throw Error("Missing business schema");const name=clean(b.name),town=clean(b.address.addressLocality),identity=norm(name).includes(norm(town))?name:name+" en "+town;
    const snippet=improveTargetedSnippet(h,u).desc;
@@ -1821,8 +1819,6 @@ function resolveOpenSeoNotices(){
   const next=replaceHead(h,null,d);if(meta(next,"description")!==d||canonical(next)!==canonical(h)||meta(next,"robots")!==meta(h,"robots")||title(next)!==title(h))throw Error("Description preservation");
   save(u,next);stats.description.changed++;
  }catch(e){skipped.push({type:"description",u,reason:String(e.message??e)})}}
- const noindex=read(origin+"/solicitar-pieza.html"),dgSet=new Set(desguaceUrls);
- for(const u of g["noindex-page"]){const x=new URL(u);if(x.pathname==="/solicitar-pieza.html"&&x.searchParams.get("desguace")&&dgSet.has(origin+"/desguace/"+x.searchParams.get("desguace"))&&/\bnoindex\b/i.test(meta(noindex,"robots")))stats.noindex++;else skipped.push({type:"noindex",u,reason:"Unexpected exclusion"})}
  for(const u of g["canonicalized-page"]){const expected=u.endsWith("/servicios/index.html")?origin+"/servicios/":origin+"/";if(canonical(read(u))===expected&&exists(expected))stats.canonical++;else skipped.push({type:"canonical",u,reason:"Unexpected alias canonical"})}
  const provinces={"03":{name:"Alicante",url:origin+"/provincias/alicante.html",rows:[]},"12":{name:"Castellón",url:origin+"/provincias/castellon.html",rows:[]},"46":{name:"Valencia",url:origin+"/provincias/valencia.html",rows:[]}};
  const owners=new Map();for(const r of results){for(const m of r.html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article\s*>/gi)){const op=m[0].match(/^<article\b[^>]*>/i)[0];if(!attr(op,"class").split(/\s+/).includes("taller-card"))continue;const a=m[0].match(/<h3\b[^>]*>\s*(<a\b[^>]*>)([\s\S]*?)<\/a\s*>/i);if(!a)continue;const href=attr(a[1],"href");try{const p=route(href).replace(/\/$/,"");if(!/^\/talleres\/[^/]+$/.test(p))continue;const u=origin+p;const prev=owners.get(u)??[];prev.push(r);owners.set(u,prev)}catch{}}}
@@ -1911,18 +1907,18 @@ function installAnalyticsCoverage(){
  };
  const denied=test("rejected",fixture),unknown=test(null,fixture),accepted=test("accepted",fixture);
  exercise(denied);exercise(unknown);exercise(accepted);
- const expected=["click_llamar","click_como_llegar","click_web","click_ficha","solicitar_pieza","reclamar_ficha","copiar_insignia","buscar_taller"];
+ const expected=["click_llamar","click_como_llegar","click_web","click_ficha","reclamar_ficha","copiar_insignia","buscar_taller"];
  if(denied.calls().length||unknown.calls().length||denied.scripts.some(s=>s.dataset.tallermapTagManager)||unknown.scripts.some(s=>s.dataset.tallermapTagManager))throw Error("Consent gate failed");
  if(accepted.calls().map(x=>x.name).join("|")!==expected.join("|"))throw Error("Unexpected analytics events "+JSON.stringify(accepted.calls()));
  if(accepted.scripts.filter(s=>s.dataset.tallermapTagManager).length!==1)throw Error("Google Tag Manager duplication");
  if(JSON.stringify(accepted.calls()).match(/600123456|Private|private@example|example\.com\/private|desguace=demo/))throw Error("Sensitive parameter leak");
  accepted.fire("click",accepted.anchor("tel:600123456"),false);
- if(accepted.calls().length!==8)throw Error("Synthetic event tracked");
+ if(accepted.calls().length!==expected.length)throw Error("Synthetic event tracked");
  accepted.stored.set("tallermap_cookie_consent_v1",JSON.stringify({version:"1.0",choice:"rejected"}));
  for(const f of accepted.winEvents.storage??[])f({key:"tallermap_cookie_consent_v1"});
  exercise(accepted);
- if(accepted.calls().length!==8||accepted.window.TallerMapCookies.hasAnalyticsConsent())throw Error("Revocation failed");
- const paths=new Set(["index.html","talleres.html","talleres-oficiales.html","recambios-oficiales.html","desguaces.html","solicitar-pieza.html","pages/cookies.html","provincias/index.html","municipios/index.html","servicios/index.html"]);
+ if(accepted.calls().length!==expected.length||accepted.window.TallerMapCookies.hasAnalyticsConsent())throw Error("Revocation failed");
+ const paths=new Set(["index.html","talleres.html","talleres-oficiales.html","recambios-oficiales.html","desguaces.html","pages/cookies.html","provincias/index.html","municipios/index.html","servicios/index.html"]);
  for(const name of ["sitemap.xml","sitemap-talleres.xml","sitemap-desguaces.xml","sitemap-municipios.xml","sitemap-provincias.xml","servicios/sitemap.xml"]){
   const full=path.join(root,name);if(!fs.existsSync(full))continue;
   const xml=fs.readFileSync(full,"utf8");
@@ -1953,7 +1949,7 @@ function installAnalyticsCoverage(){
   if(next!==h)updates.push({full,next});
  }
  if(!process.argv.includes("--dry-run"))for(const x of updates)fs.writeFileSync(x.full,x.next,"utf8");
- console.log("ANALYTICS CONSENT SUMMARY "+JSON.stringify({eventTests:8,preConsentEvents:0,deniedEvents:0,revocationTest:"passed",tagManagerInstances:1,targets:paths.size,covered:paths.size-missing.length,updated:updates.length,added,versioned,missing}));
+ console.log("ANALYTICS CONSENT SUMMARY "+JSON.stringify({eventTests:expected.length,preConsentEvents:0,deniedEvents:0,revocationTest:"passed",tagManagerInstances:1,targets:paths.size,covered:paths.size-missing.length,updated:updates.length,added,versioned,missing}));
 }
 installAnalyticsCoverage();
 
