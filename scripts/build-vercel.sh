@@ -18,6 +18,78 @@ node scripts/verify-openseo-20261221.mjs
 rm scripts/verify-openseo-20261221.mjs scripts/openseo-20261221.json
 node scripts/indices-locales.mjs
 rm scripts/indices-locales.mjs
+node --input-type=module <<'NODE'
+// Solo en la copia de despliegue. Las plantillas se conservan para futuras altas.
+import fs from 'node:fs';
+import path from 'node:path';
+const read = f => fs.readFileSync(f, 'utf8');
+const save = (f,s) => fs.writeFileSync(f,s);
+const mapFile = 'sitemap-municipios.xml';
+const catalogFile = 'js/catalogo-municipios-estatico.js';
+const source = read(catalogFile);
+const entries = JSON.parse(source.match(/Object\.freeze\((\[[\s\S]*\])\);/)[1]);
+const previous = new Map(entries.map(e=>[e.ruta,e]));
+const active = new Map(), empty = new Set();
+for (const name of fs.readdirSync('municipios').sort()) {
+  const match = name.match(/-([0-9]{5})\.html$/);
+  if (!match) continue;
+  const ruta = '/municipios/'+name, codigo = match[1];
+  const html = read(ruta.slice(1));
+  const count = (html.match(/<article\b[^>]*\bclass=["'][^"']*\btaller-card\b/gi)||[]).length;
+  if (!count) {
+    if (!/municipio-sin-talleres|0 talleres publicados|no hay talleres publicados/i.test(html)) throw Error('Sin resultados reconocibles '+ruta);
+    empty.add(ruta);
+    continue;
+  }
+  const old = previous.get(ruta);
+  const nombre = old?.nombre || html.match(/data-municipio="([^"]+)"/)?.[1];
+  if (!nombre) throw Error('Falta nombre '+ruta);
+  const postales = [...new Set([...html.matchAll(/<p\s+class="ubicacion"[^>]*>([\s\S]*?)<\/p>/gi)].flatMap(m=>m[1].match(/\b(?:03|12|46)\d{3}\b/g)||[]))];
+  active.set(ruta,old || {nombre,aliases:[],codigo,ruta,postales});
+}
+if (active.size+empty.size!==542 || !active.size) throw Error('Inventario municipal incompleto');
+const xml = read(mapFile);
+const listed = new Set();
+const filtered = xml.replace(/<url>[\s\S]*?<\/url>/g,block=>{
+  const route = new URL(block.match(/<loc>(.*?)<\/loc>/)[1]).pathname;
+  if (empty.has(route)) return '';
+  if (!active.has(route) || listed.has(route)) throw Error('URL municipal inesperada '+route);
+  listed.add(route);
+  return block;
+});
+const additions = [...active.keys()].filter(r=>!listed.has(r)).map(r=>'  <url><loc>https://www.tallermap.es'+r+'</loc></url>\n').join('');
+save(mapFile,filtered.replace('</urlset>',additions+'</urlset>'));
+const towns = [...active.values()].sort((a,b)=>a.nombre.localeCompare(b.nombre,'es'));
+save(catalogFile,source.replace(/Object\.freeze\(\[[\s\S]*\]\);/,()=> 'Object.freeze('+JSON.stringify(towns)+');'));
+const origin = 'https://www.tallermap.es';
+function isEmpty(href,file) {
+  if (!href.includes('-') || !/-\d{5}(?:\.html)?(?:[?#/]|$)/.test(href)) return false;
+  const u = new URL(href,origin+'/'+file);
+  return /^(www\.)?tallermap\.es$/.test(u.hostname) && empty.has(u.pathname.replace(/\/$/,'').replace(/\.html$/,'')+'.html');
+}
+function clean(dir) {
+  for (const item of fs.readdirSync(dir,{withFileTypes:true})) {
+    if (item.name.startsWith('.') || item.name==='node_modules') continue;
+    const file = path.join(dir,item.name);
+    if (item.isDirectory()) { clean(file); continue; }
+    if (!file.endsWith('.html') || empty.has('/'+file)) continue;
+    const html = read(file);
+    if (!html.includes('municipios/') && dir!=='municipios') continue;
+    let out = html;
+    if (dir==='provincias') {
+      out = out.replace(/<section\b[^>]*id="provincia-otros-municipios"[^>]*>[\s\S]*?<\/section>/g,section=>{
+        const kept = section.replace(/<details>\s*<summary>\d+ municipios aún sin talleres publicados<\/summary>[\s\S]*?<\/details>/g,'');
+        return kept.includes('<a ')?kept:'';
+      }).replace(/<li\b[^>]*>\s*<a\b[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<\/a>\s*<\/li>/gi,(li,url)=>isEmpty(url,file)?'':li);
+    }
+    out = out.replace(/<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi,(tag,url,label)=>isEmpty(url,file)?label:tag);
+    if (out!==html) save(file,out);
+  }
+}
+clean('.');
+for (const route of empty) fs.unlinkSync(route.slice(1));
+console.log('Municipios publicados',active.size,'sin talleres retirados',empty.size);
+NODE
 # Unificar pie de página de las URL públicas, en HTML estático (sin peticiones adicionales).
 node --input-type=module <<'NODE'
 import fs from 'node:fs';
