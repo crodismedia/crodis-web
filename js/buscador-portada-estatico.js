@@ -212,7 +212,7 @@
       status.append(document.createTextNode(" "));
       const link = document.createElement("a");
       link.href = "/municipios/";
-      link.textContent = "Ver todos los municipios";
+      link.textContent = "Ver municipios con talleres";
       status.appendChild(link);
     }
     status.hidden = !message;
@@ -482,15 +482,11 @@
     }
 
     const candidates = exact.length ? exact : matching(term);
-    if (candidates.length === 1) {
-      window.location.assign(destination(candidates[0]));
-      return;
-    }
     renderSuggestions(candidates);
     setStatus(
       candidates.length
         ? "Selecciona una población de la lista para abrir su página estática."
-        : "No encontramos esa población o código postal.",
+        : "No encontramos talleres publicados para esa población o código postal.",
       !candidates.length
     );
   });
